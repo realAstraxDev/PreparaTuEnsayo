@@ -56,68 +56,69 @@
 <body>
 
     <!-- HEADER -->
-    <header class="header">
-        <div class="container navbar">
+<header class="header">
+    <div class="container navbar">
 
-            <a href="/" class="brand">
-                <span class="brand-icon">
-                    <i data-lucide="graduation-cap"></i>
-                </span>
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
 
-                <span>
-                    Prepara<span>TuEnsayo</span>
-                </span>
-            </a>
+            <span>
+                Prepara<span>TuEnsayo</span>
+            </span>
+        </a>
 
-            <button class="menu-toggle" id="menuToggle"
-                    aria-label="Abrir menú" aria-expanded="false">
-                <i data-lucide="menu"></i>
-            </button>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
 
-            <nav class="nav-links" id="navLinks">
-                <a href="/" class="nav-link">Inicio</a>
-                <a href="/recursos/" class="nav-link active">Recursos</a>
-                <a href="/ensayos/" class="nav-link">Ensayos</a>
-                <a href="/nosotros/" class="nav-link">Nosotros</a>
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="nav-link">Inicio</a>
+            <a href="/recursos/" class="nav-link active">Recursos</a>
+            <a href="/ensayos/" class="nav-link">Ensayos</a>
+            <a href="/nosotros/" class="nav-link">Nosotros</a>
 
-                <div class="account-wrapper" id="accountWrapper">
+            <!-- ACCESO DE USUARIO -->
+            <div class="account-wrapper" id="accountWrapper">
 
-                    <button class="nav-cta"
-                            id="accountButton"
-                            type="button"
-                            data-auth-start
-                            aria-expanded="false"
-                            aria-haspopup="true">
-                        Comenzar
+                <button
+                    class="nav-cta"
+                    id="accountButton"
+                    type="button"
+                    data-auth-start
+                    aria-expanded="false"
+                    aria-haspopup="true">
+                    Comenzar
+                </button>
+
+                <div class="account-dropdown" id="accountDropdown" hidden>
+
+                    <a href="/cuenta/" class="account-option">
+                        <i data-lucide="user-round"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-option">
+                        <i data-lucide="chart-no-axes-column-increasing"></i>
+                        <span>Mi progreso</span>
+                    </a>
+
+                    <div class="account-divider"></div>
+
+                    <button class="account-option logout-option"
+                            id="logoutButton" type="button">
+                        <i data-lucide="log-out"></i>
+                        <span>Cerrar sesión</span>
                     </button>
 
-                    <div class="account-dropdown" id="accountDropdown" hidden>
-
-                        <a href="/cuenta/" class="account-option">
-                            <i data-lucide="user-round"></i>
-                            <span>Mi cuenta</span>
-                        </a>
-
-                        <a href="/cuenta/progreso/" class="account-option">
-                            <i data-lucide="chart-no-axes-column-increasing"></i>
-                            <span>Mi progreso</span>
-                        </a>
-
-                        <div class="account-divider"></div>
-
-                        <button class="account-option logout-option"
-                                id="logoutButton" type="button">
-                            <i data-lucide="log-out"></i>
-                            <span>Cerrar sesión</span>
-                        </button>
-
-                    </div>
                 </div>
-            </nav>
+            </div>
 
-        </div>
-    </header>
-
+        </nav>
+    </div>
+</header>
 
     <main>
 
@@ -592,14 +593,16 @@
 
 
     <!-- FOOTER -->
-    <footer class="footer">
+        <footer class="footer">
         <div class="container">
 
             <div class="footer-main">
 
-                <div class="footer-brand">
-                    <a href="/" class="brand footer-logo">
-                        <span class="brand-icon">
+                <!-- MARCA -->
+                <div class="footer-brand-section">
+
+                    <a href="/" class="footer-logo">
+                        <span class="footer-logo-icon">
                             <i data-lucide="graduation-cap"></i>
                         </span>
 
@@ -608,42 +611,72 @@
                         </span>
                     </a>
 
-                    <p>
-                        Una plataforma educativa enfocada en acompañarte
-                        durante tu preparación para la PAES.
+                    <p class="footer-description">
+                        Tu espacio de preparación académica.
+                        Aprende, practica y avanza hacia tus objetivos
+                        con PreparaTuEnsayo.
                     </p>
+
+
+
                 </div>
 
+
+                <!-- PLATAFORMA -->
                 <div class="footer-column">
-                    <h4>Plataforma</h4>
+                    <h3>Plataforma</h3>
+
                     <a href="/">Inicio</a>
-                    <a href="/recursos/">Recursos</a>
-                    <a href="/ensayos/">Ensayos</a>
-                    <a href="/progreso/">Mi progreso</a>
+                    <a href="/ensayos/">Ensayos PAES</a>
+                    <a href="/recursos">Recursos educativos</a>
+                    <a href="/nosotros">Sobre nosotros</a>
                 </div>
 
+
+                <!-- PRUEBAS -->
                 <div class="footer-column">
-                    <h4>Pruebas PAES</h4>
-                    <a href="/ensayos/m1/">Matemática M1</a>
-                    <a href="/ensayos/m2/">Matemática M2</a>
-                    <a href="/ensayos/lectora/">Competencia Lectora</a>
-                    <a href="/ensayos/ciencias/">Ciencias</a>
-                    <a href="/ensayos/historia/">Historia</a>
+                    <h3>Pruebas PAES</h3>
+
+                    <a href="/ensayos/m1">Matemática M1</a>
+                    <a href="/ensayos/m2">Matemática M2</a>
+                    <a href="/ensayos/lectora">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias">Ciencias</a>
+                    <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
                 </div>
 
+
+                <!-- INFORMACIÓN -->
                 <div class="footer-column">
-                    <h4>Información</h4>
-                    <a href="/nosotros/">Nosotros</a>
-                    <a href="/contacto/">Contacto</a>
-                    <a href="/privacidad/">Privacidad</a>
-                    <a href="/terminos/">Términos y condiciones</a>
+                    <h3>Información</h3>
+
+                    <a href="/contacto">Contacto</a>
+                    <a href="/ayuda">Centro de ayuda</a>
+                    <a href="/legal/privacidad">Política de privacidad</a>
+                    <a href="/legal/terminos">Términos y condiciones</a>
                 </div>
 
             </div>
 
+
+            <!-- SEPARADOR -->
+            <div class="footer-divider"></div>
+
+
+            <!-- FOOTER BOTTOM -->
             <div class="footer-bottom">
-                <p>© 2026 PreparaTuEnsayo. Todos los derechos reservados.</p>
-                <span>Hecho para acompañarte en tu preparación.</span>
+
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>PreparaTuEnsayo</strong>.
+                    Todos los derechos reservados.
+                </p>
+
+                <div class="footer-bottom-right">
+                    <span>
+                        Hecho para acompañarte en tu preparación.
+                    </span>
+                </div>
+
             </div>
 
         </div>

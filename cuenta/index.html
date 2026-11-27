@@ -49,6 +49,7 @@
 
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="/css/cuenta.css">
+     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="/css/session.css">
 
     <script type="module" src="/js/session.js"></script>
@@ -293,8 +294,94 @@
 
     </main>
 
-    <div id="site-footer"></div>
+     <footer class="footer">
+        <div class="container">
 
+            <div class="footer-main">
+
+                <!-- MARCA -->
+                <div class="footer-brand-section">
+
+                    <a href="/" class="footer-logo">
+                        <span class="footer-logo-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+
+                        <span>
+                            Prepara<span>TuEnsayo</span>
+                        </span>
+                    </a>
+
+                    <p class="footer-description">
+                        Tu espacio de preparación académica.
+                        Aprende, practica y avanza hacia tus objetivos
+                        con PreparaTuEnsayo.
+                    </p>
+
+
+
+                </div>
+
+
+                <!-- PLATAFORMA -->
+                <div class="footer-column">
+                    <h3>Plataforma</h3>
+
+                    <a href="/">Inicio</a>
+                    <a href="/ensayos/">Ensayos PAES</a>
+                    <a href="/recursos">Recursos educativos</a>
+                    <a href="/nosotros">Sobre nosotros</a>
+                </div>
+
+
+                <!-- PRUEBAS -->
+                <div class="footer-column">
+                    <h3>Pruebas PAES</h3>
+
+                    <a href="/ensayos/m1">Matemática M1</a>
+                    <a href="/ensayos/m2">Matemática M2</a>
+                    <a href="/ensayos/lectora">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias">Ciencias</a>
+                    <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
+                </div>
+
+
+                <!-- INFORMACIÓN -->
+                <div class="footer-column">
+                    <h3>Información</h3>
+
+                    <a href="/contacto">Contacto</a>
+                    <a href="/ayuda">Centro de ayuda</a>
+                    <a href="/legal/privacidad">Política de privacidad</a>
+                    <a href="/legal/terminos">Términos y condiciones</a>
+                </div>
+
+            </div>
+
+
+            <!-- SEPARADOR -->
+            <div class="footer-divider"></div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>PreparaTuEnsayo</strong>.
+                    Todos los derechos reservados.
+                </p>
+
+                <div class="footer-bottom-right">
+                    <span>
+                        Hecho para acompañarte en tu preparación.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
     <div class="account-toast" id="accountToast" role="status"></div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>

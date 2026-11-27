@@ -73,7 +73,7 @@ async function initializeSession() {
 // Click en el botón principal
 accountButton.addEventListener("click", () => {
     if (!authenticated) {
-        window.location.href = "auth/login/";
+        window.location.href = "/auth/login/";
         return;
     }
 
