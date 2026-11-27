@@ -1,0 +1,160 @@
+
+/* PreparaTuEnsayo - Registro */
+
+.register-layout {
+    grid-template-columns: 1fr 470px;
+    gap: 65px;
+}
+
+.register-presentation {
+    min-height: 620px;
+}
+
+.register-card {
+    padding: 32px;
+}
+
+.register-card .card-heading {
+    margin-bottom: 24px;
+}
+
+.register-card .card-icon {
+    margin-bottom: 12px;
+}
+
+.register-card .form-group {
+    margin-bottom: 16px;
+}
+
+.register-card .input-wrapper {
+    height: 46px;
+}
+
+.register-card .form-group label {
+    margin-bottom: 7px;
+}
+
+.register-card .input-wrapper input {
+    font-size: 12px;
+}
+
+.password-strength {
+    margin-top: 9px;
+}
+
+.strength-track {
+    height: 4px;
+    background: #E2E8F0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.strength-track span {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    transition: width .25s ease, background .25s ease;
+}
+
+#strength-text {
+    display: block;
+    color: #94A3B8;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.terms-group {
+    margin: 19px 0;
+}
+
+.terms-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    cursor: pointer;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.terms-option input {
+    flex-shrink: 0;
+    margin-top: 3px;
+    width: 14px;
+    height: 14px;
+    accent-color: var(--color-primary);
+}
+
+.terms-option a {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.terms-option a:hover {
+    text-decoration: underline;
+}
+
+.register-login {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 22px;
+}
+
+.register-login a {
+    color: var(--color-primary);
+    font-weight: 700;
+    margin-left: 3px;
+}
+
+.register-guest {
+    text-align: center;
+    border-top: 1px solid var(--border);
+    margin-top: 19px;
+    padding-top: 16px;
+}
+
+.register-guest a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.register-guest a:hover {
+    color: var(--color-primary);
+}
+
+.register-guest svg {
+    width: 15px;
+}
+
+@media (max-width: 900px) {
+    .register-layout {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        gap: 25px;
+    }
+
+    .register-presentation {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .register-card {
+        padding: 25px 20px;
+    }
+
+    .register-card .form-group {
+        margin-bottom: 15px;
+    }
+
+    .register-presentation {
+        padding: 28px 23px;
+    }
+}

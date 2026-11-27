@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi cuenta - PreparaTuEnsayo</title>
+    <meta name="description" content="Administra tu cuenta de PreparaTuEnsayo.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/cuenta.css">
+    <link rel="stylesheet" href="/css/session.css">
+
+    <script type="module" src="/js/session.js"></script>
+    <script type="module" src="/js/cuenta.js"></script>
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="account-page">
+
+        <section class="account-heading">
+            <div>
+                <span class="account-eyebrow">PANEL PERSONAL</span>
+                <h1>Mi cuenta</h1>
+                <p>Administra tu información y configura tu experiencia en PreparaTuEnsayo.</p>
+            </div>
+
+            <a href="/ensayos/" class="account-primary-button">
+                <i class="fa-solid fa-book-open"></i>
+                Ir a los ensayos
+            </a>
+        </section>
+
+        <section class="account-layout">
+
+            <aside class="account-sidebar">
+
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileAvatar">U</div>
+
+                    <div class="profile-summary-info">
+                        <h2 id="sidebarName">Cargando...</h2>
+                        <span id="sidebarEmail">---</span>
+                    </div>
+
+                    <span class="account-status" id="accountStatus">
+                        Verificando
+                    </span>
+                </div>
+
+                <nav class="account-navigation">
+                    <a href="#perfil" class="account-nav-link active">
+                        <i class="fa-regular fa-user"></i>
+                        Información personal
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-nav-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        Mi progreso
+                    </a>
+
+                    <a href="/ensayos/" class="account-nav-link">
+                        <i class="fa-solid fa-file-lines"></i>
+                        Mis ensayos
+                    </a>
+                </nav>
+
+                <div class="sidebar-bottom">
+                    <div class="sidebar-help">
+                        <i class="fa-regular fa-circle-question"></i>
+                        <div>
+                            <strong>¿Necesitas ayuda?</strong>
+                            <p>Estamos aquí para ayudarte.</p>
+                        </div>
+                    </div>
+
+                    <button type="button" class="logout-button" id="logoutButton">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        Cerrar sesión
+                    </button>
+                </div>
+
+            </aside>
+
+            <div class="account-content">
+
+                <section class="account-card" id="perfil">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label">TU PERFIL</span>
+                            <h2>Información personal</h2>
+                            <p>Consulta y actualiza la información de tu cuenta.</p>
+                        </div>
+
+                        <div class="card-heading-icon">
+                            <i class="fa-regular fa-id-card"></i>
+                        </div>
+                    </div>
+
+                    <form id="profileForm">
+
+                        <div class="profile-form-grid">
+
+                            <div class="form-group">
+                                <label for="displayName">Nombre completo</label>
+                                <input
+                                    type="text"
+                                    id="displayName"
+                                    name="displayName"
+                                    placeholder="Tu nombre"
+                                    maxlength="60"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    disabled
+                                >
+                                <small>El correo no se puede modificar desde esta sección.</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="accountCreated">Fecha de registro</label>
+                                <input
+                                    type="text"
+                                    id="accountCreated"
+                                    disabled
+                                    placeholder="No disponible"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="accountType">Tipo de cuenta</label>
+                                <input
+                                    type="text"
+                                    id="accountType"
+                                    disabled
+                                    value="Cuenta registrada"
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="form-footer">
+                            <span id="profileMessage" class="form-message"></span>
+
+                            <button type="submit" class="save-button" id="saveProfile">
+                                <i class="fa-solid fa-check"></i>
+                                Guardar cambios
+                            </button>
+                        </div>
+
+                    </form>
+
+                </section>
+
+                <section class="account-card security-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label">SEGURIDAD</span>
+                            <h2>Seguridad de tu cuenta</h2>
+                            <p>Información sobre el acceso a tu cuenta.</p>
+                        </div>
+
+                        <div class="card-heading-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                    </div>
+
+                    <div class="security-item">
+                        <div class="security-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div class="security-info">
+                            <strong>Correo electrónico</strong>
+                            <p>Tu correo está asociado a tu cuenta.</p>
+                        </div>
+
+                        <span class="security-tag">Asociado</span>
+                    </div>
+
+                    <div class="security-item">
+                        <div class="security-icon">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+
+                        <div class="security-info">
+                            <strong>Autenticación</strong>
+                            <p>Tu acceso está administrado por Firebase Authentication.</p>
+                        </div>
+
+                        <span class="security-tag">Activa</span>
+                    </div>
+
+                </section>
+
+                <section class="account-card account-shortcuts">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label">ACCESOS RÁPIDOS</span>
+                            <h2>Continúa preparando tu PAES</h2>
+                            <p>Accede directamente a las herramientas de estudio.</p>
+                        </div>
+                    </div>
+
+                    <div class="shortcut-grid">
+
+                        <a href="/cuenta/progreso/" class="shortcut-item">
+                            <div class="shortcut-icon blue">
+                                <i class="fa-solid fa-chart-column"></i>
+                            </div>
+
+                            <div>
+                                <strong>Mi progreso</strong>
+                                <p>Revisa tus resultados y estadísticas.</p>
+                            </div>
+
+                            <i class="fa-solid fa-chevron-right shortcut-arrow"></i>
+                        </a>
+
+                        <a href="/ensayos/" class="shortcut-item">
+                            <div class="shortcut-icon light">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <div>
+                                <strong>Realizar un ensayo</strong>
+                                <p>Practica con nuestras pruebas PAES.</p>
+                            </div>
+
+                            <i class="fa-solid fa-chevron-right shortcut-arrow"></i>
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="account-toast" id="accountToast" role="status"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+
+</body>
+</html>

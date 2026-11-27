@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi progreso - PreparaTuEnsayo</title>
+    <meta
+        name="description"
+        content="Consulta tu historial de ensayos PAES, estadísticas y progreso académico en PreparaTuEnsayo."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/cuenta.css">
+    <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/progreso.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="account-page progress-account-page">
+
+        <!-- ENCABEZADO -->
+        <section class="account-heading">
+            <div>
+                <span class="account-eyebrow">PANEL PERSONAL</span>
+                <h1>Mi progreso</h1>
+                <p>
+                    Consulta tus resultados, analiza tu rendimiento
+                    y observa cómo avanzas en tu preparación PAES.
+                </p>
+            </div>
+
+            <a href="/ensayos/" class="account-primary-button">
+                <i data-lucide="plus"></i>
+                Nuevo ensayo
+            </a>
+        </section>
+
+        <!-- ESTADOS -->
+        <section id="progressLoading" class="progress-state">
+            <div class="loading-spinner"></div>
+            <h2>Cargando tu progreso</h2>
+            <p>Estamos consultando tu historial de ensayos.</p>
+        </section>
+
+        <section id="progressError" class="progress-state error-state" hidden>
+            <div class="state-icon">
+                <i data-lucide="alert-circle"></i>
+            </div>
+
+            <h2>No pudimos cargar tus resultados</h2>
+
+            <p id="progressErrorMessage">
+                Ocurrió un problema al consultar tus datos.
+            </p>
+
+            <button id="retryButton" class="account-primary-button" type="button">
+                <i data-lucide="refresh-cw"></i>
+                Intentar nuevamente
+            </button>
+        </section>
+
+        <section id="progressLogin" class="progress-state" hidden>
+            <div class="state-icon">
+                <i data-lucide="lock-keyhole"></i>
+            </div>
+
+            <h2>Inicia sesión para ver tu progreso</h2>
+
+            <p>
+                Tu historial de ensayos está asociado a tu cuenta.
+                Inicia sesión para consultar tus resultados.
+            </p>
+
+            <a href="/login/" class="account-primary-button">
+                Iniciar sesión
+            </a>
+        </section>
+
+        <!-- CONTENIDO DE LA CUENTA -->
+        <section class="account-layout">
+
+            <!-- BARRA LATERAL -->
+            <aside class="account-sidebar">
+
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileAvatar">U</div>
+
+                    <div class="profile-summary-info">
+                        <h2 id="sidebarName">Cargando...</h2>
+                        <span id="sidebarEmail">---</span>
+                    </div>
+
+                    <span class="account-status" id="accountStatus">
+                        Verificando
+                    </span>
+                </div>
+
+                <nav class="account-navigation">
+
+                    <a href="/cuenta/" class="account-nav-link">
+                        <i data-lucide="user-round"></i>
+                        Información personal
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-nav-link active">
+                        <i data-lucide="chart-no-axes-combined"></i>
+                        Mi progreso
+                    </a>
+
+                    <a href="/ensayos/" class="account-nav-link">
+                        <i data-lucide="file-text"></i>
+                        Mis ensayos
+                    </a>
+
+                </nav>
+
+                <div class="sidebar-bottom">
+
+                    <div class="sidebar-help">
+                        <i data-lucide="circle-help"></i>
+
+                        <div>
+                            <strong>¿Necesitas ayuda?</strong>
+                            <p>Estamos aquí para ayudarte.</p>
+                        </div>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="logout-button"
+                        id="logoutButton"
+                    >
+                        <i data-lucide="log-out"></i>
+                        Cerrar sesión
+                    </button>
+
+                </div>
+
+            </aside>
+
+            <!-- CONTENIDO PRINCIPAL -->
+            <div class="account-content" id="progressContent" hidden>
+
+                <!-- BIENVENIDA -->
+                <section class="account-card progress-welcome">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label">TU ACTIVIDAD ACADÉMICA</span>
+
+                            <h2 id="welcomeName">¡Hola!</h2>
+
+                            <p>
+                                Este es el resumen de tu actividad
+                                en PreparaTuEnsayo.
+                            </p>
+                        </div>
+
+                        <div class="card-heading-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- ESTADÍSTICAS -->
+                <section class="account-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label">RESUMEN GENERAL</span>
+                            <h2>Estadísticas generales</h2>
+                            <p>Resumen de tus ensayos finalizados.</p>
+                        </div>
+
+                        <div class="card-heading-icon">
+                            <i data-lucide="chart-column"></i>
+                        </div>
+                    </div>
+
+                    <div class="statistics-grid">
+
+                        <article class="stat-card">
+                            <div class="stat-icon blue">
+                                <i data-lucide="file-check"></i>
+                            </div>
+
+                            <span class="stat-label">Ensayos realizados</span>
+                            <strong id="statExams">0</strong>
+                            <small>Total de ensayos finalizados</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon purple">
+                                <i data-lucide="target"></i>
+                            </div>
+
+                            <span class="stat-label">Precisión promedio</span>
+                            <strong id="statAccuracy">0%</strong>
+                            <small>Promedio de tus resultados</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon green">
+                                <i data-lucide="check-circle-2"></i>
+                            </div>
+
+                            <span class="stat-label">Respuestas correctas</span>
+                            <strong id="statCorrect">0</strong>
+                            <small>En todos tus ensayos</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon orange">
+                                <i data-lucide="clock-3"></i>
+                            </div>
+
+                            <span class="stat-label">Tiempo de estudio</span>
+                            <strong id="statTime">0 h</strong>
+                            <small>Tiempo acumulado en ensayos</small>
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- RENDIMIENTO -->
+                <section class="account-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label">ANÁLISIS</span>
+                            <h2>Rendimiento general</h2>
+                            <p>Distribución de tus respuestas.</p>
+                        </div>
+
+                        <div class="card-heading-icon">
+                            <i data-lucide="chart-pie"></i>
+                        </div>
+                    </div>
+
+                    <div class="performance-card">
+
+                        <div class="performance-item">
+
+                            <div class="performance-heading">
+                                <span>
+                                    <span class="legend-dot correct-dot"></span>
+                                    Correctas
+                                </span>
+
+                                <strong id="performanceCorrect">0</strong>
+                            </div>
+
+                            <div class="performance-track">
+                                <div
+                                    id="barCorrect"
+                                    class="performance-fill correct-fill"
+                                    style="width: 0%"
+                                ></div>
+                            </div>
+
+                        </div>
+
+                        <div class="performance-item">
+
+                            <div class="performance-heading">
+                                <span>
+                                    <span class="legend-dot incorrect-dot"></span>
+                                    Incorrectas
+                                </span>
+
+                                <strong id="performanceIncorrect">0</strong>
+                            </div>
+
+                            <div class="performance-track">
+                                <div
+                                    id="barIncorrect"
+                                    class="performance-fill incorrect-fill"
+                                    style="width: 0%"
+                                ></div>
+                            </div>
+
+                        </div>
+
+                        <div class="performance-item">
+
+                            <div class="performance-heading">
+                                <span>
+                                    <span class="legend-dot unanswered-dot"></span>
+                                    Sin responder
+                                </span>
+
+                                <strong id="performanceUnanswered">0</strong>
+                            </div>
+
+                            <div class="performance-track">
+                                <div
+                                    id="barUnanswered"
+                                    class="performance-fill unanswered-fill"
+                                    style="width: 0%"
+                                ></div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- HISTORIAL -->
+                <section class="account-card">
+
+                    <div class="card-heading history-heading">
+
+                        <div>
+                            <span class="section-label">TUS EVALUACIONES</span>
+                            <h2>Historial de ensayos</h2>
+                            <p>
+                                Consulta los resultados de tus evaluaciones anteriores.
+                            </p>
+                        </div>
+
+                        <div class="history-filters">
+                            <label for="filterType" class="sr-only">
+                                Filtrar por prueba
+                            </label>
+
+                            <select id="filterType">
+                                <option value="all">Todas las pruebas</option>
+                                <option value="m1">Matemática 1</option>
+                                <option value="m2">Matemática 2</option>
+                                <option value="cl">Competencia Lectora</option>
+                                <option value="cs">Ciencias</option>
+                                <option value="hcs">Historia y Ciencias Sociales</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div id="historyList" class="history-list"></div>
+
+                    <div id="historyEmpty" class="history-empty" hidden>
+
+                        <div class="state-icon">
+                            <i data-lucide="clipboard-list"></i>
+                        </div>
+
+                        <h3>Aún no tienes ensayos registrados</h3>
+
+                        <p>
+                            Cuando finalices tu primer ensayo, sus resultados
+                            aparecerán aquí.
+                        </p>
+
+                        <a href="/ensayos/" class="account-primary-button">
+                            Explorar ensayos
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/session.js"></script>
+    <script type="module" src="/js/progreso.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        });
+    </script>
+
+</body>
+</html>

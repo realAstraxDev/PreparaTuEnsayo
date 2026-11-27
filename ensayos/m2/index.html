@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12316B">
+
+    <title>Ensayo M2 | PreparaTuEnsayo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/m2.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+<script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['\\(', '\\)']],
+            displayMath: [['\\[', '\\]']],
+            packages: {'[+]': ['ams']}
+        },
+        chtml: {
+            scale: 1.1,
+            displayAlign: 'center',
+            displayIndent: '0'
+        },
+        options: {
+            skipHtmlTags: [
+                'script', 'noscript', 'style',
+                'textarea', 'pre', 'code'
+            ]
+        },
+        startup: {
+            typeset: false
+        }
+    };
+</script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <script src="/js/m2.js" defer></script>
+    <script src="/js/auth-modal.js" defer></script>
+</head>
+
+<body class="m2-page">
+
+    <header class="m2-header">
+        <a href="/" class="m2-brand">
+            <span class="m2-brand-icon">P</span>
+            <span>PreparaTuEnsayo</span>
+        </a>
+
+        <div class="m2-header-right">
+            <span class="m2-exam-label">Competencia Matemática 2</span>
+            <a href="/ensayos/" class="m2-back-link">
+                <i data-lucide="arrow-left"></i>
+                Volver a ensayos
+            </a>
+        </div>
+    </header>
+
+    <main class="m2-container">
+
+        <section class="m2-heading">
+            <div>
+                <span class="m2-eyebrow">SIMULADOR PAES</span>
+                <h1>Ensayo de Matemática M2</h1>
+                <p>Practica, revisa tus procedimientos y mide tu progreso.</p>
+            </div>
+
+            <div class="m2-timer">
+                <i data-lucide="clock-3"></i>
+                <div>
+                    <small>Tiempo restante</small>
+                    <strong id="timer">02:20:00</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- ESTADÍSTICAS -->
+        <section class="m2-stats">
+
+            <article class="m2-stat-card">
+                <div class="m2-stat-icon blue">
+                    <i data-lucide="clipboard-list"></i>
+                </div>
+                <div>
+                    <span>Respondidas</span>
+                    <strong id="answered-count">0 / 55</strong>
+                </div>
+            </article>
+
+            <article class="m2-stat-card">
+                <div class="m2-stat-icon green">
+                    <i data-lucide="check-circle-2"></i>
+                </div>
+                <div>
+                    <span>Correctas</span>
+                    <strong id="correct-count">0</strong>
+                </div>
+            </article>
+
+            <article class="m2-stat-card">
+                <div class="m2-stat-icon red">
+                    <i data-lucide="x-circle"></i>
+                </div>
+                <div>
+                    <span>Incorrectas</span>
+                    <strong id="wrong-count">0</strong>
+                </div>
+            </article>
+
+            <article class="m2-stat-card">
+                <div class="m2-stat-icon purple">
+                    <i data-lucide="target"></i>
+                </div>
+                <div>
+                    <span>Precisión</span>
+                    <strong id="accuracy-count">0%</strong>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- PROGRESO -->
+        <section class="m2-progress-card">
+            <div class="m2-progress-info">
+                <strong>Progreso del ensayo</strong>
+                <span id="progress-label">0 de 55 preguntas respondidas</span>
+            </div>
+
+            <div class="m2-progress-track">
+                <div class="m2-progress-fill" id="progress-fill"></div>
+            </div>
+        </section>
+
+
+
+           <section class="m2-navigation-card">
+            <div class="m2-navigation-heading">
+                <div>
+                    <h3>Navegación de preguntas</h3>
+                    <p>Selecciona una pregunta para ir directamente a ella.</p>
+                </div>
+                <span id="navigation-count">0 / 55</span>
+            </div>
+
+            <div class="m2-question-grid" id="question-grid"></div>
+
+            <div class="m2-legend">
+                <span><i class="legend-dot answered"></i> Respondida</span>
+                <span><i class="legend-dot current"></i> Actual</span>
+                <span><i class="legend-dot unanswered"></i> Sin responder</span>
+            </div>
+        </section>
+        <!-- PREGUNTA -->
+        <section class="m2-question-card">
+
+            <div class="m2-question-top">
+                <div>
+                    <span class="m2-question-number" id="question-number">
+                        PREGUNTA 1 DE 55
+                    </span>
+                    <span class="m2-topic" id="question-topic">
+                        Matemática
+                    </span>
+                </div>
+
+                <span class="m2-status" id="question-status">
+                    Sin responder
+                </span>
+            </div>
+
+            <div class="m2-question-content">
+                <h2 id="question-text">Cargando pregunta...</h2>
+            </div>
+
+            <!-- HERRAMIENTAS -->
+            <div class="m2-tools">
+
+                <button class="m2-tool-button" id="formula-button">
+                    <i data-lucide="calculator"></i>
+                    Observar fórmula aplicable
+                </button>
+
+                <button class="m2-tool-button" id="solution-button">
+                    <i data-lucide="book-open-check"></i>
+                    Ver resolución
+                </button>
+
+            </div>
+
+            <div class="m2-explanation hidden" id="formula-panel">
+                <div class="m2-explanation-title">
+                    <i data-lucide="function-square"></i>
+                    Fórmula aplicable
+                </div>
+                <p id="formula-text"></p>
+            </div>
+
+           
+<div class="m2-explanation solution-panel hidden" id="solution-panel">
+
+    <div class="m2-explanation-title">
+        <i data-lucide="lightbulb"></i>
+        Resolución paso a paso
+    </div>
+
+    <div id="solution-text" class="m2-solution-steps"></div>
+
+    <div class="m2-correct-answer" id="correct-answer"></div>
+
+</div>
+
+
+            <!-- ALTERNATIVAS -->
+            <div class="m2-alternatives" id="alternatives"></div>
+
+            <div class="m2-question-footer">
+                <button class="m2-nav-button secondary" id="previous-button">
+                    <i data-lucide="chevron-left"></i>
+                    Anterior
+                </button>
+
+                <span id="question-counter">1 / 55</span>
+
+                <button class="m2-nav-button primary" id="next-button">
+                    Siguiente
+                    <i data-lucide="chevron-right"></i>
+                </button>
+            </div>
+
+        </section>
+
+        <!-- NAVEGACIÓN DE PREGUNTAS -->
+     
+
+        <section class="m2-finish-section">
+            <div>
+                <h3>¿Terminaste tu ensayo?</h3>
+                <p>Puedes finalizarlo y revisar tu resumen de resultados.</p>
+            </div>
+
+            <button class="m2-finish-button" id="finish-button">
+                Finalizar ensayo
+                <i data-lucide="flag"></i>
+            </button>
+        </section>
+
+    </main>
+
+    <!-- MODAL DE CARGA -->
+    <div class="m2-modal-overlay" id="loading-modal">
+        <div class="m2-modal">
+            <div class="m2-loader"></div>
+            <h2>Seleccionando preguntas</h2>
+            <p>Estamos preparando tu ensayo de Matemática M2.</p>
+            <span>Esto puede tomar unos segundos...</span>
+        </div>
+    </div>
+
+    <!-- MODAL DE RESULTADOS -->
+    <div class="m2-modal-overlay hidden" id="results-modal">
+        <div class="m2-modal results-modal">
+            <div class="m2-result-icon">
+                <i data-lucide="graduation-cap"></i>
+            </div>
+
+            <h2>Ensayo finalizado</h2>
+            <p>Este es el resumen de tu rendimiento.</p>
+
+            <div class="m2-result-grid">
+                <div>
+                    <span>Respondidas</span>
+                    <strong id="result-answered">0</strong>
+                </div>
+                <div>
+                    <span>Correctas</span>
+                    <strong id="result-correct">0</strong>
+                </div>
+                <div>
+                    <span>Incorrectas</span>
+                    <strong id="result-wrong">0</strong>
+                </div>
+                <div>
+                    <span>Precisión</span>
+                    <strong id="result-accuracy">0%</strong>
+                </div>
+            </div>
+
+            <button class="m2-finish-button" id="close-results">
+                Cerrar resumen
+            </button>
+        </div>
+    </div>
+
+    <footer class="m2-footer">
+        <p>© <span id="current-year"></span> PreparaTuEnsayo. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

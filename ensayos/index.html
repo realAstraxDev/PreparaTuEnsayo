@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12316B">
+
+    <title>Ensayos PAES - PreparaTuEnsayo</title>
+    <meta name="description" content="Practica para la PAES con ensayos de Matemática M1, Matemática M2, Competencia Lectora, Ciencias e Historia.">
+
+    <link rel="icon" href="/assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/ensayos.css">
+    <link rel="stylesheet" href="/css/session.css">
+
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="/" class="brand">
+                <span class="brand-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </span>
+                <span>Prepara<span>TuEnsayo</span></span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="/" class="nav-link">Inicio</a>
+                <a href="/recursos/" class="nav-link">Recursos</a>
+                <a href="/ensayos/" class="nav-link active">Ensayos</a>
+                <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+                <div class="account-wrapper" id="accountWrapper">
+                    <button
+                        class="nav-cta"
+                        id="accountButton"
+                        type="button"
+                        data-auth-start
+                        aria-expanded="false"
+                        aria-haspopup="true"
+                    >
+                        Comenzar
+                    </button>
+
+                    <div class="account-dropdown" id="accountDropdown" hidden>
+                        <a href="/cuenta/" class="account-option">
+                            <i data-lucide="user-round"></i>
+                            <span>Mi cuenta</span>
+                        </a>
+
+                        <a href="/cuenta/progreso/" class="account-option">
+                            <i data-lucide="chart-no-axes-column-increasing"></i>
+                            <span>Mi progreso</span>
+                        </a>
+
+                        <div class="account-divider"></div>
+
+                        <button
+                            class="account-option logout-option"
+                            id="logoutButton"
+                            type="button"
+                        >
+                            <i data-lucide="log-out"></i>
+                            <span>Cerrar sesión</span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+       
+
+
+        <!-- HERO -->
+        <section class="exam-hero">
+            <div class="container exam-hero-inner">
+
+                <div class="exam-hero-content">
+                    <span class="section-eyebrow">
+                        <i data-lucide="book-open-check"></i>
+                        PREPARACIÓN PAES
+                    </span>
+
+                    <h1>
+                        Tu próximo resultado
+                        <span>comienza aquí.</span>
+                    </h1>
+
+                    <p>
+                        Practica con ensayos diseñados para ayudarte a
+                        preparar la PAES. Pon a prueba tus conocimientos,
+                        identifica tus oportunidades de mejora y avanza
+                        a tu propio ritmo.
+                    </p>
+
+                    <a href="#catalogo" class="hero-button">
+                        Explorar ensayos
+                        <i data-lucide="arrow-down"></i>
+                    </a>
+
+                    <div class="hero-trust">
+                        <div class="trust-item">
+                            <i data-lucide="target"></i>
+                            <span>Practica a tu ritmo</span>
+                        </div>
+
+                        <div class="trust-item">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                            <span>Evalúa tu progreso</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exam-hero-visual">
+                    <div class="hero-decoration hero-decoration-one"></div>
+                    <div class="hero-decoration hero-decoration-two"></div>
+
+                    <div class="hero-main-card">
+                        <div class="hero-card-top">
+                            <div class="hero-card-icon">
+                                <i data-lucide="clipboard-check"></i>
+                            </div>
+                            <span>PREPARATUENSAYO</span>
+                        </div>
+
+                        <div class="hero-card-title">
+                            <h3>Prepárate para tu futuro</h3>
+                            <p>Cada práctica cuenta.</p>
+                        </div>
+
+                        <div class="hero-progress">
+                            <div class="hero-progress-info">
+                                <span>Tu preparación</span>
+                                <strong>En progreso</strong>
+                            </div>
+                            <div class="hero-progress-track">
+                                <div class="hero-progress-fill"></div>
+                            </div>
+                        </div>
+
+                        <div class="hero-card-bottom">
+                            <div>
+                                <i data-lucide="book-open"></i>
+                                <span>Ensayos PAES</span>
+                            </div>
+                            <i data-lucide="arrow-up-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-card-top">
+                        <div class="floating-icon">
+                            <i data-lucide="brain"></i>
+                        </div>
+                        <div>
+                            <strong>Aprende</strong>
+                            <span>Con cada pregunta</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+                        <div class="floating-icon">
+                            <i data-lucide="trending-up"></i>
+                        </div>
+                        <div>
+                            <strong>Mejora</strong>
+                            <span>Evalúa tus avances</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATÁLOGO -->
+        <section class="exam-catalog section-padding" id="catalogo">
+            <div class="container">
+
+                <div class="catalog-heading">
+                    <div>
+                        <span class="section-eyebrow">CATÁLOGO DE PRUEBAS</span>
+                        <h2>Encuentra tu próximo ensayo</h2>
+                        <p>
+                            Selecciona la prueba que deseas practicar
+                            y comienza tu preparación.
+                        </p>
+                    </div>
+
+                    <div class="catalog-count">
+                        <i data-lucide="layers"></i>
+                        <span id="resultsCount">5 pruebas</span>
+                    </div>
+                </div>
+
+
+                <!-- BUSCADOR -->
+                <div class="catalog-toolbar">
+
+                    <div class="exam-search">
+                        <i data-lucide="search"></i>
+                        <input
+                            type="search"
+                            id="examSearch"
+                            placeholder="Buscar una prueba..."
+                            autocomplete="off"
+                            aria-label="Buscar ensayos"
+                        >
+                        <kbd>ESC</kbd>
+                    </div>
+
+                    <div class="category-filters" id="categoryFilters">
+                        <button
+                            class="filter-button active"
+                            type="button"
+                            data-filter="all"
+                        >
+                            Todas
+                        </button>
+
+                        <button
+                            class="filter-button"
+                            type="button"
+                            data-filter="matematica"
+                        >
+                            Matemática
+                        </button>
+
+                        <button
+                            class="filter-button"
+                            type="button"
+                            data-filter="lectora"
+                        >
+                            Lectora
+                        </button>
+
+                        <button
+                            class="filter-button"
+                            type="button"
+                            data-filter="ciencias"
+                        >
+                            Ciencias
+                        </button>
+
+                        <button
+                            class="filter-button"
+                            type="button"
+                            data-filter="historia"
+                        >
+                            Historia
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETAS -->
+                <div class="catalog-grid" id="examGrid">
+
+                    <!-- MATEMÁTICA M1 -->
+                    <article
+                        class="catalog-card mathematics-card"
+                        data-category="matematica"
+                        data-search="matematica m1 competencia matematica 1 obligatoria"
+                    >
+                        <div class="catalog-card-top">
+                            <div class="exam-icon mathematics-icon">
+                                <i data-lucide="calculator"></i>
+                            </div>
+
+                            <span class="exam-category">MATEMÁTICA</span>
+                        </div>
+
+                        <div class="catalog-card-content">
+                            <h3>Competencia Matemática 1</h3>
+
+                            <p class="exam-abbreviation">M1</p>
+
+                            <p class="exam-description">
+                                Desarrolla tus habilidades matemáticas
+                                y practica los contenidos fundamentales
+                                de la prueba obligatoria.
+                            </p>
+
+                            <div class="exam-details">
+                                <span>
+                                    <i data-lucide="clock"></i>
+                                    Tiempo oficial
+                                </span>
+                                <span>
+                                    <i data-lucide="book-open"></i>
+                                    Matemática
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card-footer">
+                            <span class="availability upcoming">
+                                <span></span>
+                                Próximamente
+                            </span>
+
+                            <a href="/ensayos/m1/" class="catalog-link">
+                                Ver ensayo
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- MATEMÁTICA M2 -->
+                    <article
+                        class="catalog-card mathematics-card"
+                        data-category="matematica"
+                        data-search="matematica m2 competencia matematica 2 electiva"
+                    >
+                        <div class="catalog-card-top">
+                            <div class="exam-icon mathematics-icon">
+                                <i data-lucide="sigma"></i>
+                            </div>
+
+                            <span class="exam-category">MATEMÁTICA</span>
+                        </div>
+
+                        <div class="catalog-card-content">
+                            <h3>Competencia Matemática 2</h3>
+
+                            <p class="exam-abbreviation">M2</p>
+
+                            <p class="exam-description">
+                                Enfrenta problemas matemáticos de mayor
+                                complejidad y demuestra tus conocimientos
+                                en los distintos ejes temáticos.
+                            </p>
+
+                            <div class="exam-details">
+                                <span>
+                                    <i data-lucide="clock"></i>
+                                    Tiempo oficial
+                                </span>
+                                <span>
+                                    <i data-lucide="book-open"></i>
+                                    Matemática avanzada
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card-footer">
+                            <span class="availability available">
+                                <span></span>
+                                Disponible
+                            </span>
+
+                            <a href="/ensayos/m2/" class="catalog-link">
+                                Comenzar ensayo
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- COMPETENCIA LECTORA -->
+                    <article
+                        class="catalog-card reading-card"
+                        data-category="lectora"
+                        data-search="competencia lectora lenguaje comprension lectura textos"
+                    >
+                        <div class="catalog-card-top">
+                            <div class="exam-icon reading-icon">
+                                <i data-lucide="book-open-text"></i>
+                            </div>
+
+                            <span class="exam-category">LENGUAJE</span>
+                        </div>
+
+                        <div class="catalog-card-content">
+                            <h3>Competencia Lectora</h3>
+
+                            <p class="exam-abbreviation">CL</p>
+
+                            <p class="exam-description">
+                                Fortalece tu comprensión de lectura,
+                                interpretación de textos y capacidad
+                                de análisis.
+                            </p>
+
+                            <div class="exam-details">
+                                <span>
+                                    <i data-lucide="clock"></i>
+                                    Tiempo oficial
+                                </span>
+                                <span>
+                                    <i data-lucide="book-open"></i>
+                                    Comprensión lectora
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card-footer">
+                            <span class="availability upcoming">
+                                <span></span>
+                                Próximamente
+                            </span>
+
+                            <a href="/ensayos/lectora/" class="catalog-link">
+                                Ver ensayo
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- CIENCIAS -->
+                    <article
+                        class="catalog-card science-card"
+                        data-category="ciencias"
+                        data-search="ciencias biologia fisica quimica ciencias naturales"
+                    >
+                        <div class="catalog-card-top">
+                            <div class="exam-icon science-icon">
+                                <i data-lucide="microscope"></i>
+                            </div>
+
+                            <span class="exam-category">CIENCIAS</span>
+                        </div>
+
+                        <div class="catalog-card-content">
+                            <h3>Ciencias</h3>
+
+                            <p class="exam-abbreviation">CIENCIAS</p>
+
+                            <p class="exam-description">
+                                Repasa contenidos científicos y aplica
+                                tus conocimientos en biología, física
+                                y química.
+                            </p>
+
+                            <div class="exam-details">
+                                <span>
+                                    <i data-lucide="clock"></i>
+                                    Tiempo oficial
+                                </span>
+                                <span>
+                                    <i data-lucide="flask-conical"></i>
+                                    Ciencias naturales
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card-footer">
+                            <span class="availability upcoming">
+                                <span></span>
+                                Próximamente
+                            </span>
+
+                            <a href="/ensayos/ciencias/" class="catalog-link">
+                                Ver ensayo
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- HISTORIA -->
+                    <article
+                        class="catalog-card history-card"
+                        data-category="historia"
+                        data-search="historia geografia ciencias sociales historia geografia"
+                    >
+                        <div class="catalog-card-top">
+                            <div class="exam-icon history-icon">
+                                <i data-lucide="landmark"></i>
+                            </div>
+
+                            <span class="exam-category">HISTORIA</span>
+                        </div>
+
+                        <div class="catalog-card-content">
+                            <h3>Historia y Ciencias Sociales</h3>
+
+                            <p class="exam-abbreviation">HCS</p>
+
+                            <p class="exam-description">
+                                Analiza procesos históricos, geográficos
+                                y sociales para fortalecer tu preparación.
+                            </p>
+
+                            <div class="exam-details">
+                                <span>
+                                    <i data-lucide="clock"></i>
+                                    Tiempo oficial
+                                </span>
+                                <span>
+                                    <i data-lucide="globe"></i>
+                                    Ciencias sociales
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card-footer">
+                            <span class="availability upcoming">
+                                <span></span>
+                                Próximamente
+                            </span>
+
+                            <a href="/ensayos/historia/" class="catalog-link">
+                                Ver ensayo
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+
+                <!-- SIN RESULTADOS -->
+                <div class="no-results" id="noResults" hidden>
+                    <div class="no-results-icon">
+                        <i data-lucide="search-x"></i>
+                    </div>
+
+                    <h3>No encontramos resultados</h3>
+
+                    <p>
+                        Prueba con otro término o cambia los filtros
+                        de búsqueda.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="reset-button"
+                        id="resetFilters"
+                    >
+                        Limpiar filtros
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONSEJO -->
+        <section class="exam-tip-section">
+            <div class="container">
+                <div class="exam-tip">
+                    <div class="tip-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+
+                    <div class="tip-content">
+                        <span>UN CONSEJO PARA TU PREPARACIÓN</span>
+                        <h3>La constancia es más importante que la velocidad.</h3>
+                        <p>
+                            Practica regularmente, revisa tus respuestas
+                            y dedica tiempo a comprender los contenidos
+                            que necesitas reforzar.
+                        </p>
+                    </div>
+
+                    <div class="tip-decoration">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="/" class="brand">
+                        <span class="brand-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+                        <span>Prepara<span>TuEnsayo</span></span>
+                    </a>
+
+                    <p>
+                        Una herramienta para acompañarte en tu camino
+                        de preparación para la PAES.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Explora</h4>
+                    <a href="/">Inicio</a>
+                    <a href="/ensayos/">Ensayos</a>
+                    <a href="/recursos/">Recursos</a>
+                    <a href="/nosotros/">Nosotros</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Ensayos</h4>
+                    <a href="/ensayos/m1/">Matemática M1</a>
+                    <a href="/ensayos/m2/">Matemática M2</a>
+                    <a href="/ensayos/lectora/">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias/">Ciencias</a>
+                    <a href="/ensayos/historia/">Historia</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Tu preparación</h4>
+                    <a href="/login/">Iniciar sesión</a>
+                    <a href="/registro/">Crear cuenta</a>
+                    <a href="/progreso/">Mi progreso</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    © <span id="currentYear"></span> PreparaTuEnsayo.
+                    Todos los derechos reservados.
+                </p>
+
+                <span>Hecho para acompañar tu preparación.</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script src="/js/app.js" defer></script>
+    <script src="/js/ensayos.js" defer></script>
+    <script type="module" src="/js/session.js"></script>
+
+</body>
+</html>

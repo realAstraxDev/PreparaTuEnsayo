@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recursos de estudio - PreparaTuEnsayo</title>
+    <meta name="description" content="Encuentra recursos y materiales de apoyo para preparar las pruebas PAES en PreparaTuEnsayo.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/recursos.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="/" class="brand">
+                <span class="brand-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </span>
+
+                <span>
+                    Prepara<span>TuEnsayo</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Abrir menú" aria-expanded="false">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="/" class="nav-link">Inicio</a>
+                <a href="/recursos/" class="nav-link active">Recursos</a>
+                <a href="/ensayos/" class="nav-link">Ensayos</a>
+                <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+                <div class="account-wrapper" id="accountWrapper">
+
+                    <button class="nav-cta"
+                            id="accountButton"
+                            type="button"
+                            data-auth-start
+                            aria-expanded="false"
+                            aria-haspopup="true">
+                        Comenzar
+                    </button>
+
+                    <div class="account-dropdown" id="accountDropdown" hidden>
+
+                        <a href="/cuenta/" class="account-option">
+                            <i data-lucide="user-round"></i>
+                            <span>Mi cuenta</span>
+                        </a>
+
+                        <a href="/cuenta/progreso/" class="account-option">
+                            <i data-lucide="chart-no-axes-column-increasing"></i>
+                            <span>Mi progreso</span>
+                        </a>
+
+                        <div class="account-divider"></div>
+
+                        <button class="account-option logout-option"
+                                id="logoutButton" type="button">
+                            <i data-lucide="log-out"></i>
+                            <span>Cerrar sesión</span>
+                        </button>
+
+                    </div>
+                </div>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="resources-hero">
+            <div class="container">
+
+                <div class="resources-hero-content">
+
+                    <span class="resources-eyebrow">
+                        <i data-lucide="library"></i>
+                        CENTRO DE APRENDIZAJE
+                    </span>
+
+                    <h1>
+                        Recursos para
+                        <span>llegar más preparado.</span>
+                    </h1>
+
+                    <p>
+                        Encuentra materiales de apoyo, contenidos y
+                        herramientas que te ayudarán a reforzar tus
+                        conocimientos durante tu preparación PAES.
+                    </p>
+
+                    <div class="resources-search">
+                        <i data-lucide="search"></i>
+
+                        <input
+                            type="search"
+                            id="resourceSearch"
+                            placeholder="¿Qué necesitas estudiar?"
+                            aria-label="Buscar recursos">
+
+                        <button id="searchButton" type="button">
+                            Buscar
+                        </button>
+                    </div>
+
+                    <div class="search-suggestions">
+                        <span>Explorar:</span>
+                        <button data-search="matemática">Matemática</button>
+                        <button data-search="lectora">Lectora</button>
+                        <button data-search="ciencias">Ciencias</button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+        <section class="resource-categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">EXPLORA</span>
+                    <h2>¿Qué quieres reforzar?</h2>
+                    <p>
+                        Accede directamente a los recursos según
+                        el área que estés preparando.
+                    </p>
+                </div>
+
+                <div class="category-grid">
+
+                    <button class="category-card" data-category="matematica">
+                        <span class="category-icon category-math">
+                            <i data-lucide="calculator"></i>
+                        </span>
+                        <strong>Matemática</strong>
+                        <span>M1 y M2</span>
+                        <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                    </button>
+
+                    <button class="category-card" data-category="lectora">
+                        <span class="category-icon category-reading">
+                            <i data-lucide="book-open"></i>
+                        </span>
+                        <strong>Competencia Lectora</strong>
+                        <span>Comprensión y análisis</span>
+                        <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                    </button>
+
+                    <button class="category-card" data-category="ciencias">
+                        <span class="category-icon category-science">
+                            <i data-lucide="flask-conical"></i>
+                        </span>
+                        <strong>Ciencias</strong>
+                        <span>Biología, Física y Química</span>
+                        <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                    </button>
+
+                    <button class="category-card" data-category="historia">
+                        <span class="category-icon category-history">
+                            <i data-lucide="landmark"></i>
+                        </span>
+                        <strong>Historia</strong>
+                        <span>Historia y Ciencias Sociales</span>
+                        <i data-lucide="arrow-up-right" class="category-arrow"></i>
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BIBLIOTECA -->
+        <section class="resource-library" id="biblioteca">
+            <div class="container">
+
+                <div class="library-heading">
+
+                    <div>
+                        <span class="section-label">BIBLIOTECA</span>
+                        <h2>Material de estudio</h2>
+                        <p>
+                            Explora los recursos disponibles para tu preparación.
+                        </p>
+                    </div>
+
+                    <div class="library-count">
+                        <i data-lucide="files"></i>
+                        <span id="resourceCount">8 recursos</span>
+                    </div>
+
+                </div>
+
+
+                <!-- FILTROS -->
+                <div class="resource-filters" id="resourceFilters">
+
+                    <button class="filter-button active" data-filter="todos">
+                        Todos
+                    </button>
+
+                    <button class="filter-button" data-filter="matematica">
+                        Matemática
+                    </button>
+
+                    <button class="filter-button" data-filter="lectora">
+                        Lectora
+                    </button>
+
+                    <button class="filter-button" data-filter="ciencias">
+                        Ciencias
+                    </button>
+
+                    <button class="filter-button" data-filter="historia">
+                        Historia
+                    </button>
+
+                    <button class="filter-button" data-filter="general">
+                        Generales
+                    </button>
+
+                </div>
+
+
+                <!-- TARJETAS -->
+                <div class="resources-grid" id="resourcesGrid">
+
+                    <article class="resource-card"
+                             data-category="matematica"
+                             data-title="Formulario de matemática">
+
+                        <div class="resource-cover cover-math">
+                            <span class="resource-type">FORMULARIO</span>
+                            <i data-lucide="calculator"></i>
+                            <span class="cover-caption">MATEMÁTICA</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Matemática</span>
+                                <span>Material de apoyo</span>
+                            </div>
+
+                            <h3>Formulario de Matemática</h3>
+
+                            <p>
+                                Espacio para reunir fórmulas y conceptos
+                                matemáticos importantes para el estudio.
+                            </p>
+
+                            <a href="/recursos/formulario-matematica/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="matematica"
+                             data-title="Guía de matemática M1">
+
+                        <div class="resource-cover cover-math-light">
+                            <span class="resource-type">GUÍA</span>
+                            <i data-lucide="sigma"></i>
+                            <span class="cover-caption">M1</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Matemática</span>
+                                <span>M1</span>
+                            </div>
+
+                            <h3>Guía de Matemática M1</h3>
+
+                            <p>
+                                Material de repaso para organizar el estudio
+                                de los contenidos de Matemática 1.
+                            </p>
+
+                            <a href="/recursos/guia-m1/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="matematica"
+                             data-title="Guía de matemática M2">
+
+                        <div class="resource-cover cover-purple">
+                            <span class="resource-type">GUÍA</span>
+                            <i data-lucide="function-square"></i>
+                            <span class="cover-caption">M2</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Matemática</span>
+                                <span>M2</span>
+                            </div>
+
+                            <h3>Guía de Matemática M2</h3>
+
+                            <p>
+                                Apoyo para repasar contenidos y conceptos
+                                de Matemática 2.
+                            </p>
+
+                            <a href="/recursos/guia-m2/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="lectora"
+                             data-title="Estrategias de comprensión lectora">
+
+                        <div class="resource-cover cover-reading">
+                            <span class="resource-type">MATERIAL</span>
+                            <i data-lucide="book-open-check"></i>
+                            <span class="cover-caption">LECTURA</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Lectora</span>
+                                <span>Comprensión</span>
+                            </div>
+
+                            <h3>Estrategias de comprensión lectora</h3>
+
+                            <p>
+                                Material para trabajar la comprensión,
+                                interpretación y análisis de textos.
+                            </p>
+
+                            <a href="/recursos/comprension-lectora/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="ciencias"
+                             data-title="Repaso de biología">
+
+                        <div class="resource-cover cover-science">
+                            <span class="resource-type">GUÍA</span>
+                            <i data-lucide="dna"></i>
+                            <span class="cover-caption">BIOLOGÍA</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Ciencias</span>
+                                <span>Biología</span>
+                            </div>
+
+                            <h3>Repaso de Biología</h3>
+
+                            <p>
+                                Material de apoyo para organizar el repaso
+                                de conceptos y procesos biológicos.
+                            </p>
+
+                            <a href="/recursos/biologia/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="ciencias"
+                             data-title="Repaso de física">
+
+                        <div class="resource-cover cover-physics">
+                            <span class="resource-type">GUÍA</span>
+                            <i data-lucide="atom"></i>
+                            <span class="cover-caption">FÍSICA</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Ciencias</span>
+                                <span>Física</span>
+                            </div>
+
+                            <h3>Repaso de Física</h3>
+
+                            <p>
+                                Material para repasar principios,
+                                conceptos y fenómenos físicos.
+                            </p>
+
+                            <a href="/recursos/fisica/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="historia"
+                             data-title="Repaso de historia">
+
+                        <div class="resource-cover cover-history">
+                            <span class="resource-type">GUÍA</span>
+                            <i data-lucide="landmark"></i>
+                            <span class="cover-caption">HISTORIA</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>Historia</span>
+                                <span>Ciencias Sociales</span>
+                            </div>
+
+                            <h3>Repaso de Historia</h3>
+
+                            <p>
+                                Material de apoyo para organizar el estudio
+                                de los contenidos históricos y sociales.
+                            </p>
+
+                            <a href="/recursos/historia/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="resource-card"
+                             data-category="general"
+                             data-title="Planificación de estudio PAES">
+
+                        <div class="resource-cover cover-general">
+                            <span class="resource-type">ORGANIZACIÓN</span>
+                            <i data-lucide="calendar-check"></i>
+                            <span class="cover-caption">PLANIFICACIÓN</span>
+                        </div>
+
+                        <div class="resource-info">
+                            <div class="resource-meta">
+                                <span>General</span>
+                                <span>Organización</span>
+                            </div>
+
+                            <h3>Planificación de estudio PAES</h3>
+
+                            <p>
+                                Organiza tus sesiones de estudio y distribuye
+                                el tiempo que dedicarás a cada prueba.
+                            </p>
+
+                            <a href="/recursos/planificacion/"
+                               class="resource-link">
+                                Ver recurso
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+
+                <!-- SIN RESULTADOS -->
+                <div class="resources-empty" id="resourcesEmpty" hidden>
+                    <i data-lucide="search-x"></i>
+                    <h3>No encontramos recursos</h3>
+                    <p>
+                        Prueba con otro término o selecciona una categoría diferente.
+                    </p>
+
+                    <button id="clearFilters">
+                        Limpiar filtros
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CTA -->
+        <section class="resources-cta">
+            <div class="container">
+
+                <div class="resources-cta-card">
+
+                    <div>
+                        <span>¿LISTO PARA PONERTE A PRUEBA?</span>
+
+                        <h2>
+                            Complementa tu estudio con nuestros ensayos.
+                        </h2>
+
+                        <p>
+                            Pon en práctica lo aprendido y revisa tus
+                            resultados para seguir avanzando.
+                        </p>
+
+                        <a href="/ensayos/">
+                            Explorar ensayos
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <i data-lucide="book-open-check" class="resources-cta-icon"></i>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="/" class="brand footer-logo">
+                        <span class="brand-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+
+                        <span>
+                            Prepara<span>TuEnsayo</span>
+                        </span>
+                    </a>
+
+                    <p>
+                        Una plataforma educativa enfocada en acompañarte
+                        durante tu preparación para la PAES.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Plataforma</h4>
+                    <a href="/">Inicio</a>
+                    <a href="/recursos/">Recursos</a>
+                    <a href="/ensayos/">Ensayos</a>
+                    <a href="/progreso/">Mi progreso</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Pruebas PAES</h4>
+                    <a href="/ensayos/m1/">Matemática M1</a>
+                    <a href="/ensayos/m2/">Matemática M2</a>
+                    <a href="/ensayos/lectora/">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias/">Ciencias</a>
+                    <a href="/ensayos/historia/">Historia</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Información</h4>
+                    <a href="/nosotros/">Nosotros</a>
+                    <a href="/contacto/">Contacto</a>
+                    <a href="/privacidad/">Privacidad</a>
+                    <a href="/terminos/">Términos y condiciones</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 PreparaTuEnsayo. Todos los derechos reservados.</p>
+                <span>Hecho para acompañarte en tu preparación.</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <script src="/js/app.js" defer></script>
+    <script src="/js/recursos.js" defer></script>
+    <script type="module" src="/js/session.js"></script>
+
+</body>
+</html>

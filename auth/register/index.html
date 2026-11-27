@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12316B">
+
+    <title>Crear cuenta - PreparaTuEnsayo</title>
+    <meta name="description" content="Crea tu cuenta gratuita en PreparaTuEnsayo y comienza a preparar la PAES.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="stylesheet" href="/css/registro.css">
+
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+ <script type="module" src="/js/registro.js"></script>
+</head>
+
+<body>
+    <main class="login-page register-page">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+            <span>PreparaTu<span class="brand-highlight">Ensayo</span></span>
+        </a>
+
+        <section class="login-layout register-layout">
+
+            <div class="login-presentation register-presentation">
+                <span class="presentation-label">
+                    <i data-lucide="rocket"></i>
+                    COMIENZA TU PREPARACIÓN
+                </span>
+
+                <h1>Construye tu camino hacia <span>tus metas.</span></h1>
+
+                <p>
+                    Crea tu cuenta gratuita y organiza tu preparación PAES
+                    desde un solo lugar.
+                </p>
+
+                <div class="presentation-features">
+
+                    <div class="feature">
+                        <span class="feature-icon">
+                            <i data-lucide="clipboard-check"></i>
+                        </span>
+                        <div>
+                            <strong>Ensayos de práctica</strong>
+                            <small>Entrena con diferentes pruebas y preguntas.</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                        </span>
+                        <div>
+                            <strong>Tu progreso personal</strong>
+                            <small>Consulta tus resultados y avances.</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">
+                            <i data-lucide="book-open-check"></i>
+                        </span>
+                        <div>
+                            <strong>Todo en un mismo lugar</strong>
+                            <small>Accede a tus recursos de preparación.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="presentation-decoration decoration-one"></div>
+                <div class="presentation-decoration decoration-two"></div>
+            </div>
+
+            <div class="login-card register-card">
+
+                <div class="card-heading">
+                    <div class="card-icon">
+                        <i data-lucide="user-plus"></i>
+                    </div>
+
+                    <h2>Crea tu cuenta</h2>
+                    <p>Completa tus datos para comenzar.</p>
+                </div>
+
+                <form id="register-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+
+                        <div class="input-wrapper">
+                            <i data-lucide="user-round"></i>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Tu nombre completo"
+                                autocomplete="name"
+                                maxlength="100"
+                                required
+                            >
+                        </div>
+
+                        <small class="field-error" id="name-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+
+                        <div class="input-wrapper">
+                            <i data-lucide="mail"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="nombre@correo.com"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                        <small class="field-error" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Contraseña</label>
+
+                        <div class="input-wrapper">
+                            <i data-lucide="lock-keyhole"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Crea una contraseña"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle="password"
+                                aria-label="Mostrar contraseña"
+                            >
+                                <i data-lucide="eye"></i>
+                            </button>
+                        </div>
+
+                        <div class="password-strength" id="password-strength">
+                            <div class="strength-track">
+                                <span id="strength-bar"></span>
+                            </div>
+                            <small id="strength-text">Mínimo 8 caracteres</small>
+                        </div>
+
+                        <small class="field-error" id="password-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirmar contraseña</label>
+
+                        <div class="input-wrapper">
+                            <i data-lucide="shield-check"></i>
+
+                            <input
+                                type="password"
+                                id="confirm-password"
+                                name="confirmPassword"
+                                placeholder="Repite tu contraseña"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle="confirm-password"
+                                aria-label="Mostrar confirmación de contraseña"
+                            >
+                                <i data-lucide="eye"></i>
+                            </button>
+                        </div>
+
+                        <small class="field-error" id="confirm-password-error"></small>
+                    </div>
+
+                    <div class="terms-group">
+                        <label class="terms-option">
+                            <input type="checkbox" id="terms" required>
+                            <span>
+                                Acepto los
+                                <a href="/terminos/">Términos y condiciones</a>
+                                y la
+                                <a href="/privacidad/">Política de privacidad</a>.
+                            </span>
+                        </label>
+
+                        <small class="field-error" id="terms-error"></small>
+                    </div>
+
+                    <div class="form-message" id="form-message" role="alert" aria-live="polite"></div>
+
+                    <button type="submit" class="login-button" id="register-button">
+                        <span>Crear mi cuenta</span>
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+
+                </form>
+
+                <div class="register-login">
+                    ¿Ya tienes una cuenta?
+                    <a href="/login/">Iniciar sesión</a>
+                </div>
+
+                <div class="register-guest">
+                    <a href="/ensayos/">
+                        <i data-lucide="user-round"></i>
+                        Explorar como invitado
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="login-footer">
+            <span>© 2026 PreparaTuEnsayo</span>
+            <span>Tu camino hacia la educación superior.</span>
+            <a href="/">Volver al inicio</a>
+        </footer>
+
+    </main>
+</body>
+</html>

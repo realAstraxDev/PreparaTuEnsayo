@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+       <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#12316B">
+
+    <title>404 - PreparaTuEnsayo</title>
+
+     <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/404.css">
+    <link rel="stylesheet" href="/css/session.css">
+
+     <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <main class="error-page">
+
+        <header class="header">
+    <div class="container navbar">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+
+            <span>
+                Prepara<span>TuEnsayo</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="nav-link active">Inicio</a>
+            <a href="/recursos/" class="nav-link">Recursos</a>
+            <a href="/ensayos/" class="nav-link">Ensayos</a>
+            <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+            <!-- ACCESO DE USUARIO -->
+            <div class="account-wrapper" id="accountWrapper">
+
+                <button
+                    class="nav-cta"
+                    id="accountButton"
+                    type="button"
+                    data-auth-start
+                    aria-expanded="false"
+                    aria-haspopup="true">
+                    Comenzar
+                </button>
+
+                <div class="account-dropdown" id="accountDropdown" hidden>
+
+                    <a href="/cuenta/" class="account-option">
+                        <i data-lucide="user-round"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-option">
+                        <i data-lucide="chart-no-axes-column-increasing"></i>
+                        <span>Mi progreso</span>
+                    </a>
+
+                    <div class="account-divider"></div>
+
+                    <button class="account-option logout-option"
+                            id="logoutButton" type="button">
+                        <i data-lucide="log-out"></i>
+                        <span>Cerrar sesión</span>
+                    </button>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+
+        <section class="error-content">
+
+            <div class="error-illustration">
+
+                <div class="illustration-circle circle-one"></div>
+                <div class="illustration-circle circle-two"></div>
+
+                <div class="error-number">404</div>
+
+                <div class="floating-card card-question">
+                    <i class="fa-solid fa-circle-question"></i>
+                </div>
+
+                <div class="floating-card card-book">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div class="floating-card card-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <div class="illustration-bottom">
+                    <span></span>
+                </div>
+
+            </div>
+
+            <div class="error-text">
+
+                <span class="error-label">
+                    <span class="status-dot"></span>
+                    ERROR 404
+                </span>
+
+                <h1>¡Ups! Esta página<br><span>no existe.</span></h1>
+
+                <p>
+                    Parece que te has perdido en el camino.
+                    La página que intentas visitar no está disponible,
+                    fue trasladada o quizás nunca existió.
+                </p>
+
+                <div class="error-actions">
+
+                    <a href="/" class="primary-action">
+                        <i class="fa-solid fa-house"></i>
+                        Volver al inicio
+                    </a>
+
+                    <a href="/ensayos/" class="secondary-action">
+                        Explorar ensayos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="error-help">
+                    <i class="fa-regular fa-lightbulb"></i>
+                    <span>No te preocupes, ¡todavía puedes continuar preparando tu PAES!</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="error-footer">
+
+            <div>
+                © <span id="currentYear"></span> PreparaTuEnsayo.
+                Todos los derechos reservados.
+            </div>
+
+            <div class="footer-links">
+                <a href="/">Inicio</a>
+                <a href="/ensayos/">Ensayos</a>
+                <a href="/nosotros/">Nosotros</a>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+<script type="module" src="/js/session.js"></script>
+    <script>
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>

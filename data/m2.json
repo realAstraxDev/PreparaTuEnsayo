@@ -1,0 +1,6907 @@
+{
+  "titulo": "Banco de práctica M2",
+  "version": 2,
+  "formato": "preparatuensayo-m2-v2",
+  "preguntas": [
+    {
+      "id": "m2-001",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{2}(4)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 2 para obtener 4.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(2^2=4\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-002",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{3}(27)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "3"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 3 para obtener 27.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(3^3=27\\), el logaritmo vale 3.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-003",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{4}(256)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 4 para obtener 256.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(4^4=256\\), el logaritmo vale 4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-004",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{5}(25)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "3"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 5 para obtener 25.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(5^2=25\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-005",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{6}(36)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "2"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 6 para obtener 36.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(6^2=36\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-006",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{7}(49)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "2"
+        },
+        {
+          "id": "B",
+          "texto": "3"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "7"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 7 para obtener 49.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(7^2=49\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-007",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{8}(32768)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6"
+        },
+        {
+          "id": "B",
+          "texto": "8"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "5"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 8 para obtener 32768.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(8^5=32768\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-008",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{9}(59049)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "9"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 9 para obtener 59049.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(9^5=59049\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-009",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{10}(100000)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "10"
+        },
+        {
+          "id": "B",
+          "texto": "6"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 10 para obtener 100000.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(10^5=100000\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-010",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{12}(248832)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "12"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 12 para obtener 248832.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(12^5=248832\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-011",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{2}(16)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "2"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 2 para obtener 16.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(2^4=16\\), el logaritmo vale 4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-012",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{3}(9)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "3"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 3 para obtener 9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(3^2=9\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-013",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{4}(1024)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 4 para obtener 1024.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(4^5=1024\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-014",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{5}(25)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 5 para obtener 25.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(5^2=25\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-015",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{6}(1296)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4"
+        },
+        {
+          "id": "B",
+          "texto": "3"
+        },
+        {
+          "id": "C",
+          "texto": "6"
+        },
+        {
+          "id": "D",
+          "texto": "5"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 6 para obtener 1296.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(6^4=1296\\), el logaritmo vale 4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-016",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{7}(16807)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6"
+        },
+        {
+          "id": "B",
+          "texto": "7"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 7 para obtener 16807.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(7^5=16807\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-017",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{8}(64)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "8"
+        },
+        {
+          "id": "B",
+          "texto": "3"
+        },
+        {
+          "id": "C",
+          "texto": "2"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 8 para obtener 64.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(8^2=64\\), el logaritmo vale 2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-018",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{9}(59049)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "9"
+        },
+        {
+          "id": "B",
+          "texto": "6"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 9 para obtener 59049.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(9^5=59049\\), el logaritmo vale 5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-019",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{10}(1000)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4"
+        },
+        {
+          "id": "B",
+          "texto": "10"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 10 para obtener 1000.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(10^3=1000\\), el logaritmo vale 3.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-020",
+      "eje": "Números · Logaritmos",
+      "enunciado": "¿Cuál es el valor de \\log_{11}(14641)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "11"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\log_b(a)=x \\iff \\(b^x=a\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Buscamos el exponente al que se debe elevar 11 para obtener 14641.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como \\(11^4=14641\\), el logaritmo vale 4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-021",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(2^x=4\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(2^2=4\\), se concluye que \\(x=2.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-022",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(3^x=27\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "27"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "3"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(3^3=27\\), se concluye que \\(x=3.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-023",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(5^x=625\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "625"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(5^4=625\\), se concluye que \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-024",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(10^x=10000\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "4"
+        },
+        {
+          "id": "C",
+          "texto": "10000"
+        },
+        {
+          "id": "D",
+          "texto": "3"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(10^4=10000\\), se concluye que \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-025",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(4^x=1024\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "6"
+        },
+        {
+          "id": "D",
+          "texto": "1024"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(4^5=1024\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-026",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(6^x=1296\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "4"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "1296"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(6^4=1296\\), se concluye que \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-027",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(7^x=16807\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4"
+        },
+        {
+          "id": "B",
+          "texto": "6"
+        },
+        {
+          "id": "C",
+          "texto": "16807"
+        },
+        {
+          "id": "D",
+          "texto": "5"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(7^5=16807\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-028",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(8^x=512\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "512"
+        },
+        {
+          "id": "B",
+          "texto": "4"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(8^3=512\\), se concluye que \\(x=3.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-029",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(9^x=59049\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "4"
+        },
+        {
+          "id": "C",
+          "texto": "6"
+        },
+        {
+          "id": "D",
+          "texto": "59049"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(9^5=59049\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-030",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(2^x=16\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "3"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "16"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(2^4=16\\), se concluye que \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-031",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(3^x=243\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "243"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(3^5=243\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-032",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(5^x=125\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "125"
+        },
+        {
+          "id": "C",
+          "texto": "2"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(5^3=125\\), se concluye que \\(x=3.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-033",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(10^x=100\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "100"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(10^2=100\\), se concluye que \\(x=2.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-034",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(4^x=1024\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "1024"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(4^5=1024\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-035",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(6^x=1296\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "1296"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(6^4=1296\\), se concluye que \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-036",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(7^x=16807\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "6"
+        },
+        {
+          "id": "C",
+          "texto": "16807"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(7^5=16807\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-037",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(8^x=32768\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6"
+        },
+        {
+          "id": "B",
+          "texto": "4"
+        },
+        {
+          "id": "C",
+          "texto": "32768"
+        },
+        {
+          "id": "D",
+          "texto": "5"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(8^5=32768\\), se concluye que \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-038",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(9^x=729\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "729"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(9^3=729\\), se concluye que \\(x=3.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-039",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(2^x=8\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "8"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(2^3=8\\), se concluye que \\(x=3.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-040",
+      "eje": "Números · Potencias",
+      "enunciado": "Si \\(3^x=9\\), ¿cuál es el valor de \\(x\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "9"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a^x=b\\): identificar el exponente que produce b",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Como \\(3^2=9\\), se concluye que \\(x=2.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-041",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 3x − 4 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -1\\) o \\(x = 4\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 1\\) o \\(x = -4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -4\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 3\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-1))(x − (4))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-1\\) o \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-042",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 1x − 20 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -5\\) o \\(x = 4\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -20\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 1\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 5\\) o \\(x = -4\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (5))(x − (-4))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=5\\) o \\(x=-4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-043",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 5x − 6 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -6\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -5\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 6\\) o \\(x = -1\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -6\\) o \\(x = 1\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-6))(x − (1))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-6\\) o \\(x=1.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-044",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 1x + 0 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 0\\) o \\(x = 1\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 0\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 1\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 0\\) o \\(x = -1\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (0))(x − (1))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=0\\) o \\(x=1.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-045",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 1x − 30 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 1\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -5\\) o \\(x = 6\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 5\\) o \\(x = -6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -30\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-5))(x − (6))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-5\\) o \\(x=6.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-046",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 5x + 4 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -1\\) o \\(x = -4\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 5\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 1\\) o \\(x = 4\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (1))(x − (4))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=1\\) o \\(x=4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-047",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 3x + 0 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -3\\) o \\(x = 0\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 3\\) o \\(x = 0\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 0\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -3\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-3))(x − (0))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-3\\) o \\(x=0.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-048",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 4x − 12 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 6\\) o \\(x = -2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -12\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -6\\) o \\(x = 2\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-6))(x − (2))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-6\\) o \\(x=2.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-049",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 7x + 6 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 7\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 6\\) o \\(x = 1\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -6\\) o \\(x = -1\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 6\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (6))(x − (1))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=6\\) o \\(x=1.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-050",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 1x − 12 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -3\\) o \\(x = 4\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -1\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -12\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 3\\) o \\(x = -4\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (3))(x − (-4))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=3\\) o \\(x=-4.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-051",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 2x − 24 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -4\\) o \\(x = 6\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -24\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 4\\) o \\(x = -6\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (4))(x − (-6))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=4\\) o \\(x=-6.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-052",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 4x − 12 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 2\\) o \\(x = -6\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -2\\) o \\(x = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -12\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (2))(x − (-6))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=2\\) o \\(x=-6.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-053",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 1x − 20 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -4\\) o \\(x = 5\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 1\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -20\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 4\\) o \\(x = -5\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-4))(x − (5))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-4\\) o \\(x=5.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-054",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 5x − 6 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -1\\) o \\(x = 6\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -5\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 1\\) o \\(x = -6\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (1))(x − (-6))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=1\\) o \\(x=-6.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-055",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 0x − 4 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -2\\) o \\(x = 2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = -4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 0\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 2\\) o \\(x = -2\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (2))(x − (-2))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=2\\) o \\(x=-2.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-056",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 11x + 30 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 30\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 11\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 5\\) o \\(x = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -5\\) o \\(x = -6\\)"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (5))(x − (6))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=5\\) o \\(x=6.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-057",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 2x − 8 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 4\\) o \\(x = -2\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -8\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -4\\) o \\(x = 2\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (4))(x − (-2))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=4\\) o \\(x=-2.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-058",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 − 6x + 5 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = -5\\) o \\(x = -1\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 5\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 5\\) o \\(x = 1\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (5))(x − (1))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=5\\) o \\(x=1.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-059",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 3x + 0 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 0\\) o \\(x = -3\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 0\\) o \\(x = 3\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -3\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 0\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (0))(x − (-3))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=0\\) o \\(x=-3.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-060",
+      "eje": "Álgebra y funciones · Ecuaciones cuadráticas",
+      "enunciado": "¿Cuáles son las soluciones de la ecuación \\(x^2 + 5x + 4 = 0\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 4\\) o \\(x = 1\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = -4\\) o \\(x = -1\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = -5\\)"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Para x²+bx+\\(c=0\\), factorizar buscando dos números cuyo producto sea c y suma sea b.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La factorización es (x − (-4))(x − (-1))=0.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Por lo tanto, \\(x=-4\\) o \\(x=-1.\\)",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-061",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=24\\) y \\(5y=45\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 8\\), \\(y = 9\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 24\\), \\(y = 45\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 9\\), \\(y = 8\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 9\\), \\(y = 10\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=24, \\(x=24/3\\)=8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 5y=45, \\(y=45/5\\)=9.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-062",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(4x=12\\) y \\(2y=2\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 1\\), \\(y = 3\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 3\\), \\(y = 1\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 12\\), \\(y = 2\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 4\\), \\(y = 2\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 4x=12, \\(x=12/4\\)=3.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 2y=2, \\(y=2/2\\)=1.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-063",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(5x=10\\) y \\(2y=8\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 10\\), \\(y = 8\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 3\\), \\(y = 5\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 4\\), \\(y = 2\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 2\\), \\(y = 4\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 5x=10, \\(x=10/5\\)=2.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 2y=8, \\(y=8/2\\)=4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-064",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(4x=28\\) y \\(3y=3\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 1\\), \\(y = 7\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 8\\), \\(y = 2\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 7\\), \\(y = 1\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 28\\), \\(y = 3\\)"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 4x=28, \\(x=28/4\\)=7.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=3, \\(y=3/3\\)=1.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-065",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(5x=25\\) y \\(3y=24\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 25\\), \\(y = 24\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 5\\), \\(y = 8\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 6\\), \\(y = 9\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 8\\), \\(y = 5\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 5x=25, \\(x=25/5\\)=5.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=24, \\(y=24/3\\)=8.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-066",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=6\\) y \\(4y=24\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 6\\), \\(y = 2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 3\\), \\(y = 7\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 2\\), \\(y = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 6\\), \\(y = 24\\)"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=6, \\(x=6/3\\)=2.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 4y=24, \\(y=24/4\\)=6.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-067",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(5x=5\\) y \\(4y=32\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 2\\), \\(y = 9\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 1\\), \\(y = 8\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 5\\), \\(y = 32\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 8\\), \\(y = 1\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 5x=5, \\(x=5/5\\)=1.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 4y=32, \\(y=32/4\\)=8.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-068",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(4x=20\\) y \\(2y=4\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 20\\), \\(y = 4\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 5\\), \\(y = 2\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 6\\), \\(y = 3\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 2\\), \\(y = 5\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 4x=20, \\(x=20/4\\)=5.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 2y=4, \\(y=4/2\\)=2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-069",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=18\\) y \\(3y=3\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 7\\), \\(y = 2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 6\\), \\(y = 1\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 18\\), \\(y = 3\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 1\\), \\(y = 6\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=18, \\(x=18/3\\)=6.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=3, \\(y=3/3\\)=1.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-070",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(4x=8\\) y \\(2y=10\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 5\\), \\(y = 2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 2\\), \\(y = 5\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 8\\), \\(y = 10\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 3\\), \\(y = 6\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 4x=8, \\(x=8/4\\)=2.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 2y=10, \\(y=10/2\\)=5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-071",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(2x=4\\) y \\(3y=6\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 2\\), \\(y = 2\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 4\\), \\(y = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 3\\), \\(y = 3\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 2x=4, \\(x=4/2\\)=2.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=6, \\(y=6/3\\)=2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-072",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(5x=40\\) y \\(3y=18\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 8\\), \\(y = 6\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 9\\), \\(y = 7\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 6\\), \\(y = 8\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 40\\), \\(y = 18\\)"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 5x=40, \\(x=40/5\\)=8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=18, \\(y=18/3\\)=6.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-073",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=27\\) y \\(4y=36\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 27\\), \\(y = 36\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 10\\), \\(y = 10\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 9\\), \\(y = 9\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=27, \\(x=27/3\\)=9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 4y=36, \\(y=36/4\\)=9.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-074",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(2x=6\\) y \\(3y=12\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 6\\), \\(y = 12\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 4\\), \\(y = 3\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 4\\), \\(y = 5\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 3\\), \\(y = 4\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 2x=6, \\(x=6/2\\)=3.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=12, \\(y=12/3\\)=4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-075",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(2x=12\\) y \\(4y=28\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 12\\), \\(y = 28\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 6\\), \\(y = 7\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 7\\), \\(y = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 7\\), \\(y = 8\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 2x=12, \\(x=12/2\\)=6.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 4y=28, \\(y=28/4\\)=7.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-076",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=21\\) y \\(3y=9\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 3\\), \\(y = 7\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 8\\), \\(y = 4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 21\\), \\(y = 9\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 7\\), \\(y = 3\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=21, \\(x=21/3\\)=7.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=9, \\(y=9/3\\)=3.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-077",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=6\\) y \\(4y=36\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 9\\), \\(y = 2\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 6\\), \\(y = 36\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 3\\), \\(y = 10\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 2\\), \\(y = 9\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=6, \\(x=6/3\\)=2.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 4y=36, \\(y=36/4\\)=9.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-078",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=27\\) y \\(5y=40\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 10\\), \\(y = 9\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 9\\), \\(y = 8\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 27\\), \\(y = 40\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 8\\), \\(y = 9\\)"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=27, \\(x=27/3\\)=9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 5y=40, \\(y=40/5\\)=8.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-079",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(3x=12\\) y \\(3y=15\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 12\\), \\(y = 15\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 5\\), \\(y = 4\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 5\\), \\(y = 6\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 4\\), \\(y = 5\\)"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 3x=12, \\(x=12/3\\)=4.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 3y=15, \\(y=15/3\\)=5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-080",
+      "eje": "Álgebra y funciones · Sistemas",
+      "enunciado": "En el sistema \\(2x=18\\) y \\(5y=35\\), ¿cuál es el par \\((x,y)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "\\(x = 7\\), \\(y = 9\\)"
+        },
+        {
+          "id": "B",
+          "texto": "\\(x = 10\\), \\(y = 8\\)"
+        },
+        {
+          "id": "C",
+          "texto": "\\(x = 9\\), \\(y = 7\\)"
+        },
+        {
+          "id": "D",
+          "texto": "\\(x = 18\\), \\(y = 35\\)"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Despejar cada variable en su ecuación.",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "De 2x=18, \\(x=18/2\\)=9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "De 5y=35, \\(y=35/5\\)=7.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-081",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "√3/2"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-082",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1/2"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-083",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(60°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "√3/2"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-084",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "√3/2"
+        },
+        {
+          "id": "D",
+          "texto": "1/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-085",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1/2"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "√2/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-086",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(60°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "√3/2"
+        },
+        {
+          "id": "D",
+          "texto": "1/2"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-087",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "√3/2"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "1/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-088",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-089",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(60°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1/2"
+        },
+        {
+          "id": "B",
+          "texto": "√2/2"
+        },
+        {
+          "id": "C",
+          "texto": "√3/2"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-090",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√3/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "√2/2"
+        },
+        {
+          "id": "D",
+          "texto": "1/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-091",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "√2/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-092",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(60°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1"
+        },
+        {
+          "id": "B",
+          "texto": "1/2"
+        },
+        {
+          "id": "C",
+          "texto": "√2/2"
+        },
+        {
+          "id": "D",
+          "texto": "√3/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-093",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "√3/2"
+        },
+        {
+          "id": "D",
+          "texto": "1/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-094",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "√2/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-095",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(60°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "√3/2"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-096",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "√3/2"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-097",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-098",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(60°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√3/2"
+        },
+        {
+          "id": "B",
+          "texto": "1"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "√2/2"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-099",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(30°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1"
+        },
+        {
+          "id": "B",
+          "texto": "√2/2"
+        },
+        {
+          "id": "C",
+          "texto": "1/2"
+        },
+        {
+          "id": "D",
+          "texto": "√3/2"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-100",
+      "eje": "Geometría · Trigonometría",
+      "enunciado": "En un triángulo rectángulo, ¿cuánto vale \\(\\sin(45°)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "√2/2"
+        },
+        {
+          "id": "B",
+          "texto": "1/2"
+        },
+        {
+          "id": "C",
+          "texto": "1"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\sin(θ)\\)=cateto opuesto/hipotenusa",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "Usando los valores notables, \\(sin\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-101",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 1 cm y altura 7 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "14π"
+        },
+        {
+          "id": "B",
+          "texto": "7π"
+        },
+        {
+          "id": "C",
+          "texto": "No se puede determinar"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·1²·7\\)= 7π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-102",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 1 cm y altura 8 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "No se puede determinar"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "8π"
+        },
+        {
+          "id": "D",
+          "texto": "16π"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·1²·8\\)= 8π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-103",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 2 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6π"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "12π"
+        },
+        {
+          "id": "D",
+          "texto": "24π"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·2²·3\\)= 12π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-104",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 4 cm y altura 9 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "288π"
+        },
+        {
+          "id": "B",
+          "texto": "72π"
+        },
+        {
+          "id": "C",
+          "texto": "144π"
+        },
+        {
+          "id": "D",
+          "texto": "36π"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·4²·9\\)= 144π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-105",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 1 cm y altura 6 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "No se puede determinar"
+        },
+        {
+          "id": "C",
+          "texto": "12π"
+        },
+        {
+          "id": "D",
+          "texto": "6π"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·1²·6\\)= 6π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-106",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 4 cm y altura 7 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "112π"
+        },
+        {
+          "id": "B",
+          "texto": "28π"
+        },
+        {
+          "id": "C",
+          "texto": "56π"
+        },
+        {
+          "id": "D",
+          "texto": "224π"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·4²·7\\)= 112π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-107",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 6 cm y altura 5 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "30π"
+        },
+        {
+          "id": "B",
+          "texto": "180π"
+        },
+        {
+          "id": "C",
+          "texto": "360π"
+        },
+        {
+          "id": "D",
+          "texto": "60π"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·6²·5\\)= 180π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-108",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 2 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6π"
+        },
+        {
+          "id": "B",
+          "texto": "12π"
+        },
+        {
+          "id": "C",
+          "texto": "24π"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·2²·3\\)= 12π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-109",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 2 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "12π"
+        },
+        {
+          "id": "B",
+          "texto": "6π"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "24π"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·2²·3\\)= 12π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-110",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 2 cm y altura 9 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "18π"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "36π"
+        },
+        {
+          "id": "D",
+          "texto": "72π"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·2²·9\\)= 36π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-111",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 5 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "15π"
+        },
+        {
+          "id": "B",
+          "texto": "75π"
+        },
+        {
+          "id": "C",
+          "texto": "150π"
+        },
+        {
+          "id": "D",
+          "texto": "30π"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·5²·3\\)= 75π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-112",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 5 cm y altura 2 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "100π"
+        },
+        {
+          "id": "B",
+          "texto": "50π"
+        },
+        {
+          "id": "C",
+          "texto": "20π"
+        },
+        {
+          "id": "D",
+          "texto": "10π"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·5²·2\\)= 50π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-113",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 2 cm y altura 7 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "14π"
+        },
+        {
+          "id": "C",
+          "texto": "56π"
+        },
+        {
+          "id": "D",
+          "texto": "28π"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·2²·7\\)= 28π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-114",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 1 cm y altura 9 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "No se puede determinar"
+        },
+        {
+          "id": "B",
+          "texto": "18π"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "9π"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·1²·9\\)= 9π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-115",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 1 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6π"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "3π"
+        },
+        {
+          "id": "D",
+          "texto": "No se puede determinar"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·1²·3\\)= 3π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-116",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 5 cm y altura 6 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "150π"
+        },
+        {
+          "id": "B",
+          "texto": "300π"
+        },
+        {
+          "id": "C",
+          "texto": "30π"
+        },
+        {
+          "id": "D",
+          "texto": "60π"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·5²·6\\)= 150π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-117",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 2 cm y altura 10 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "80π"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "20π"
+        },
+        {
+          "id": "D",
+          "texto": "40π"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·2²·10\\)= 40π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-118",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 4 cm y altura 8 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "128π"
+        },
+        {
+          "id": "B",
+          "texto": "64π"
+        },
+        {
+          "id": "C",
+          "texto": "256π"
+        },
+        {
+          "id": "D",
+          "texto": "32π"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·4²·8\\)= 128π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-119",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 6 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "216π"
+        },
+        {
+          "id": "B",
+          "texto": "18π"
+        },
+        {
+          "id": "C",
+          "texto": "108π"
+        },
+        {
+          "id": "D",
+          "texto": "36π"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·6²·3\\)= 108π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-120",
+      "eje": "Geometría · Cuerpos geométricos",
+      "enunciado": "Un cilindro tiene radio 1 cm y altura 3 cm. ¿Cuál es su volumen?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "3π"
+        },
+        {
+          "id": "B",
+          "texto": "No se puede determinar"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "6π"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(\\(V=πr²h\\)\\)",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(V=π·1²·3\\)= 3π cm³.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-121",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 5 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5/11"
+        },
+        {
+          "id": "B",
+          "texto": "10/11"
+        },
+        {
+          "id": "C",
+          "texto": "25/121"
+        },
+        {
+          "id": "D",
+          "texto": "36/121"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 5/11.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(5/11)²\\)=25/121=25/121\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-122",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 4 fichas rojas y 4 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1/4"
+        },
+        {
+          "id": "B",
+          "texto": "4/8"
+        },
+        {
+          "id": "C",
+          "texto": "8/8"
+        },
+        {
+          "id": "D",
+          "texto": "16/64"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 4/8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(4/8)²\\)=16/64=1/4\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-123",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 6 fichas rojas y 4 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6/10"
+        },
+        {
+          "id": "B",
+          "texto": "9/25"
+        },
+        {
+          "id": "C",
+          "texto": "16/100"
+        },
+        {
+          "id": "D",
+          "texto": "12/10"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 6/10.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(6/10)²\\)=36/100=9/25\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-124",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 6 fichas rojas y 3 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "12/9"
+        },
+        {
+          "id": "B",
+          "texto": "4/9"
+        },
+        {
+          "id": "C",
+          "texto": "9/81"
+        },
+        {
+          "id": "D",
+          "texto": "6/9"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 6/9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(6/9)²\\)=36/81=4/9\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-125",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 7 fichas rojas y 2 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "14/9"
+        },
+        {
+          "id": "B",
+          "texto": "4/81"
+        },
+        {
+          "id": "C",
+          "texto": "7/9"
+        },
+        {
+          "id": "D",
+          "texto": "49/81"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 7/9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(7/9)²\\)=49/81=49/81\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-126",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 6 fichas rojas y 5 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "12/11"
+        },
+        {
+          "id": "B",
+          "texto": "25/121"
+        },
+        {
+          "id": "C",
+          "texto": "36/121"
+        },
+        {
+          "id": "D",
+          "texto": "6/11"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 6/11.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(6/11)²\\)=36/121=36/121\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-127",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 7 fichas rojas y 7 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1/4"
+        },
+        {
+          "id": "B",
+          "texto": "7/14"
+        },
+        {
+          "id": "C",
+          "texto": "49/196"
+        },
+        {
+          "id": "D",
+          "texto": "14/14"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 7/14.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(7/14)²\\)=49/196=1/4\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-128",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 4 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4/10"
+        },
+        {
+          "id": "B",
+          "texto": "8/10"
+        },
+        {
+          "id": "C",
+          "texto": "4/25"
+        },
+        {
+          "id": "D",
+          "texto": "36/100"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 4/10.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(4/10)²\\)=16/100=4/25\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-129",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 4 fichas rojas y 2 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4/9"
+        },
+        {
+          "id": "B",
+          "texto": "8/6"
+        },
+        {
+          "id": "C",
+          "texto": "4/36"
+        },
+        {
+          "id": "D",
+          "texto": "4/6"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 4/6.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(4/6)²\\)=16/36=4/9\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-130",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 7 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "36/169"
+        },
+        {
+          "id": "B",
+          "texto": "14/13"
+        },
+        {
+          "id": "C",
+          "texto": "49/169"
+        },
+        {
+          "id": "D",
+          "texto": "7/13"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 7/13.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(7/13)²\\)=49/169=49/169\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-131",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 2 fichas rojas y 2 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "1/4"
+        },
+        {
+          "id": "B",
+          "texto": "4/4"
+        },
+        {
+          "id": "C",
+          "texto": "4/16"
+        },
+        {
+          "id": "D",
+          "texto": "2/4"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 2/4.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(2/4)²\\)=4/16=1/4\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-132",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 7 fichas rojas y 4 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "7/11"
+        },
+        {
+          "id": "B",
+          "texto": "49/121"
+        },
+        {
+          "id": "C",
+          "texto": "14/11"
+        },
+        {
+          "id": "D",
+          "texto": "16/121"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 7/11.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(7/11)²\\)=49/121=49/121\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-133",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 4 fichas rojas y 4 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4/8"
+        },
+        {
+          "id": "B",
+          "texto": "16/64"
+        },
+        {
+          "id": "C",
+          "texto": "8/8"
+        },
+        {
+          "id": "D",
+          "texto": "1/4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 4/8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(4/8)²\\)=16/64=1/4\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-134",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 6 fichas rojas y 7 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "49/169"
+        },
+        {
+          "id": "B",
+          "texto": "12/13"
+        },
+        {
+          "id": "C",
+          "texto": "6/13"
+        },
+        {
+          "id": "D",
+          "texto": "36/169"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 6/13.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(6/13)²\\)=36/169=36/169\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-135",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 4 fichas rojas y 4 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "16/64"
+        },
+        {
+          "id": "B",
+          "texto": "8/8"
+        },
+        {
+          "id": "C",
+          "texto": "4/8"
+        },
+        {
+          "id": "D",
+          "texto": "1/4"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 4/8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(4/8)²\\)=16/64=1/4\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-136",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 5 fichas rojas y 4 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5/9"
+        },
+        {
+          "id": "B",
+          "texto": "10/9"
+        },
+        {
+          "id": "C",
+          "texto": "16/81"
+        },
+        {
+          "id": "D",
+          "texto": "25/81"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 5/9.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(5/9)²\\)=25/81=25/81\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-137",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 2 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "36/64"
+        },
+        {
+          "id": "B",
+          "texto": "2/8"
+        },
+        {
+          "id": "C",
+          "texto": "1/16"
+        },
+        {
+          "id": "D",
+          "texto": "4/8"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 2/8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(2/8)²\\)=4/64=1/16\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-138",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 2 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "4/8"
+        },
+        {
+          "id": "B",
+          "texto": "2/8"
+        },
+        {
+          "id": "C",
+          "texto": "36/64"
+        },
+        {
+          "id": "D",
+          "texto": "1/16"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 2/8.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(2/8)²\\)=4/64=1/16\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-139",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 7 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "36/169"
+        },
+        {
+          "id": "B",
+          "texto": "14/13"
+        },
+        {
+          "id": "C",
+          "texto": "49/169"
+        },
+        {
+          "id": "D",
+          "texto": "7/13"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 7/13.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(7/13)²\\)=49/169=49/169\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-140",
+      "eje": "Probabilidad y estadística · Probabilidad",
+      "enunciado": "Una bolsa contiene 7 fichas rojas y 6 azules. Se extrae una ficha, se devuelve y se extrae otra. ¿Cuál es la probabilidad de obtener dos rojas?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "36/169"
+        },
+        {
+          "id": "B",
+          "texto": "7/13"
+        },
+        {
+          "id": "C",
+          "texto": "14/13"
+        },
+        {
+          "id": "D",
+          "texto": "49/169"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Con reposición: P(A y B)=P(A)·P(B)\\)",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La probabilidad de roja en cada extracción es 7/13.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Como hay reposición, \\(\\(P=(7/13)²\\)=49/169=49/169\\).",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-141",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 3, 13, 11, 5?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "8"
+        },
+        {
+          "id": "B",
+          "texto": "3"
+        },
+        {
+          "id": "C",
+          "texto": "13"
+        },
+        {
+          "id": "D",
+          "texto": "10"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 32.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 8.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-142",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 15, 11, 10, 17?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "17"
+        },
+        {
+          "id": "B",
+          "texto": "10"
+        },
+        {
+          "id": "C",
+          "texto": "15"
+        },
+        {
+          "id": "D",
+          "texto": "13.25"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 53.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 13.25.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-143",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 16, 19, 18, 5?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "19"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "14.5"
+        },
+        {
+          "id": "D",
+          "texto": "16"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 58.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 14.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-144",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 3, 2, 20, 13?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "9.5"
+        },
+        {
+          "id": "B",
+          "texto": "11"
+        },
+        {
+          "id": "C",
+          "texto": "20"
+        },
+        {
+          "id": "D",
+          "texto": "2"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 38.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 9.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-145",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 11, 11, 11, 10?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "10"
+        },
+        {
+          "id": "B",
+          "texto": "10.75"
+        },
+        {
+          "id": "C",
+          "texto": "12"
+        },
+        {
+          "id": "D",
+          "texto": "11"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 43.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 10.75.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-146",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 18, 8, 11, 9?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "8"
+        },
+        {
+          "id": "B",
+          "texto": "13"
+        },
+        {
+          "id": "C",
+          "texto": "18"
+        },
+        {
+          "id": "D",
+          "texto": "11.5"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 46.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 11.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-147",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 16, 5, 17, 13?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "12.75"
+        },
+        {
+          "id": "B",
+          "texto": "14"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "17"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 51.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 12.75.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-148",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 13, 16, 15, 8?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "15"
+        },
+        {
+          "id": "B",
+          "texto": "13"
+        },
+        {
+          "id": "C",
+          "texto": "8"
+        },
+        {
+          "id": "D",
+          "texto": "16"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 52.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 13.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-149",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 2, 5, 11, 6?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "8"
+        },
+        {
+          "id": "B",
+          "texto": "2"
+        },
+        {
+          "id": "C",
+          "texto": "11"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 24.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 6.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-150",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 3, 6, 5, 3?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "4.25"
+        },
+        {
+          "id": "C",
+          "texto": "3"
+        },
+        {
+          "id": "D",
+          "texto": "6"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 17.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 4.25.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-151",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 11, 8, 16, 15?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "16"
+        },
+        {
+          "id": "B",
+          "texto": "12.5"
+        },
+        {
+          "id": "C",
+          "texto": "14"
+        },
+        {
+          "id": "D",
+          "texto": "8"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 50.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 12.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-152",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 17, 15, 4, 3?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "9.75"
+        },
+        {
+          "id": "B",
+          "texto": "11"
+        },
+        {
+          "id": "C",
+          "texto": "17"
+        },
+        {
+          "id": "D",
+          "texto": "3"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 39.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 9.75.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-153",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 5, 17, 7, 6?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "5"
+        },
+        {
+          "id": "B",
+          "texto": "17"
+        },
+        {
+          "id": "C",
+          "texto": "8.75"
+        },
+        {
+          "id": "D",
+          "texto": "10"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 35.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 8.75.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-154",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 16, 5, 6, 7?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "16"
+        },
+        {
+          "id": "B",
+          "texto": "8.5"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "10"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 34.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 8.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-155",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 11, 6, 7, 10?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "6"
+        },
+        {
+          "id": "B",
+          "texto": "10"
+        },
+        {
+          "id": "C",
+          "texto": "11"
+        },
+        {
+          "id": "D",
+          "texto": "8.5"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 34.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 8.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-156",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 12, 11, 9, 19?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "14"
+        },
+        {
+          "id": "B",
+          "texto": "12.75"
+        },
+        {
+          "id": "C",
+          "texto": "19"
+        },
+        {
+          "id": "D",
+          "texto": "9"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 51.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 12.75.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-157",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 16, 18, 18, 12?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "16"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "12"
+        },
+        {
+          "id": "D",
+          "texto": "18"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 64.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 16.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-158",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 20, 13, 10, 9?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "20"
+        },
+        {
+          "id": "B",
+          "texto": "9"
+        },
+        {
+          "id": "C",
+          "texto": "13"
+        },
+        {
+          "id": "D",
+          "texto": "15"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 52.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 13.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-159",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 7, 4, 9, 14?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "10"
+        },
+        {
+          "id": "B",
+          "texto": "4"
+        },
+        {
+          "id": "C",
+          "texto": "14"
+        },
+        {
+          "id": "D",
+          "texto": "8.5"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 34.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 8.5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-160",
+      "eje": "Probabilidad y estadística · Estadística",
+      "enunciado": "¿Cuál es la media aritmética de los datos 19, 15, 16, 6?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "16"
+        },
+        {
+          "id": "B",
+          "texto": "14"
+        },
+        {
+          "id": "C",
+          "texto": "6"
+        },
+        {
+          "id": "D",
+          "texto": "19"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(Media= suma\\) de los datos / cantidad de datos",
+      "resolucion": [
+        {
+          "titulo": "Paso 1",
+          "texto": "La suma es 56.",
+          "operacion": ""
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Al dividir por 4, se obtiene 14.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-161",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 11 y cuya diferencia es 4, ¿cuál es el término número 12?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "59"
+        },
+        {
+          "id": "B",
+          "texto": "51"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "55"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_12=11\\)+(12−1)·4=11+44=55.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-162",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 10 y cuya diferencia es 7, ¿cuál es el término número 6?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "52"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "38"
+        },
+        {
+          "id": "D",
+          "texto": "45"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_6=10\\)+(6−1)·7=10+35=45.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-163",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 5 y cuya diferencia es 4, ¿cuál es el término número 7?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "25"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "29"
+        },
+        {
+          "id": "D",
+          "texto": "33"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_7=5\\)+(7−1)·4=5+24=29.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-164",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 3 y cuya diferencia es 4, ¿cuál es el término número 9?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "39"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "35"
+        },
+        {
+          "id": "D",
+          "texto": "31"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_9=3\\)+(9−1)·4=3+32=35.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-165",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 14 y cuya diferencia es 6, ¿cuál es el término número 6?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "38"
+        },
+        {
+          "id": "B",
+          "texto": "44"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "50"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_6=14\\)+(6−1)·6=14+30=44.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-166",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 6 y cuya diferencia es 3, ¿cuál es el término número 9?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "30"
+        },
+        {
+          "id": "C",
+          "texto": "33"
+        },
+        {
+          "id": "D",
+          "texto": "27"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_9=6\\)+(9−1)·3=6+24=30.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-167",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 13 y cuya diferencia es 7, ¿cuál es el término número 5?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "34"
+        },
+        {
+          "id": "C",
+          "texto": "48"
+        },
+        {
+          "id": "D",
+          "texto": "41"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_5=13\\)+(5−1)·7=13+28=41.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-168",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 10 y cuya diferencia es 4, ¿cuál es el término número 5?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "26"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "30"
+        },
+        {
+          "id": "D",
+          "texto": "22"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_5=10\\)+(5−1)·4=10+16=26.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-169",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 10 y cuya diferencia es 2, ¿cuál es el término número 6?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "20"
+        },
+        {
+          "id": "B",
+          "texto": "18"
+        },
+        {
+          "id": "C",
+          "texto": "22"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_6=10\\)+(6−1)·2=10+10=20.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-170",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 6 y cuya diferencia es 7, ¿cuál es el término número 9?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "62"
+        },
+        {
+          "id": "B",
+          "texto": "55"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "69"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_9=6\\)+(9−1)·7=6+56=62.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-171",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 5 y cuya diferencia es 5, ¿cuál es el término número 12?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "55"
+        },
+        {
+          "id": "B",
+          "texto": "60"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "65"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_12=5\\)+(12−1)·5=5+55=60.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-172",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 2 y cuya diferencia es 8, ¿cuál es el término número 5?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "26"
+        },
+        {
+          "id": "B",
+          "texto": "42"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "34"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_5=2\\)+(5−1)·8=2+32=34.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-173",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 11 y cuya diferencia es 5, ¿cuál es el término número 7?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "41"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "36"
+        },
+        {
+          "id": "D",
+          "texto": "46"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_7=11\\)+(7−1)·5=11+30=41.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-174",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 6 y cuya diferencia es 8, ¿cuál es el término número 11?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "94"
+        },
+        {
+          "id": "B",
+          "texto": "86"
+        },
+        {
+          "id": "C",
+          "texto": "78"
+        },
+        {
+          "id": "D",
+          "texto": "Ninguna de las anteriores"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_11=6\\)+(11−1)·8=6+80=86.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-175",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 12 y cuya diferencia es 3, ¿cuál es el término número 5?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "27"
+        },
+        {
+          "id": "C",
+          "texto": "24"
+        },
+        {
+          "id": "D",
+          "texto": "21"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_5=12\\)+(5−1)·3=12+12=24.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-176",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 4 y cuya diferencia es 6, ¿cuál es el término número 10?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "52"
+        },
+        {
+          "id": "B",
+          "texto": "64"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "58"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_10=4\\)+(10−1)·6=4+54=58.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-177",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 3 y cuya diferencia es 7, ¿cuál es el término número 7?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "B",
+          "texto": "45"
+        },
+        {
+          "id": "C",
+          "texto": "38"
+        },
+        {
+          "id": "D",
+          "texto": "52"
+        }
+      ],
+      "correcta": "B",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_7=3\\)+(7−1)·7=3+42=45.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-178",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 5 y cuya diferencia es 2, ¿cuál es el término número 9?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "23"
+        },
+        {
+          "id": "B",
+          "texto": "19"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "21"
+        }
+      ],
+      "correcta": "D",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_9=5\\)+(9−1)·2=5+16=21.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-179",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 7 y cuya diferencia es 7, ¿cuál es el término número 12?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "84"
+        },
+        {
+          "id": "B",
+          "texto": "91"
+        },
+        {
+          "id": "C",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "D",
+          "texto": "77"
+        }
+      ],
+      "correcta": "A",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_12=7\\)+(12−1)·7=7+77=84.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-180",
+      "eje": "Álgebra y funciones · Sucesiones",
+      "enunciado": "En una sucesión aritmética cuyo primer término es 8 y cuya diferencia es 3, ¿cuál es el término número 11?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "41"
+        },
+        {
+          "id": "B",
+          "texto": "Ninguna de las anteriores"
+        },
+        {
+          "id": "C",
+          "texto": "38"
+        },
+        {
+          "id": "D",
+          "texto": "35"
+        }
+      ],
+      "correcta": "C",
+      "formula": "\\(a_n=a\\)_1+(n−1)d",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "\\(a_11=8\\)+(11−1)·3=8+30=38.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-181",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=4x + 5\\), ¿cuánto vale \\(f(5)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "15"
+        },
+        {
+          "id": "B",
+          "texto": "21"
+        },
+        {
+          "id": "C",
+          "texto": "29"
+        },
+        {
+          "id": "D",
+          "texto": "25"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(5)=4·(5) + 5=20 + 5=25.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-182",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=3x + 5\\), ¿cuánto vale \\(f(3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "11"
+        },
+        {
+          "id": "B",
+          "texto": "14"
+        },
+        {
+          "id": "C",
+          "texto": "4"
+        },
+        {
+          "id": "D",
+          "texto": "17"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(3)=3·(3) + 5=9 + 5=14.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-183",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=2x − 4\\), ¿cuánto vale \\(f(3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "2"
+        },
+        {
+          "id": "B",
+          "texto": "10"
+        },
+        {
+          "id": "C",
+          "texto": "0"
+        },
+        {
+          "id": "D",
+          "texto": "4"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(3)=2·(3) − 4=6 − 4=2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-184",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=4x + 2\\), ¿cuánto vale \\(f(3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "14"
+        },
+        {
+          "id": "B",
+          "texto": "10"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "18"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(3)=4·(3) + 2=12 + 2=14.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-185",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=3x + 4\\), ¿cuánto vale \\(f(-3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-13"
+        },
+        {
+          "id": "B",
+          "texto": "-5"
+        },
+        {
+          "id": "C",
+          "texto": "-8"
+        },
+        {
+          "id": "D",
+          "texto": "-2"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-3)=3·(-3) + 4=-9 + 4=-5.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-186",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x + 4\\), ¿cuánto vale \\(f(5)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "24"
+        },
+        {
+          "id": "B",
+          "texto": "21"
+        },
+        {
+          "id": "C",
+          "texto": "29"
+        },
+        {
+          "id": "D",
+          "texto": "34"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(5)=5·(5) + 4=25 + 4=29.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-187",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x − 4\\), ¿cuánto vale \\(f(4)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "11"
+        },
+        {
+          "id": "B",
+          "texto": "16"
+        },
+        {
+          "id": "C",
+          "texto": "21"
+        },
+        {
+          "id": "D",
+          "texto": "24"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(4)=5·(4) − 4=20 − 4=16.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-188",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=2x + 3\\), ¿cuánto vale \\(f(-3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-9"
+        },
+        {
+          "id": "B",
+          "texto": "-1"
+        },
+        {
+          "id": "C",
+          "texto": "-3"
+        },
+        {
+          "id": "D",
+          "texto": "-5"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-3)=2·(-3) + 3=-6 + 3=-3.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-189",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=4x − 5\\), ¿cuánto vale \\(f(-3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-13"
+        },
+        {
+          "id": "B",
+          "texto": "-21"
+        },
+        {
+          "id": "C",
+          "texto": "-7"
+        },
+        {
+          "id": "D",
+          "texto": "-17"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-3)=4·(-3) − 5=-12 − 5=-17.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-190",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=3x − 5\\), ¿cuánto vale \\(f(-2)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-1"
+        },
+        {
+          "id": "B",
+          "texto": "-11"
+        },
+        {
+          "id": "C",
+          "texto": "-14"
+        },
+        {
+          "id": "D",
+          "texto": "-8"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-2)=3·(-2) − 5=-6 − 5=-11.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-191",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=4x + 4\\), ¿cuánto vale \\(f(-2)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-8"
+        },
+        {
+          "id": "B",
+          "texto": "-12"
+        },
+        {
+          "id": "C",
+          "texto": "-4"
+        },
+        {
+          "id": "D",
+          "texto": "0"
+        }
+      ],
+      "correcta": "C",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-2)=4·(-2) + 4=-8 + 4=-4.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-192",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x + 3\\), ¿cuánto vale \\(f(-3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-17"
+        },
+        {
+          "id": "B",
+          "texto": "-12"
+        },
+        {
+          "id": "C",
+          "texto": "-7"
+        },
+        {
+          "id": "D",
+          "texto": "-18"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-3)=5·(-3) + 3=-15 + 3=-12.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-193",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x − 5\\), ¿cuánto vale \\(f(4)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "15"
+        },
+        {
+          "id": "B",
+          "texto": "10"
+        },
+        {
+          "id": "C",
+          "texto": "20"
+        },
+        {
+          "id": "D",
+          "texto": "25"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(4)=5·(4) − 5=20 − 5=15.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-194",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=2x + 3\\), ¿cuánto vale \\(f(5)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "11"
+        },
+        {
+          "id": "B",
+          "texto": "13"
+        },
+        {
+          "id": "C",
+          "texto": "7"
+        },
+        {
+          "id": "D",
+          "texto": "15"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(5)=2·(5) + 3=10 + 3=13.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-195",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=3x + 1\\), ¿cuánto vale \\(f(-1)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-4"
+        },
+        {
+          "id": "B",
+          "texto": "-2"
+        },
+        {
+          "id": "C",
+          "texto": "-5"
+        },
+        {
+          "id": "D",
+          "texto": "1"
+        }
+      ],
+      "correcta": "B",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-1)=3·(-1) + 1=-3 + 1=-2.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-196",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x − 2\\), ¿cuánto vale \\(f(4)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "13"
+        },
+        {
+          "id": "B",
+          "texto": "22"
+        },
+        {
+          "id": "C",
+          "texto": "23"
+        },
+        {
+          "id": "D",
+          "texto": "18"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(4)=5·(4) − 2=20 − 2=18.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-197",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x − 5\\), ¿cuánto vale \\(f(1)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "0"
+        },
+        {
+          "id": "B",
+          "texto": "5"
+        },
+        {
+          "id": "C",
+          "texto": "-5"
+        },
+        {
+          "id": "D",
+          "texto": "10"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(1)=5·(1) − 5=5 − 5=0.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-198",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=4x + 0\\), ¿cuánto vale \\(f(-3)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "-3"
+        },
+        {
+          "id": "B",
+          "texto": "-8"
+        },
+        {
+          "id": "C",
+          "texto": "-16"
+        },
+        {
+          "id": "D",
+          "texto": "-12"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(-3)=4·(-3) + 0=-12 + 0=-12.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-199",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=5x + 0\\), ¿cuánto vale \\(f(5)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "30"
+        },
+        {
+          "id": "B",
+          "texto": "20"
+        },
+        {
+          "id": "C",
+          "texto": "5"
+        },
+        {
+          "id": "D",
+          "texto": "25"
+        }
+      ],
+      "correcta": "D",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(5)=5·(5) + 0=25 + 0=25.",
+          "operacion": ""
+        }
+      ]
+    },
+    {
+      "id": "m2-200",
+      "eje": "Álgebra y funciones · Funciones",
+      "enunciado": "Si \\(f(x)=3x + 3\\), ¿cuánto vale \\(f(5)\\)?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "18"
+        },
+        {
+          "id": "B",
+          "texto": "15"
+        },
+        {
+          "id": "C",
+          "texto": "12"
+        },
+        {
+          "id": "D",
+          "texto": "21"
+        }
+      ],
+      "correcta": "A",
+      "formula": "Sustituir x por el valor indicado.",
+      "resolucion": [
+        {
+          "titulo": "Desarrollo",
+          "texto": "f(5)=3·(5) + 3=15 + 3=18.",
+          "operacion": ""
+        }
+      ]
+    }
+  ]
+}

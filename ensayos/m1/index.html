@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12316B">
+
+    <title>Ensayo PAES M1 - PreparaTuEnsayo</title>
+
+    <meta
+        name="description"
+        content="Practica Competencia Matemática 1 con PreparaTuEnsayo."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/m1.css">
+
+    <!-- CONFIGURACIÓN MATHJAX -->
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                displayMath: [['\\[', '\\]']],
+                processEscapes: true,
+                packages: {
+                    '[+]': ['ams']
+                }
+            },
+
+            chtml: {
+                scale: 1.05,
+                displayAlign: 'center',
+                displayIndent: '0'
+            },
+
+            options: {
+                skipHtmlTags: [
+                    'script',
+                    'noscript',
+                    'style',
+                    'textarea',
+                    'pre',
+                    'code'
+                ]
+            },
+
+            startup: {
+                typeset: false
+            }
+        };
+    </script>
+
+    <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+    </script>
+
+    <script
+        src="https://unpkg.com/lucide@latest"
+        defer>
+    </script>
+
+</head>
+
+<body class="m1-page">
+
+    <!-- =====================================
+         MODAL DE CARGA
+    ====================================== -->
+
+    <div
+        class="loading-overlay"
+        id="loadingModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="loadingTitle"
+    >
+
+        <div class="loading-card">
+
+            <div class="loading-logo">
+                <i data-lucide="graduation-cap"></i>
+            </div>
+
+            <div class="loading-spinner"></div>
+
+            <h2 id="loadingTitle">
+                Preparando tu ensayo
+            </h2>
+
+            <p id="loadingMessage">
+                Estamos preparando las preguntas, fórmulas y recursos matemáticos.
+            </p>
+
+            <div class="loading-progress">
+                <div id="loadingProgress"></div>
+            </div>
+
+            <span class="loading-small" id="loadingStatus">
+                Inicializando simulador...
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="/" class="brand">
+
+                <span class="brand-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </span>
+
+                <span>
+                    Prepara<span>TuEnsayo</span>
+                </span>
+
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="/" class="nav-link">
+                    Inicio
+                </a>
+
+                <a href="/recursos/" class="nav-link">
+                    Recursos
+                </a>
+
+                <a href="/ensayos/" class="nav-link active">
+                    Ensayos
+                </a>
+
+                <a href="/nosotros/" class="nav-link">
+                    Nosotros
+                </a>
+
+
+                <!-- CUENTA -->
+
+                <div class="account-wrapper" id="accountWrapper">
+
+                    <button
+                        class="nav-cta"
+                        id="accountButton"
+                        type="button"
+                        data-auth-start
+                        aria-expanded="false"
+                        aria-haspopup="true"
+                    >
+                        Comenzar
+                    </button>
+
+
+                    <div
+                        class="account-dropdown"
+                        id="accountDropdown"
+                        hidden
+                    >
+
+                        <a
+                            href="/cuenta/"
+                            class="account-option"
+                        >
+                            <i data-lucide="user-round"></i>
+                            <span>Mi cuenta</span>
+                        </a>
+
+
+                        <a
+                            href="/cuenta/progreso/"
+                            class="account-option"
+                        >
+                            <i data-lucide="chart-no-axes-column-increasing"></i>
+                            <span>Mi progreso</span>
+                        </a>
+
+
+                        <div class="account-divider"></div>
+
+
+                        <button
+                            class="account-option logout-option"
+                            id="logoutButton"
+                            type="button"
+                        >
+                            <i data-lucide="log-out"></i>
+                            <span>Cerrar sesión</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         CONTENIDO PRINCIPAL
+    ====================================== -->
+
+    <main class="m1-main">
+
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="m1-intro container">
+
+            <div>
+
+                <span class="m1-eyebrow">
+                    ENSAYO PAES · MATEMÁTICA
+                </span>
+
+                <h1>
+                    Competencia Matemática
+                    <span>M1</span>
+                </h1>
+
+                <p>
+                    Demuestra tus conocimientos, administra tu tiempo
+                    y descubre qué contenidos necesitas reforzar.
+                </p>
+
+                <!-- ESTADO DE SESIÓN -->
+
+                <div
+                    id="userMode"
+                    class="m1-user-mode"
+                    aria-live="polite"
+                >
+                    Comprobando sesión...
+                </div>
+
+            </div>
+
+
+            <div class="m1-intro-badge">
+
+                <i data-lucide="calculator"></i>
+
+                <div>
+                    <strong>PAES M1</strong>
+                    <span>Prueba obligatoria</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ESTADÍSTICAS
+        ====================================== -->
+
+        <section
+            class="m1-dashboard container"
+            id="examDashboard"
+            hidden
+        >
+
+            <div class="stat-card">
+
+                <div class="stat-icon blue">
+                    <i data-lucide="layers"></i>
+                </div>
+
+                <div>
+                    <span>Preguntas totales</span>
+                    <strong id="totalQuestions">65</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon violet">
+                    <i data-lucide="clipboard-check"></i>
+                </div>
+
+                <div>
+                    <span>Respondidas</span>
+                    <strong id="answeredQuestions">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">
+                    <i data-lucide="check-circle-2"></i>
+                </div>
+
+                <div>
+                    <span>Correctas</span>
+                    <strong id="correctQuestions">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon red">
+                    <i data-lucide="x-circle"></i>
+                </div>
+
+                <div>
+                    <span>Incorrectas</span>
+                    <strong id="incorrectQuestions">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon orange">
+                    <i data-lucide="clock"></i>
+                </div>
+
+                <div>
+                    <span>Tiempo restante</span>
+                    <strong id="timer">02:20:00</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon cyan">
+                    <i data-lucide="target"></i>
+                </div>
+
+                <div>
+                    <span>Precisión</span>
+                    <strong id="accuracy">0%</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PROGRESO
+        ====================================== -->
+
+        <section
+            class="m1-progress-section container"
+            hidden
+        >
+
+            <div class="m1-progress-heading">
+
+                <span>Progreso del ensayo</span>
+
+                <strong id="progressText">
+                    0 de 65 preguntas
+                </strong>
+
+            </div>
+
+
+            <div class="m1-progress-track">
+                <div id="examProgress"></div>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SIMULADOR
+        ====================================== -->
+
+        <section
+            class="m1-exam-layout container"
+            id="examLayout"
+            hidden
+        >
+
+
+            <!-- PANEL DE PREGUNTAS -->
+
+            <div class="m1-question-panel">
+
+
+                <!-- CABECERA DE PREGUNTA -->
+
+                <div class="question-topline">
+
+                    <span
+                        class="question-number"
+                        id="questionNumber"
+                    >
+                        PREGUNTA 1 DE 65
+                    </span>
+
+
+                    <span
+                        class="question-axis"
+                        id="questionAxis"
+                    >
+                        NÚMEROS
+                    </span>
+
+                </div>
+
+
+                <!-- ENUNCIADO -->
+
+                <div
+                    class="question-content math-content"
+                    id="questionContent"
+                ></div>
+
+
+                <!-- ALTERNATIVAS -->
+
+                <div
+                    class="alternatives"
+                    id="alternatives"
+                ></div>
+
+
+                <!-- =================================
+                     FÓRMULA Y RESOLUCIÓN
+                ================================== -->
+
+                <div
+                    id="questionExplanation"
+                    class="question-explanation"
+                    hidden
+                >
+
+
+                    <!-- FÓRMULA -->
+
+                    <div
+                        id="questionFormula"
+                        class="question-formula"
+                        hidden
+                    >
+
+                        <span class="explanation-label">
+                            Fórmula
+                        </span>
+
+                        <div id="questionFormulaContent"></div>
+
+                    </div>
+
+
+                    <!-- RESOLUCIÓN -->
+
+                    <div class="question-resolution">
+
+                        <h3>
+                            Resolución paso a paso
+                        </h3>
+
+                        <div id="questionResolution"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTÓN DESPLEGABLE -->
+
+                <button
+                    type="button"
+                    id="toggleExplanation"
+                    class="toggle-explanation"
+                    aria-expanded="false"
+                    aria-controls="questionExplanation"
+                    hidden
+                >
+
+                    <i data-lucide="book-open"></i>
+
+                    <span>
+                        Ver fórmula y resolución
+                    </span>
+
+                </button>
+
+
+                <!-- =================================
+                     ACCIONES
+                ================================== -->
+
+                <div class="question-actions">
+
+
+                    <button
+                        class="m1-button secondary"
+                        id="previousButton"
+                        type="button"
+                    >
+
+                        <i data-lucide="arrow-left"></i>
+
+                        Anterior
+
+                    </button>
+
+
+                    <button
+                        class="m1-button primary"
+                        id="nextButton"
+                        type="button"
+                    >
+
+                        Siguiente
+
+                        <i data-lucide="arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================
+                 PANEL DE NAVEGACIÓN
+            ================================== -->
+
+            <aside class="m1-navigation-panel">
+
+
+                <div class="navigation-heading">
+
+                    <div>
+
+                        <h3>
+                            Preguntas
+                        </h3>
+
+                        <p>
+                            Selecciona una para navegar.
+                        </p>
+
+                    </div>
+
+                    <span id="navigationCount">
+                        0/65
+                    </span>
+
+                </div>
+
+
+                <!-- NÚMEROS DE PREGUNTAS -->
+
+                <div
+                    class="question-grid"
+                    id="questionGrid"
+                ></div>
+
+
+                <!-- LEYENDA -->
+
+                <div class="navigation-legend">
+
+                    <span>
+                        <i class="legend-current"></i>
+                        Actual
+                    </span>
+
+                    <span>
+                        <i class="legend-answered"></i>
+                        Respondida
+                    </span>
+
+                    <span>
+                        <i class="legend-pending"></i>
+                        Pendiente
+                    </span>
+
+                </div>
+
+
+                <!-- FINALIZAR -->
+
+                <button
+                    class="finish-button"
+                    id="finishButton"
+                    type="button"
+                >
+
+                    Finalizar ensayo
+
+                    <i data-lucide="flag"></i>
+
+                </button>
+
+            </aside>
+
+        </section>
+
+
+        <!-- =====================================
+             ESTADO SIN BANCO
+        ====================================== -->
+
+        <section
+            class="m1-empty-state container"
+            id="emptyState"
+            hidden
+        >
+
+            <div class="empty-icon">
+                <i data-lucide="book-open-check"></i>
+            </div>
+
+
+            <h2>
+                Estamos preparando el banco M1
+            </h2>
+
+
+            <p>
+                El simulador está instalado, pero todavía no se ha incorporado
+                el banco de preguntas. Cuando esté disponible podrás comenzar
+                tu ensayo completo.
+            </p>
+
+
+            <a
+                href="/ensayos/"
+                class="m1-button primary"
+            >
+
+                Volver a ensayos
+
+                <i data-lucide="arrow-left"></i>
+
+            </a>
+
+        </section>
+
+
+        <!-- =====================================
+             RESULTADOS
+        ====================================== -->
+
+        <section
+            class="m1-results container"
+            id="resultsScreen"
+            hidden
+        >
+
+
+            <!-- CABECERA -->
+
+            <div class="results-heading">
+
+                <div class="results-success-icon">
+                    <i data-lucide="award"></i>
+                </div>
+
+                <span>
+                    ENSAYO FINALIZADO
+                </span>
+
+                <h2>
+                    Estos son tus resultados
+                </h2>
+
+                <p>
+                    Revisa tu desempeño y aprende de cada respuesta.
+                </p>
+
+            </div>
+
+
+            <!-- RESUMEN -->
+
+            <div class="results-summary">
+
+
+                <div class="result-main-card">
+
+                    <span>
+                        Precisión obtenida
+                    </span>
+
+                    <strong id="finalAccuracy">
+                        0%
+                    </strong>
+
+                    <div class="result-progress-track">
+                        <div id="finalAccuracyBar"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="result-small-card">
+
+                    <span>Correctas</span>
+
+                    <strong id="finalCorrect">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="result-small-card">
+
+                    <span>Incorrectas</span>
+
+                    <strong id="finalIncorrect">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="result-small-card">
+
+                    <span>Sin responder</span>
+
+                    <strong id="finalUnanswered">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="result-small-card">
+
+                    <span>Tiempo utilizado</span>
+
+                    <strong id="finalTime">
+                        00:00:00
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- ESTADO DE GUARDADO -->
+
+            <div
+                class="save-status"
+                id="saveStatus"
+                aria-live="polite"
+            >
+                Preparando resultado...
+            </div>
+
+
+            <!-- REVISIÓN -->
+
+            <div class="review-heading">
+
+                <h3>
+                    Revisión de respuestas
+                </h3>
+
+                <p>
+                    Comprueba tus alternativas y revisa las explicaciones.
+                </p>
+
+            </div>
+
+
+            <div
+                class="review-list"
+                id="reviewList"
+            ></div>
+
+
+            <!-- ACCIONES -->
+
+            <div class="results-actions">
+
+
+                <a
+                    href="/ensayos/"
+                    class="m1-button secondary"
+                >
+                    Volver a ensayos
+                </a>
+
+
+                <button
+                    class="m1-button primary"
+                    id="restartButton"
+                    type="button"
+                >
+
+                    Nuevo ensayo
+
+                    <i data-lucide="refresh-cw"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         MODAL DE CONFIRMACIÓN
+    ====================================== -->
+
+    <div
+        class="confirm-overlay"
+        id="confirmModal"
+        hidden
+    >
+
+        <div
+            class="confirm-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="confirmTitle"
+        >
+
+            <div class="confirm-icon">
+                <i data-lucide="flag"></i>
+            </div>
+
+
+            <h2 id="confirmTitle">
+                ¿Finalizar ensayo?
+            </h2>
+
+
+            <p id="confirmMessage">
+                Podrás revisar tus resultados después de finalizar.
+            </p>
+
+
+            <div class="confirm-actions">
+
+
+                <button
+                    class="m1-button secondary"
+                    id="cancelFinish"
+                    type="button"
+                >
+                    Seguir respondiendo
+                </button>
+
+
+                <button
+                    class="m1-button primary"
+                    id="confirmFinish"
+                    type="button"
+                >
+                    Sí, finalizar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="m1-footer">
+
+        <div class="container">
+
+            <span>
+                © <span id="currentYear"></span> PreparaTuEnsayo
+            </span>
+
+            <span>
+                Tu preparación comienza con la práctica.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         SCRIPTS
+    ====================================== -->
+
+    <script src="/js/app.js" defer></script>
+
+    <script type="module" src="/js/m1.js"></script>
+
+    <script
+        type="module"
+        src="/js/session.js">
+    </script>
+
+</body>
+</html>

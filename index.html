@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#12316B">
+    <meta name="description" content="PreparaTuEnsayo: practica, aprende y prepárate para la PAES con herramientas educativas.">
+
+    <title>PreparaTuEnsayo - Prepárate para la PAES</title>
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/session.css">
+
+    <!-- Iconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JavaScript -->
+    <script src="/js/app.js" defer></script>
+    <script src="/js/auth-modal.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+
+            <span>
+                Prepara<span>TuEnsayo</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="nav-link active">Inicio</a>
+            <a href="/recursos/" class="nav-link">Recursos</a>
+            <a href="/ensayos/" class="nav-link">Ensayos</a>
+            <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+            <!-- ACCESO DE USUARIO -->
+            <div class="account-wrapper" id="accountWrapper">
+
+                <button
+                    class="nav-cta"
+                    id="accountButton"
+                    type="button"
+                    data-auth-start
+                    aria-expanded="false"
+                    aria-haspopup="true">
+                    Comenzar
+                </button>
+
+                <div class="account-dropdown" id="accountDropdown" hidden>
+
+                    <a href="/cuenta/" class="account-option">
+                        <i data-lucide="user-round"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-option">
+                        <i data-lucide="chart-no-axes-column-increasing"></i>
+                        <span>Mi progreso</span>
+                    </a>
+
+                    <div class="account-divider"></div>
+
+                    <button class="account-option logout-option"
+                            id="logoutButton" type="button">
+                        <i data-lucide="log-out"></i>
+                        <span>Cerrar sesión</span>
+                    </button>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+
+    
+
+
+    <main>
+
+        <!-- HERO / HOME -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        TU PREPARACIÓN COMIENZA AQUÍ
+                    </div>
+
+                    <h1>
+                        Tu futuro comienza con una
+                        <span>buena preparación.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Prepárate para la PAES con ensayos, ejercicios
+                        y recursos educativos diseñados para ayudarte
+                        a alcanzar tus objetivos.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="/ensayos" class="button">
+                            Explorar ensayos
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+
+                        <a href="/recursos" class="button button-outline">
+                            Conocer recursos
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <i data-lucide="check-circle-2"></i>
+                        Aprende a tu ritmo y mide tu progreso.
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETA VISUAL -->
+                <div class="hero-visual">
+
+                    <div class="visual-decoration decoration-one"></div>
+                    <div class="visual-decoration decoration-two"></div>
+
+                    <div class="study-card">
+
+                        <div class="study-card-top">
+                            <div>
+                                <span class="small-label">TU ESPACIO DE ESTUDIO</span>
+                                <h3>¡Vamos por tu meta!</h3>
+                            </div>
+
+                            <div class="study-icon">
+                                <i data-lucide="book-open-check"></i>
+                            </div>
+                        </div>
+
+                        <div class="study-illustration">
+                            <div class="illustration-circle">
+                                <i data-lucide="graduation-cap"></i>
+                            </div>
+                        </div>
+
+                        <div class="study-card-bottom">
+                            <div>
+                                <strong>PreparaTuEnsayo</strong>
+                                <span>Un paso más cerca de tu objetivo.</span>
+                            </div>
+
+                            <i data-lucide="arrow-up-right"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-tag tag-top">
+                        <i data-lucide="target"></i>
+                        Metas claras
+                    </div>
+
+                    <div class="floating-tag tag-bottom">
+                        <i data-lucide="book-open"></i>
+                        Aprende practicando
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BENEFICIOS -->
+        <section class="benefits">
+            <div class="container benefits-grid">
+
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <div>
+                        <h3>Material educativo</h3>
+                        <p>Contenidos organizados para estudiar.</p>
+                    </div>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="clipboard-check"></i>
+                    </div>
+                    <div>
+                        <h3>Ensayos PAES</h3>
+                        <p>Practica con preguntas y alternativas.</p>
+                    </div>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="chart-no-axes-combined"></i>
+                    </div>
+                    <div>
+                        <h3>Tu progreso</h3>
+                        <p>Observa cómo avanzas en tu preparación.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- RECURSOS -->
+        <section class="section" id="recursos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">APRENDE Y PREPÁRATE</span>
+                        <h2>Todo lo que necesitas para estudiar</h2>
+                        <p>
+                            Encuentra herramientas que te acompañen
+                            durante tu preparación.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="resource-grid">
+
+                    <article class="resource-card">
+                        <div class="resource-icon blue">
+                            <i data-lucide="notebook-pen"></i>
+                        </div>
+
+                        <span class="card-label">ESTUDIO</span>
+                        <h3>Material de estudio</h3>
+                        <p>
+                            Organiza tus contenidos y repasa los temas
+                            importantes de cada prueba.
+                        </p>
+
+                        <a href="#ensayos" class="text-link">
+                            Explorar recursos
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="resource-card">
+                        <div class="resource-icon purple">
+                            <i data-lucide="calculator"></i>
+                        </div>
+
+                        <span class="card-label">MATEMÁTICAS</span>
+                        <h3>Práctica matemática</h3>
+                        <p>
+                            Refuerza tus conocimientos mediante
+                            ejercicios y preguntas.
+                        </p>
+
+                        <a href="#ensayos" class="text-link">
+                            Comenzar práctica
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="resource-card">
+                        <div class="resource-icon cyan">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                        </div>
+
+                        <span class="card-label">SEGUIMIENTO</span>
+                        <h3>Seguimiento personal</h3>
+                        <p>
+                            Consulta tus resultados y reconoce
+                            tus oportunidades de mejora.
+                        </p>
+
+                        <a href="#ensayos" class="text-link">
+                            Ver herramientas
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ENSAYOS -->
+        <section class="section exams-section" id="ensayos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">PON A PRUEBA TUS CONOCIMIENTOS</span>
+                        <h2>Prepárate con nuestros ensayos</h2>
+                        <p>
+                            Selecciona una prueba y comienza a practicar.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="exam-grid">
+
+                    <article class="exam-card">
+                        <div class="exam-card-top">
+                            <div class="exam-icon">
+                                <i data-lucide="calculator"></i>
+                            </div>
+                            <span class="exam-tag">MATEMÁTICA</span>
+                        </div>
+
+                        <h3>Competencia Matemática 1</h3>
+                        <p>
+                            Refuerza los conocimientos matemáticos
+                            fundamentales.
+                        </p>
+
+                        <a href="#" class="exam-link" data-exam="M1">
+                            Próximamente
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="exam-card featured">
+                        <div class="exam-card-top">
+                            <div class="exam-icon">
+                                <i data-lucide="sigma"></i>
+                            </div>
+                            <span class="exam-tag">MATEMÁTICA</span>
+                        </div>
+
+                        <h3>Competencia Matemática 2</h3>
+                        <p>
+                            Practica contenidos de mayor profundización
+                            matemática.
+                        </p>
+
+                        <a href="#" class="exam-link" data-exam="M2">
+                            Próximamente
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="exam-card">
+                        <div class="exam-card-top">
+                            <div class="exam-icon">
+                                <i data-lucide="book-open"></i>
+                            </div>
+                            <span class="exam-tag">LECTURA</span>
+                        </div>
+
+                        <h3>Competencia Lectora</h3>
+                        <p>
+                            Desarrolla tus habilidades de comprensión
+                            y análisis de textos.
+                        </p>
+
+                        <a href="#" class="exam-link" data-exam="LECTORA">
+                            Próximamente
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- NOSOTROS -->
+        <section class="about-section" id="nosotros">
+            <div class="container about-content">
+
+                <div class="about-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+
+                <span class="section-kicker">SOBRE NOSOTROS</span>
+
+                <h2>Una mejor preparación comienza con las herramientas adecuadas.</h2>
+
+                <p>
+                    PreparaTuEnsayo nace como un espacio de apoyo académico
+                    para estudiantes que buscan prepararse, practicar
+                    y avanzar hacia sus objetivos.
+                </p>
+
+                <a href="#ensayos" class="button">
+                    Comienza tu preparación
+                    <i data-lucide="arrow-right"></i>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+  
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <!-- MARCA -->
+            <div class="footer-brand-section">
+
+                <a href="#inicio" class="footer-logo">
+                    <span class="footer-logo-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </span>
+
+                    <span>
+                        Prepara<span>TuEnsayo</span>
+                    </span>
+                </a>
+
+                <p class="footer-description">
+                    Tu espacio de preparación académica.
+                    Aprende, practica y avanza hacia tus objetivos
+                    con PreparaTuEnsayo.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i data-lucide="youtube"></i>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <i data-lucide="music-2"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- PLATAFORMA -->
+            <div class="footer-column">
+                <h3>Plataforma</h3>
+
+                <a href="#inicio">Inicio</a>
+                <a href="/ensayos/">Ensayos PAES</a>
+                <a href="#recursos">Recursos educativos</a>
+                <a href="#nosotros">Sobre nosotros</a>
+            </div>
+
+
+            <!-- PRUEBAS -->
+            <div class="footer-column">
+                <h3>Pruebas PAES</h3>
+
+                <a href="/ensayos/m1">Matemática M1</a>
+                <a href="/ensayos/m2">Matemática M2</a>
+                <a href="/ensayos/lectora">Competencia Lectora</a>
+                <a href="/ensayos/ciencias">Ciencias</a>
+                <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
+            </div>
+
+
+            <!-- INFORMACIÓN -->
+            <div class="footer-column">
+                <h3>Información</h3>
+
+                <a href="/contacto">Contacto</a>
+                <a href="/ayuda">Centro de ayuda</a>
+                <a href="/privacidad">Política de privacidad</a>
+                <a href="/terminos">Términos y condiciones</a>
+            </div>
+
+        </div>
+
+
+        <!-- SEPARADOR -->
+        <div class="footer-divider"></div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                <strong>PreparaTuEnsayo</strong>.
+                Todos los derechos reservados.
+            </p>
+
+            <div class="footer-bottom-right">
+                <span>
+                    Hecho para acompañarte en tu preparación.
+                </span>
+
+                <a href="#inicio" class="footer-back-top">
+                    Volver arriba
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+<script type="module" src="/js/session.js"></script>
+
+</body>
+</html>

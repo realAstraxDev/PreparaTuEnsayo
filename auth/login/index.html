@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12316B">
+
+    <title>Iniciar sesión - PreparaTuEnsayo</title>
+    <meta name="description" content="Inicia sesión en PreparaTuEnsayo y continúa preparando tu PAES.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/login.css">
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script type="module" src="/js/login.js"></script>
+</head>
+
+<body>
+    <main class="login-page">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+            <span>PreparaTu<span class="brand-highlight">Ensayo</span></span>
+        </a>
+
+        <section class="login-layout">
+
+            <div class="login-presentation">
+                <span class="presentation-label">
+                    <i data-lucide="book-open-check"></i>
+                    TU PREPARACIÓN COMIENZA AQUÍ
+                </span>
+
+                <h1>Tu próximo gran resultado <span>comienza hoy.</span></h1>
+
+                <p>
+                    Accede a tu cuenta y continúa avanzando hacia tus objetivos
+                    con ensayos, ejercicios y herramientas de preparación PAES.
+                </p>
+
+                <div class="presentation-features">
+                    <div class="feature">
+                        <span class="feature-icon"><i data-lucide="target"></i></span>
+                        <div>
+                            <strong>Avanza a tu ritmo</strong>
+                            <small>Practica cuando quieras y donde quieras.</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon"><i data-lucide="chart-no-axes-column-increasing"></i></span>
+                        <div>
+                            <strong>Controla tu progreso</strong>
+                            <small>Revisa tus resultados y desempeño.</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon"><i data-lucide="book-open"></i></span>
+                        <div>
+                            <strong>Prepárate para la PAES</strong>
+                            <small>Accede a tus ensayos y recursos.</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="presentation-decoration decoration-one"></div>
+                <div class="presentation-decoration decoration-two"></div>
+            </div>
+
+            <div class="login-card">
+
+                <div class="card-heading">
+                    <div class="card-icon">
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <h2>¡Qué bueno tenerte de vuelta!</h2>
+                    <p>Ingresa tus datos para acceder a tu cuenta.</p>
+                </div>
+
+                <form id="login-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+
+                        <div class="input-wrapper">
+                            <i data-lucide="mail"></i>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="nombre@correo.com"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                        <small class="field-error" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="password-label">
+                            <label for="password">Contraseña</label>
+                            <a href="/recuperar/">¿Olvidaste tu contraseña?</a>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <i data-lucide="lock-keyhole"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Ingresa tu contraseña"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="toggle-password"
+                                aria-label="Mostrar contraseña"
+                            >
+                                <i data-lucide="eye"></i>
+                            </button>
+                        </div>
+
+                        <small class="field-error" id="password-error"></small>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-option">
+                            <input type="checkbox" id="remember">
+                            <span>Recordar mi sesión</span>
+                        </label>
+                    </div>
+
+                    <div class="form-message" id="form-message" role="alert" aria-live="polite"></div>
+
+                    <button type="submit" class="login-button" id="login-button">
+                        <span>Iniciar sesión</span>
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+
+                </form>
+
+                <div class="separator">
+                    <span></span>
+                    <small>O CONTINÚA DE OTRA FORMA</small>
+                    <span></span>
+                </div>
+
+                <button type="button" class="guest-button" id="guest-button">
+                    <i data-lucide="user-round"></i>
+                    Continuar como invitado
+                </button>
+
+                <p class="register-text">
+                    ¿Todavía no tienes una cuenta?
+                    <a href="/auth/register/">Crear una cuenta</a>
+                </p>
+
+            </div>
+        </section>
+
+        <footer class="login-footer">
+            <span>© 2026 PreparaTuEnsayo</span>
+            <span>Tu camino hacia la educación superior.</span>
+            <a href="/">Volver al inicio</a>
+        </footer>
+
+    </main>
+</body>
+</html>
