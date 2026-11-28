@@ -3,23 +3,20 @@
    PREPARATUENSAYO
    SISTEMA GLOBAL DE ACCESO
    Modal: Iniciar sesión / Invitado
+   Compatible con Firebase Authentication
 ========================================= */
 
 (() => {
-
     "use strict";
 
-    // CONFIGURACIÓN
     const CONFIG = {
-        cooldown: 10 * 60 * 1000, // 10 minutos
-        firstAppearanceDelay: 2000, // 5 segundos
+        cooldown: 10 * 60 * 1000,
+        firstAppearanceDelay: 2000,
         loginUrl: "/auth/login",
         storageKey: "pte_last_auth_modal_2",
         guestKey: "pte_guest_mode"
     };
 
-
-    // EVITAR PÁGINAS DE AUTENTICACIÓN
     const excludedPaths = [
         "/auth/login",
         "/auth/register"
@@ -29,46 +26,42 @@
 
     if (excludedPaths.includes(currentPath)) return;
 
+    let authModalTimer = null;
+    let activeOverlay = null;
+    let activeCloseModal = null;
 
-    // COMPROBAR ALMACENAMIENTO
+    // =========================================
+    // ALMACENAMIENTO
+    // =========================================
+
     function getLastAppearance() {
-
         try {
             return Number(localStorage.getItem(CONFIG.storageKey)) || 0;
         } catch {
             return 0;
         }
-
     }
 
-
     function saveLastAppearance() {
-
         try {
             localStorage.setItem(
                 CONFIG.storageKey,
                 Date.now().toString()
             );
-        } catch (error) {
+        } catch {
             console.warn("No se pudo guardar la fecha del modal.");
         }
-
     }
 
-
-    // COMPROBAR SI CORRESPONDE MOSTRAR EL MODAL
     function canShowModal() {
-
-        const lastAppearance = getLastAppearance();
-
-        return Date.now() - lastAppearance >= CONFIG.cooldown;
-
+        return Date.now() - getLastAppearance() >= CONFIG.cooldown;
     }
 
+    // =========================================
+    // ESTILOS
+    // =========================================
 
-    // CREAR ESTILOS
     function createStyles() {
-
         if (document.getElementById("pte-auth-styles")) return;
 
         const style = document.createElement("style");
@@ -76,7 +69,6 @@
         style.id = "pte-auth-styles";
 
         style.textContent = `
-
             .pte-modal-overlay {
                 position: fixed;
                 inset: 0;
@@ -89,8 +81,7 @@
                 backdrop-filter: blur(5px);
                 opacity: 0;
                 visibility: hidden;
-                transition: opacity .25s ease,
-                            visibility .25s ease;
+                transition: opacity .25s ease, visibility .25s ease;
                 font-family: 'Inter', sans-serif;
             }
 
@@ -229,7 +220,6 @@
             }
 
             @media(max-width: 480px) {
-
                 .pte-modal {
                     padding: 27px 23px;
                     border-radius: 18px;
@@ -238,29 +228,37 @@
                 .pte-modal h2 {
                     font-size: 24px;
                 }
-
             }
 
             @media(prefers-reduced-motion: reduce) {
-
                 .pte-modal-overlay,
                 .pte-modal {
                     transition: none;
                 }
-
             }
-
         `;
 
         document.head.appendChild(style);
-
     }
 
+    // =========================================
+    // CERRAR MODAL GLOBALMENTE
+    // =========================================
 
-    // CONSTRUIR MODAL
+    function closeActiveModal() {
+        if (activeCloseModal) {
+            activeCloseModal();
+        }
+    }
+
+    // =========================================
+    // CREAR MODAL
+    // =========================================
+
     function createModal() {
-
-        if (document.getElementById("pteAuthModal")) return;
+        if (activeOverlay || document.getElementById("pteAuthModal")) {
+            return;
+        }
 
         createStyles();
 
@@ -274,7 +272,6 @@
         overlay.setAttribute("aria-labelledby", "pteModalTitle");
 
         overlay.innerHTML = `
-
             <div class="pte-modal">
 
                 <button
@@ -312,7 +309,6 @@
 
                         <i data-lucide="log-in"></i>
                         Iniciar sesión
-
                     </a>
 
                     <button
@@ -322,7 +318,6 @@
 
                         <i data-lucide="user-round"></i>
                         Continuar como invitado
-
                     </button>
 
                 </div>
@@ -332,129 +327,161 @@
                 </p>
 
             </div>
-
         `;
 
         document.body.appendChild(overlay);
+        activeOverlay = overlay;
 
         if (window.lucide) {
             window.lucide.createIcons();
         }
 
+        const closeButton = overlay.querySelector("#pteModalClose");
+        const guestButton = overlay.querySelector("#pteGuestButton");
+        const loginButton = overlay.querySelector("#pteLoginButton");
 
-        // CERRAR MODAL
-        const closeButton = document.getElementById("pteModalClose");
-        const guestButton = document.getElementById("pteGuestButton");
-        const loginButton = document.getElementById("pteLoginButton");
+        function handleEscape(event) {
+            if (event.key === "Escape") {
+                closeModal();
+            }
+        }
 
         function closeModal() {
+            if (activeOverlay !== overlay) return;
 
             overlay.classList.remove("pte-visible");
             document.body.classList.remove("pte-modal-open");
 
+            document.removeEventListener("keydown", handleEscape);
+
+            activeOverlay = null;
+            activeCloseModal = null;
+
             setTimeout(() => {
                 overlay.remove();
             }, 250);
-
         }
 
+        activeCloseModal = closeModal;
 
-        closeButton.addEventListener("click", () => {
+        closeButton.addEventListener("click", closeModal);
 
-            closeModal();
-
-        });
-
-
-        // CONTINUAR COMO INVITADO
         guestButton.addEventListener("click", () => {
-
             try {
                 localStorage.setItem(CONFIG.guestKey, "true");
-            } catch (error) {
+            } catch {
                 console.warn("No se pudo guardar el modo invitado.");
             }
 
             closeModal();
-
         });
 
+        loginButton.addEventListener("click", closeModal);
 
-        // AL IR AL LOGIN, EL REGISTRO DE APARICIÓN YA ESTÁ GUARDADO
-        loginButton.addEventListener("click", () => {
-
-            closeModal();
-
-        });
-
-
-        // CERRAR AL HACER CLICK FUERA
         overlay.addEventListener("click", event => {
-
             if (event.target === overlay) {
                 closeModal();
             }
-
         });
-
-
-        // CERRAR CON ESCAPE
-        function handleEscape(event) {
-
-            if (event.key === "Escape") {
-                closeModal();
-                document.removeEventListener("keydown", handleEscape);
-            }
-
-        }
 
         document.addEventListener("keydown", handleEscape);
 
-
-        // MOSTRAR
         requestAnimationFrame(() => {
+            if (activeOverlay !== overlay) return;
 
             overlay.classList.add("pte-visible");
             document.body.classList.add("pte-modal-open");
 
             closeButton.focus();
-
         });
-
     }
 
+    // =========================================
+    // PROGRAMAR APARICIÓN
+    // =========================================
 
-    // INICIALIZAR SISTEMA
-    function initializeAuthModal() {
-
+    function scheduleModal() {
         if (!canShowModal()) return;
+        if (authModalTimer !== null) return;
 
-        setTimeout(() => {
+        authModalTimer = setTimeout(() => {
+            authModalTimer = null;
 
-            // Volver a comprobar por si cambió el estado.
+            // Comprobar nuevamente antes de mostrar.
             if (!canShowModal()) return;
+
+            // No mostrar si ya existe un modal.
+            if (activeOverlay) return;
 
             saveLastAppearance();
             createModal();
 
         }, CONFIG.firstAppearanceDelay);
-
     }
 
+    // =========================================
+    // FIREBASE AUTHENTICATION
+    // =========================================
 
-    // ESPERAR A QUE EXISTA EL BODY
+    async function initializeAuthModal() {
+        try {
+            // Importar la instancia centralizada de Firebase.
+            const {
+                auth,
+                authReady,
+                onAuthStateChanged
+            } = await import("/js/firebase.js");
+
+            // Esperar la inicialización de Firebase Auth.
+            await authReady;
+
+            // Escuchar el estado real de autenticación.
+            onAuthStateChanged(auth, user => {
+
+                if (user) {
+                    // Usuario autenticado: cancelar modal pendiente.
+                    if (authModalTimer !== null) {
+                        clearTimeout(authModalTimer);
+                        authModalTimer = null;
+                    }
+
+                    // Si el modal ya está abierto, cerrarlo.
+                    closeActiveModal();
+
+                    console.log(
+                        "PreparaTuEnsayo: sesión activa detectada."
+                    );
+
+                    return;
+                }
+
+                // No hay sesión activa.
+                scheduleModal();
+
+            });
+
+        } catch (error) {
+            console.error(
+                "No se pudo comprobar la sesión de Firebase:",
+                error
+            );
+
+            // No mostrar el modal si no se pudo verificar
+            // correctamente el estado de autenticación.
+        }
+    }
+
+    // =========================================
+    // INICIALIZACIÓN
+    // =========================================
+
     if (document.readyState === "loading") {
-
         document.addEventListener(
             "DOMContentLoaded",
             initializeAuthModal
         );
-
     } else {
-
         initializeAuthModal();
-
     }
-
 
 })();
