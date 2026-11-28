@@ -1146,56 +1146,44 @@ body.admin-modal-open {
     }
 }
 
-/* ==============================
-   MODAL ACCIONES ADMINISTRATIVAS
-============================== */
+/* ==========================================
+   MODAL ACCIONES DE CUENTAS
+   Independiente de otros modales
+========================================== */
 
-.admin-modal {
+.account-action-modal[hidden] {
+    display: none !important;
+}
+
+.account-action-modal {
     position: fixed;
     inset: 0;
-    z-index: 9999;
+    z-index: 10050;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 20px;
-    visibility: hidden;
-    opacity: 0;
-    transition: opacity .2s ease, visibility .2s ease;
-}
-
-.admin-modal.active {
-    visibility: visible;
-    opacity: 1;
-}
-
-.admin-modal-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(15, 23, 42, .62);
+    background: rgba(15, 23, 42, .65);
     backdrop-filter: blur(5px);
+    animation: accountModalFade .2s ease;
 }
 
-.admin-modal-content {
+.account-action-dialog {
     position: relative;
     width: 100%;
-    max-width: 440px;
+    max-width: 430px;
     padding: 30px;
-    background: #fff;
+    background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 20px;
-    box-shadow: 0 24px 70px rgba(15, 23, 42, .22);
-    transform: translateY(12px) scale(.98);
-    transition: transform .2s ease;
+    box-shadow: 0 25px 70px rgba(15, 23, 42, .25);
+    animation: accountModalEnter .22s ease;
 }
 
-.admin-modal.active .admin-modal-content {
-    transform: translateY(0) scale(1);
-}
-
-.admin-modal-close {
+.account-action-close {
     position: absolute;
-    top: 15px;
-    right: 17px;
+    top: 14px;
+    right: 15px;
     width: 34px;
     height: 34px;
     border: none;
@@ -1206,7 +1194,7 @@ body.admin-modal-open {
     cursor: pointer;
 }
 
-.admin-modal-icon {
+.account-action-icon {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1219,62 +1207,62 @@ body.admin-modal-open {
     font-size: 21px;
 }
 
-.admin-modal-icon.danger {
+.account-action-icon.danger {
     background: #FEF2F2;
     color: #DC2626;
 }
 
-.admin-modal-eyebrow {
+.account-action-label {
     color: #64748B;
     font-size: 10px;
     font-weight: 800;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.1px;
 }
 
-.admin-modal-content h2 {
-    margin: 8px 0;
+.account-action-dialog h2 {
+    margin: 9px 0;
     color: #12316B;
     font-size: 23px;
     font-weight: 800;
 }
 
-.admin-modal-content > p {
+.account-action-dialog > p {
     margin: 0 0 20px;
     color: #64748B;
     font-size: 14px;
     line-height: 1.6;
 }
 
-.admin-modal-user {
+.account-action-user {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 6px;
     padding: 15px;
     margin-bottom: 15px;
+    background: #F8FAFC;
     border: 1px solid #E2E8F0;
     border-radius: 12px;
-    background: #F8FAFC;
     overflow-wrap: anywhere;
 }
 
-.admin-modal-user span {
+.account-action-user span {
     color: #64748B;
-    font-size: 11px;
-    font-weight: 700;
+    font-size: 10px;
+    font-weight: 800;
     text-transform: uppercase;
 }
 
-.admin-modal-user strong {
+.account-action-user strong {
     color: #172033;
     font-size: 14px;
 }
 
-.admin-modal-user small {
+.account-action-user small {
     color: #94A3B8;
     font-size: 11px;
 }
 
-.admin-modal-warning {
+.account-action-warning {
     padding: 12px 14px;
     margin-bottom: 22px;
     border: 1px solid #BFDBFE;
@@ -1285,18 +1273,18 @@ body.admin-modal-open {
     line-height: 1.5;
 }
 
-.admin-modal-warning.danger {
+.account-action-warning.danger {
     border-color: #FECACA;
     background: #FEF2F2;
     color: #B91C1C;
 }
 
-.admin-modal-buttons {
+.account-action-buttons {
     display: flex;
     gap: 10px;
 }
 
-.admin-modal-buttons button {
+.account-action-buttons button {
     flex: 1;
     min-height: 44px;
     border: none;
@@ -1304,46 +1292,66 @@ body.admin-modal-open {
     font-size: 13px;
     font-weight: 700;
     cursor: pointer;
-    transition: .2s ease;
+    transition: background .2s ease;
 }
 
-.admin-modal-cancel {
+.account-action-cancel {
     background: #F1F5F9;
     color: #475569;
 }
 
-.admin-modal-cancel:hover {
+.account-action-cancel:hover {
     background: #E2E8F0;
 }
 
-.admin-modal-confirm {
+.account-action-confirm {
     background: #1D4ED8;
-    color: #fff;
+    color: #FFFFFF;
 }
 
-.admin-modal-confirm:hover {
+.account-action-confirm:hover {
     background: #1E40AF;
 }
 
-.admin-modal-confirm.danger {
+.account-action-confirm.danger {
     background: #DC2626;
 }
 
-.admin-modal-confirm.danger:hover {
+.account-action-confirm.danger:hover {
     background: #B91C1C;
 }
 
-.admin-modal-confirm:disabled {
+.account-action-confirm:disabled {
     opacity: .6;
     cursor: not-allowed;
 }
 
+body.account-action-open {
+    overflow: hidden;
+}
+
+@keyframes accountModalFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes accountModalEnter {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
 @media (max-width: 480px) {
-    .admin-modal-content {
-        padding: 24px 20px;
+    .account-action-dialog {
+        padding: 25px 20px;
     }
 
-    .admin-modal-buttons {
+    .account-action-buttons {
         flex-direction: column-reverse;
     }
 }

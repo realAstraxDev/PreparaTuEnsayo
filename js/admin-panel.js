@@ -62,23 +62,24 @@ const elements = {
     logout: $("adminLogout"),
     toast: $("adminToast"),
 
-    // Modal de acciones de usuario
-    actionModal: $("userActionModal"),
-    actionTitle: $("userActionTitle"),
-    actionDescription: $("userActionDescription"),
-    actionEmail: $("userActionEmail"),
-    actionUid: $("userActionUid"),
-    actionWarning: $("userActionWarning"),
-    actionIcon: $("userActionIcon"),
-    confirmAction: $("confirmUserAction")
+    // Modal exclusivo de acciones de cuentas
+    accountActionModal: $("accountActionModal"),
+    accountActionTitle: $("accountActionTitle"),
+    accountActionDescription: $("accountActionDescription"),
+    accountActionEmail: $("accountActionEmail"),
+    accountActionUid: $("accountActionUid"),
+    accountActionWarning: $("accountActionWarning"),
+    accountActionIcon: $("accountActionIcon"),
+    confirmAccountAction: $("confirmAccountAction"),
+    closeAccountAction: $("closeAccountAction"),
+    cancelAccountAction: $("cancelAccountAction")
 };
 
 let currentUser = null;
 let usersCache = [];
 let messagesCache = [];
 let toastTimeout = null;
-let pendingUserAction = null;
-let actionInProgress = false;
+let pendingAdminAction = null;
 
 function showState(state) {
     elements.loading.hidden = state !== "loading";
@@ -128,12 +129,9 @@ function formatDate(value, includeTime = false) {
 
 function getTimestamp(value) {
     if (!value) return 0;
-    if (typeof value.toMillis === "function") {
-        return value.toMillis();
-    }
+    if (typeof value.toMillis === "function") return value.toMillis();
 
     const date = new Date(value);
-
     return Number.isNaN(date.getTime()) ? 0 : date.getTime();
 }
 
@@ -158,7 +156,6 @@ function createElement(tag, className = "", text = "") {
 
 function createButton(text, className, callback, icon = "") {
     const button = document.createElement("button");
-
     button.type = "button";
     button.className = className;
 
@@ -192,10 +189,6 @@ function createStatusBadge(status) {
     );
 }
 
-// ==========================================
-// USUARIOS
-// ==========================================
-
 function setTableMessage(message) {
     elements.usersTableBody.replaceChildren();
 
@@ -207,6 +200,10 @@ function setTableMessage(message) {
     elements.usersTableBody.appendChild(row);
 }
 
+// ==========================================
+// USUARIOS
+// ==========================================
+
 function renderUsers() {
     const search = (elements.userSearch?.value || "")
         .trim()
@@ -217,8 +214,8 @@ function renderUsers() {
 
     const filteredUsers = usersCache.filter((user) => {
         const matchesSearch =
-            String(user.email || "").toLowerCase().includes(search) ||
-            String(user.uid || "").toLowerCase().includes(search);
+            String(user.email || "").toLowerCase().includes(search)
+            || String(user.uid || "").toLowerCase().includes(search);
 
         const matchesRole =
             roleFilter === "todos" || user.rol === roleFilter;
@@ -239,9 +236,9 @@ function renderUsers() {
         return;
     }
 
-    filteredUsers.sort((a, b) =>
-        getTimestamp(b.fechaRegistro) - getTimestamp(a.fechaRegistro)
-    );
+    filteredUsers.sort((a, b) => {
+        return getTimestamp(b.fechaRegistro) - getTimestamp(a.fechaRegistro);
+    });
 
     for (const user of filteredUsers) {
         const row = document.createElement("tr");
@@ -283,41 +280,37 @@ function renderUsers() {
 
         const actionsCell = createElement("td", "admin-user-actions");
 
-        actionsCell.appendChild(
-            createButton(
-                "Ver",
-                "admin-small-button",
-                () => openUserDetails(user),
-                "fa-solid fa-eye"
-            )
+        const detailsButton = createButton(
+            "Ver",
+            "admin-small-button",
+            () => openUserDetails(user),
+            "fa-solid fa-eye"
         );
 
-        if (user.rol !== "owner" && user.uid !== currentUser?.uid) {
-            actionsCell.appendChild(
-                createButton(
-                    user.rol === "admin" ? "Quitar admin" : "Hacer admin",
-                    "admin-small-button",
-                    () => changeUserRole(user),
-                    user.rol === "admin"
-                        ? "fa-solid fa-user-minus"
-                        : "fa-solid fa-user-shield"
-                )
+        actionsCell.appendChild(detailsButton);
+
+        if (user.rol !== "owner" && user.uid !== currentUser.uid) {
+            const roleButton = createButton(
+                user.rol === "admin" ? "Quitar admin" : "Hacer admin",
+                "admin-small-button",
+                () => changeUserRole(user),
+                user.rol === "admin"
+                    ? "fa-solid fa-user-minus"
+                    : "fa-solid fa-user-shield"
             );
 
-            actionsCell.appendChild(
-                createButton(
-                    user.estadoCuenta === "suspendida"
-                        ? "Reactivar"
-                        : "Suspender",
-                    user.estadoCuenta === "suspendida"
-                        ? "admin-small-button success"
-                        : "admin-small-button warning",
-                    () => toggleUserSuspension(user),
-                    user.estadoCuenta === "suspendida"
-                        ? "fa-solid fa-unlock"
-                        : "fa-solid fa-ban"
-                )
+            const suspendButton = createButton(
+                user.estadoCuenta === "suspendida" ? "Reactivar" : "Suspender",
+                user.estadoCuenta === "suspendida"
+                    ? "admin-small-button success"
+                    : "admin-small-button warning",
+                () => toggleUserSuspension(user),
+                user.estadoCuenta === "suspendida"
+                    ? "fa-solid fa-unlock"
+                    : "fa-solid fa-ban"
             );
+
+            actionsCell.append(roleButton, suspendButton);
         }
 
         row.append(
@@ -360,232 +353,6 @@ function updateUserCounters() {
     elements.totalAdmins.textContent = usersCache.filter(
         (user) => user.rol === "admin"
     ).length;
-}
-
-// ==========================================
-// MODAL DE ACCIONES ADMINISTRATIVAS
-// ==========================================
-
-const actionConfig = {
-    grant: {
-        title: "Otorgar administrador",
-        description: "Estás a punto de otorgar permisos administrativos a esta cuenta.",
-        button: "Otorgar permisos",
-        warning: "El usuario podrá acceder a las funciones administrativas habilitadas para su rol.",
-        icon: "fa-user-shield",
-        danger: false
-    },
-
-    remove: {
-        title: "Quitar administrador",
-        description: "Estás a punto de retirar los permisos administrativos de esta cuenta.",
-        button: "Quitar permisos",
-        warning: "El usuario perderá su rol de administrador y volverá a ser estudiante.",
-        icon: "fa-user-minus",
-        danger: true
-    },
-
-    suspend: {
-        title: "Suspender cuenta",
-        description: "Estás a punto de suspender esta cuenta en PreparaTuEnsayo.",
-        button: "Suspender cuenta",
-        warning: "El usuario tendrá bloqueado el acceso a las funciones protegidas de la plataforma.",
-        icon: "fa-ban",
-        danger: true
-    },
-
-    reactivate: {
-        title: "Reactivar cuenta",
-        description: "Estás a punto de reactivar esta cuenta.",
-        button: "Reactivar cuenta",
-        warning: "El usuario recuperará el acceso a las funciones de la plataforma.",
-        icon: "fa-circle-check",
-        danger: false
-    }
-};
-
-function openUserActionModal(user, action) {
-    const config = actionConfig[action];
-
-    if (!config || !user?.uid) return;
-
-    if (
-        user.rol === "owner" ||
-        user.uid === currentUser?.uid
-    ) {
-        showToast("No puedes modificar esta cuenta.");
-        return;
-    }
-
-    if (!elements.actionModal) {
-        showToast("No se encontró el modal de confirmación.");
-        return;
-    }
-
-    pendingUserAction = {
-        uid: user.uid,
-        email: user.email || "Sin correo",
-        action
-    };
-
-    elements.actionTitle.textContent = config.title;
-    elements.actionDescription.textContent = config.description;
-    elements.actionEmail.textContent = user.email || "Sin correo";
-    elements.actionUid.textContent = `UID: ${user.uid}`;
-    elements.actionWarning.textContent = config.warning;
-
-    elements.actionIcon.replaceChildren();
-
-    const icon = document.createElement("i");
-    icon.className = `fa-solid ${config.icon}`;
-    elements.actionIcon.appendChild(icon);
-
-    elements.actionIcon.classList.toggle("danger", config.danger);
-    elements.actionWarning.classList.toggle("danger", config.danger);
-    elements.confirmAction.classList.toggle("danger", config.danger);
-
-    elements.confirmAction.textContent = config.button;
-    elements.confirmAction.disabled = false;
-
-    elements.actionModal.classList.add("active");
-    elements.actionModal.setAttribute("aria-hidden", "false");
-
-    document.body.classList.add("admin-modal-open");
-    elements.confirmAction.focus();
-}
-
-function closeUserActionModal() {
-    if (actionInProgress) return;
-
-    elements.actionModal?.classList.remove("active");
-    elements.actionModal?.setAttribute("aria-hidden", "true");
-
-    pendingUserAction = null;
-
-    document.body.classList.remove("admin-modal-open");
-
-    if (elements.confirmAction) {
-        elements.confirmAction.disabled = false;
-    }
-}
-
-async function confirmUserAction() {
-    if (!pendingUserAction || !currentUser || actionInProgress) return;
-
-    const { uid, action } = pendingUserAction;
-    const config = actionConfig[action];
-
-    actionInProgress = true;
-    elements.confirmAction.disabled = true;
-    elements.confirmAction.textContent = "Procesando...";
-
-    try {
-        // Revalidar la cuenta del propietario.
-        const ownerSnapshot = await getDoc(
-            doc(db, "users", currentUser.uid)
-        );
-
-        if (
-            !ownerSnapshot.exists() ||
-            ownerSnapshot.data().rol !== "owner" ||
-            ownerSnapshot.data().estadoCuenta === "suspendida"
-        ) {
-            throw new Error("No tienes autorización para realizar esta acción.");
-        }
-
-        // Revalidar el usuario de destino.
-        const userRef = doc(db, "users", uid);
-        const userSnapshot = await getDoc(userRef);
-
-        if (!userSnapshot.exists()) {
-            throw new Error("El usuario ya no existe.");
-        }
-
-        const userData = userSnapshot.data();
-
-        if (userData.rol === "owner" || uid === currentUser.uid) {
-            throw new Error("No puedes modificar esta cuenta.");
-        }
-
-        let changes = {};
-        let activity = "";
-
-        switch (action) {
-            case "grant":
-                if (userData.rol === "admin") {
-                    throw new Error("Este usuario ya es administrador.");
-                }
-
-                changes = { rol: "admin" };
-                activity = "Nuevo administrador";
-                break;
-
-            case "remove":
-                if (userData.rol !== "admin") {
-                    throw new Error("Este usuario no es administrador.");
-                }
-
-                changes = { rol: "estudiante" };
-                activity = "Retiro de administrador";
-                break;
-
-            case "suspend":
-                if (userData.estadoCuenta === "suspendida") {
-                    throw new Error("Esta cuenta ya está suspendida.");
-                }
-
-                changes = { estadoCuenta: "suspendida" };
-                activity = "Cuenta suspendida";
-                break;
-
-            case "reactivate":
-                if (userData.estadoCuenta !== "suspendida") {
-                    throw new Error("Esta cuenta no está suspendida.");
-                }
-
-                changes = { estadoCuenta: "activa" };
-                activity = "Cuenta reactivada";
-                break;
-
-            default:
-                throw new Error("Acción no válida.");
-        }
-
-        await updateDoc(userRef, changes);
-
-        await logAdminActivity(activity, {
-            uid,
-            email: userData.email || ""
-        });
-
-        usersCache = usersCache.map((item) =>
-            item.uid === uid
-                ? { ...item, ...changes }
-                : item
-        );
-
-        updateUserCounters();
-        renderUsers();
-
-        closeUserActionModal();
-
-        showToast(`${config.title}: acción completada.`);
-
-    } catch (error) {
-        console.error("Error en acción administrativa:", error);
-
-        elements.confirmAction.textContent =
-            config?.button || "Confirmar acción";
-
-        elements.confirmAction.disabled = false;
-
-        showToast(
-            error.message || "No se pudo completar la acción."
-        );
-
-    } finally {
-        actionInProgress = false;
-    }
 }
 
 // ==========================================
@@ -643,24 +410,21 @@ function renderMessageCard(message) {
 
     const actions = createElement("div", "admin-message-actions");
 
-    actions.append(
-        createButton(
-            message.importante ? "Quitar importante" : "Marcar importante",
-            "admin-small-button",
-            () => toggleMessageImportant(message),
-            message.importante
-                ? "fa-solid fa-star"
-                : "fa-regular fa-star"
-        ),
-        createButton(
-            message.leido ? "Marcar no leído" : "Marcar leído",
-            "admin-small-button",
-            () => toggleMessageRead(message),
-            message.leido
-                ? "fa-solid fa-envelope"
-                : "fa-solid fa-envelope-open"
-        )
+    const importantButton = createButton(
+        message.importante ? "Quitar importante" : "Marcar importante",
+        "admin-small-button",
+        () => toggleMessageImportant(message),
+        message.importante ? "fa-solid fa-star" : "fa-regular fa-star"
     );
+
+    const readButton = createButton(
+        message.leido ? "Marcar no leído" : "Marcar leído",
+        "admin-small-button",
+        () => toggleMessageRead(message),
+        message.leido ? "fa-solid fa-envelope" : "fa-solid fa-envelope-open"
+    );
+
+    actions.append(importantButton, readButton);
 
     article.append(header, subject, content, date, actions);
 
@@ -670,9 +434,9 @@ function renderMessageCard(message) {
 function renderMessages() {
     elements.messagesList.replaceChildren();
 
-    const sorted = [...messagesCache].sort((a, b) =>
-        getTimestamp(b.createdAt) - getTimestamp(a.createdAt)
-    );
+    const sorted = [...messagesCache].sort((a, b) => {
+        return getTimestamp(b.createdAt) - getTimestamp(a.createdAt);
+    });
 
     if (!sorted.length) {
         const empty = createElement("div", "admin-empty");
@@ -694,12 +458,12 @@ function renderMessages() {
     }
 
     const unread = sorted.filter((message) => !message.leido).length;
-    const important = sorted.filter((message) => message.importante).length;
 
     elements.messagesStatus.textContent =
         `${sorted.length} mensaje(s), ${unread} sin leer.`;
 
-    elements.importantMessagesCount.textContent = important;
+    elements.importantMessagesCount.textContent =
+        sorted.filter((message) => message.importante).length;
 }
 
 function renderImportantMessages() {
@@ -707,9 +471,9 @@ function renderImportantMessages() {
 
     const important = messagesCache
         .filter((message) => message.importante)
-        .sort((a, b) =>
-            getTimestamp(b.createdAt) - getTimestamp(a.createdAt)
-        );
+        .sort((a, b) => {
+            return getTimestamp(b.createdAt) - getTimestamp(a.createdAt);
+        });
 
     if (!important.length) {
         const empty = createElement("div", "admin-empty");
@@ -734,9 +498,7 @@ function renderImportantMessages() {
 async function loadMessages() {
     elements.messagesList.textContent = "Cargando mensajes...";
 
-    const snapshot = await getDocs(
-        collection(db, "contactMessages")
-    );
+    const snapshot = await getDocs(collection(db, "contactMessages"));
 
     messagesCache = snapshot.docs.map((item) => ({
         ...item.data(),
@@ -745,10 +507,11 @@ async function loadMessages() {
         leido: item.data().leido === true
     }));
 
-    elements.totalPendingMessages.textContent =
-        messagesCache.filter(
-            (message) => message.estado === "pendiente"
-        ).length;
+    const pending = messagesCache.filter(
+        (message) => message.estado === "pendiente"
+    ).length;
+
+    elements.totalPendingMessages.textContent = pending;
 
     renderMessages();
 }
@@ -760,20 +523,17 @@ async function updateMessage(message, changes, activityName) {
             changes
         );
 
+        const updatedMessage = {
+            ...message,
+            ...changes
+        };
+
         messagesCache = messagesCache.map((item) =>
-            item.id === message.id
-                ? { ...item, ...changes }
-                : item
+            item.id === message.id ? updatedMessage : item
         );
 
         renderMessages();
-
-        if (
-            elements.importantMessagesModal &&
-            !elements.importantMessagesModal.hidden
-        ) {
-            renderImportantMessages();
-        }
+        renderImportantMessages();
 
         showToast(activityName);
 
@@ -805,7 +565,6 @@ function toggleMessageRead(message) {
 
 function openImportantMessages() {
     renderImportantMessages();
-
     elements.importantMessagesModal.hidden = false;
     document.body.classList.add("admin-modal-open");
 }
@@ -836,10 +595,7 @@ async function loadUserTests(uid) {
     for (const item of snapshot.docs) {
         const prefix = item.id.split("_")[0].toLowerCase();
 
-        if (
-            Object.prototype.hasOwnProperty.call(counts, prefix) &&
-            prefix !== "total"
-        ) {
+        if (Object.prototype.hasOwnProperty.call(counts, prefix)) {
             counts[prefix]++;
         }
     }
@@ -849,7 +605,6 @@ async function loadUserTests(uid) {
 
 async function openUserDetails(user) {
     elements.userDetailsContent.replaceChildren();
-
     elements.userDetailsModal.hidden = false;
     document.body.classList.add("admin-modal-open");
 
@@ -868,7 +623,7 @@ async function openUserDetails(user) {
 
         const identity = createElement("div", "admin-detail-identity");
 
-        identity.appendChild(
+        identity.append(
             createElement(
                 "div",
                 "admin-user-avatar large",
@@ -943,7 +698,7 @@ async function openUserDetails(user) {
         );
 
     } catch (error) {
-        console.error("Error consultando pruebas:", error);
+        console.error("Error consultando pruebas del usuario:", error);
 
         elements.userDetailsContent.replaceChildren(
             createElement(
@@ -961,7 +716,7 @@ function closeUserDetails() {
 }
 
 // ==========================================
-// HISTORIAL ADMINISTRATIVO
+// REGISTRO DE ACTIVIDAD
 // ==========================================
 
 async function logAdminActivity(action, target) {
@@ -974,11 +729,7 @@ async function logAdminActivity(action, target) {
             objetivoEmail: target.email || "",
             createdAt: serverTimestamp()
         });
-
-        await loadActivity();
-
     } catch (error) {
-        // El registro no debe invalidar una acción ya realizada.
         console.error("No se pudo guardar la actividad:", error);
     }
 }
@@ -991,18 +742,16 @@ async function loadActivity() {
     );
 
     try {
-        const snapshot = await getDocs(
-            collection(db, "adminActivity")
-        );
+        const snapshot = await getDocs(collection(db, "adminActivity"));
 
         const activities = snapshot.docs.map((item) => ({
             ...item.data(),
             id: item.id
         }));
 
-        activities.sort((a, b) =>
-            getTimestamp(b.createdAt) - getTimestamp(a.createdAt)
-        );
+        activities.sort((a, b) => {
+            return getTimestamp(b.createdAt) - getTimestamp(a.createdAt);
+        });
 
         elements.activityList.replaceChildren();
 
@@ -1026,7 +775,6 @@ async function loadActivity() {
 
             const iconElement = document.createElement("i");
             iconElement.className = "fa-solid fa-clock-rotate-left";
-
             icon.appendChild(iconElement);
 
             const content = createElement("div", "admin-activity-content");
@@ -1073,7 +821,230 @@ async function loadActivity() {
 }
 
 // ==========================================
-// DASHBOARD Y AUTORIZACIÓN
+// MODAL EXCLUSIVO DE ACCIONES DE CUENTAS
+// ==========================================
+
+const adminActionConfigurations = {
+    grant: {
+        title: "Otorgar administrador",
+        description: "Vas a conceder permisos de administrador a esta cuenta.",
+        confirm: "Otorgar permisos",
+        warning: "El usuario obtendrá acceso a las funciones administrativas.",
+        icon: "fa-user-shield",
+        danger: false
+    },
+
+    remove: {
+        title: "Quitar administrador",
+        description: "Vas a retirar los permisos administrativos de esta cuenta.",
+        confirm: "Quitar permisos",
+        warning: "El usuario volverá a tener el rol de estudiante.",
+        icon: "fa-user-minus",
+        danger: true
+    },
+
+    suspend: {
+        title: "Suspender cuenta",
+        description: "Vas a suspender esta cuenta de PreparaTuEnsayo.",
+        confirm: "Suspender cuenta",
+        warning: "El usuario perderá el acceso a las funciones protegidas de la plataforma.",
+        icon: "fa-ban",
+        danger: true
+    },
+
+    reactivate: {
+        title: "Reactivar cuenta",
+        description: "Vas a reactivar esta cuenta de PreparaTuEnsayo.",
+        confirm: "Reactivar cuenta",
+        warning: "El usuario recuperará el acceso a las funciones de la plataforma.",
+        icon: "fa-circle-check",
+        danger: false
+    }
+};
+
+function openAdminActionModal(user, action) {
+    const config = adminActionConfigurations[action];
+
+    if (!elements.accountActionModal || !config || !user) return;
+
+    if (
+        !currentUser ||
+        user.rol === "owner" ||
+        user.uid === currentUser.uid
+    ) {
+        showToast("No puedes modificar esta cuenta.");
+        return;
+    }
+
+    pendingAdminAction = {
+        uid: user.uid,
+        email: user.email || "Sin correo",
+        action
+    };
+
+    elements.accountActionTitle.textContent = config.title;
+    elements.accountActionDescription.textContent = config.description;
+    elements.accountActionEmail.textContent = user.email || "Sin correo";
+    elements.accountActionUid.textContent = `UID: ${user.uid}`;
+    elements.accountActionWarning.textContent = config.warning;
+
+    elements.accountActionIcon.replaceChildren();
+
+    const icon = document.createElement("i");
+    icon.className = `fa-solid ${config.icon}`;
+
+    elements.accountActionIcon.appendChild(icon);
+
+    elements.accountActionIcon.classList.toggle(
+        "danger",
+        config.danger
+    );
+
+    elements.accountActionWarning.classList.toggle(
+        "danger",
+        config.danger
+    );
+
+    elements.confirmAccountAction.textContent = config.confirm;
+    elements.confirmAccountAction.classList.toggle(
+        "danger",
+        config.danger
+    );
+
+    elements.confirmAccountAction.disabled = false;
+
+    elements.accountActionModal.hidden = false;
+    document.body.classList.add("account-action-open");
+}
+
+function closeAdminActionModal() {
+    if (!elements.accountActionModal) return;
+
+    elements.accountActionModal.hidden = true;
+    document.body.classList.remove("account-action-open");
+
+    pendingAdminAction = null;
+
+    elements.confirmAccountAction.disabled = false;
+    elements.confirmAccountAction.textContent = "Confirmar";
+}
+
+async function executeAdminAction() {
+    if (!pendingAdminAction || !currentUser) return;
+
+    const { uid, action } = pendingAdminAction;
+    const config = adminActionConfigurations[action];
+
+    elements.confirmAccountAction.disabled = true;
+    elements.confirmAccountAction.textContent = "Procesando...";
+
+    try {
+        const userRef = doc(db, "users", uid);
+        const snapshot = await getDoc(userRef);
+
+        if (!snapshot.exists()) {
+            throw new Error("El usuario ya no existe.");
+        }
+
+        const userData = snapshot.data();
+
+        if (userData.rol === "owner" || uid === currentUser.uid) {
+            throw new Error("No puedes modificar esta cuenta.");
+        }
+
+        let changes = {};
+        let activity = "";
+
+        switch (action) {
+            case "grant":
+                if (userData.rol === "admin") {
+                    throw new Error("El usuario ya es administrador.");
+                }
+
+                changes = { rol: "admin" };
+                activity = "Nuevo administrador";
+                break;
+
+            case "remove":
+                if (userData.rol !== "admin") {
+                    throw new Error("El usuario no es administrador.");
+                }
+
+                changes = { rol: "estudiante" };
+                activity = "Retiro de administrador";
+                break;
+
+            case "suspend":
+                if (userData.estadoCuenta === "suspendida") {
+                    throw new Error("La cuenta ya está suspendida.");
+                }
+
+                changes = { estadoCuenta: "suspendida" };
+                activity = "Cuenta suspendida";
+                break;
+
+            case "reactivate":
+                if (userData.estadoCuenta !== "suspendida") {
+                    throw new Error("La cuenta no está suspendida.");
+                }
+
+                changes = { estadoCuenta: "activa" };
+                activity = "Cuenta reactivada";
+                break;
+
+            default:
+                throw new Error("Acción no válida.");
+        }
+
+        await updateDoc(userRef, changes);
+
+        await logAdminActivity(activity, {
+            uid,
+            email: userData.email || ""
+        });
+
+        usersCache = usersCache.map((user) =>
+            user.uid === uid
+                ? { ...user, ...changes }
+                : user
+        );
+
+        updateUserCounters();
+        renderUsers();
+
+        closeAdminActionModal();
+
+        showToast("Acción realizada correctamente.");
+
+    } catch (error) {
+        console.error("Error en acción administrativa:", error);
+
+        showToast(
+            error.message || "No se pudo realizar la acción."
+        );
+
+        elements.confirmAccountAction.disabled = false;
+        elements.confirmAccountAction.textContent = config.confirm;
+    }
+}
+
+// Estas funciones conservan los nombres que utiliza tu tabla.
+function changeUserRole(user) {
+    openAdminActionModal(
+        user,
+        user.rol === "admin" ? "remove" : "grant"
+    );
+}
+
+function toggleUserSuspension(user) {
+    openAdminActionModal(
+        user,
+        user.estadoCuenta === "suspendida" ? "reactivate" : "suspend"
+    );
+}
+
+// ==========================================
+// PANEL Y AUTENTICACIÓN
 // ==========================================
 
 async function loadDashboardData() {
@@ -1111,9 +1082,7 @@ async function verifyOwner(user) {
     currentUser = user;
 
     try {
-        const userSnapshot = await getDoc(
-            doc(db, "users", user.uid)
-        );
+        const userSnapshot = await getDoc(doc(db, "users", user.uid));
 
         if (!userSnapshot.exists()) {
             elements.deniedMessage.textContent =
@@ -1124,9 +1093,7 @@ async function verifyOwner(user) {
         }
 
         const userData = userSnapshot.data();
-        const role = String(userData.rol || "")
-            .toLowerCase()
-            .trim();
+        const role = String(userData.rol || "").toLowerCase().trim();
 
         if (role !== "owner") {
             elements.deniedMessage.textContent =
@@ -1165,10 +1132,6 @@ async function verifyOwner(user) {
         showState("error");
     }
 }
-
-// ==========================================
-// ACTUALIZACIONES
-// ==========================================
 
 async function refreshUsers() {
     try {
@@ -1244,7 +1207,6 @@ elements.closeUserDetails?.addEventListener(
     closeUserDetails
 );
 
-// Cerrar modales por clic en el fondo.
 elements.importantMessagesModal?.addEventListener("click", (event) => {
     if (event.target === elements.importantMessagesModal) {
         closeImportantMessages();
@@ -1257,44 +1219,33 @@ elements.userDetailsModal?.addEventListener("click", (event) => {
     }
 });
 
-// Modal de acciones administrativas.
-elements.actionModal?.querySelectorAll("[data-close-modal]")
-    .forEach((button) => {
-        button.addEventListener("click", closeUserActionModal);
-    });
+// Modal de acciones de cuentas
+elements.confirmAccountAction?.addEventListener(
+    "click",
+    executeAdminAction
+);
 
-elements.actionModal?.addEventListener("click", (event) => {
-    if (event.target === elements.actionModal) {
-        closeUserActionModal();
+elements.closeAccountAction?.addEventListener(
+    "click",
+    closeAdminActionModal
+);
+
+elements.cancelAccountAction?.addEventListener(
+    "click",
+    closeAdminActionModal
+);
+
+elements.accountActionModal?.addEventListener("click", (event) => {
+    if (event.target === elements.accountActionModal) {
+        closeAdminActionModal();
     }
 });
 
-elements.confirmAction?.addEventListener(
-    "click",
-    confirmUserAction
-);
-
 document.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape") return;
-
-    if (elements.actionModal?.classList.contains("active")) {
-        closeUserActionModal();
-        return;
-    }
-
-    if (
-        elements.importantMessagesModal &&
-        !elements.importantMessagesModal.hidden
-    ) {
+    if (event.key === "Escape") {
         closeImportantMessages();
-        return;
-    }
-
-    if (
-        elements.userDetailsModal &&
-        !elements.userDetailsModal.hidden
-    ) {
         closeUserDetails();
+        closeAdminActionModal();
     }
 });
 

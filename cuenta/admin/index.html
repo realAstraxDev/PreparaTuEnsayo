@@ -571,57 +571,59 @@
         });
     </script>
 
-    <!-- Modal de confirmación de acciones administrativas -->
-<div class="admin-modal" id="userActionModal" aria-hidden="true">
-    <div class="admin-modal-overlay" data-close-modal></div>
+    <!-- Modal de acciones sobre cuentas -->
+<div class="account-action-modal" id="accountActionModal" hidden>
 
-    <div class="admin-modal-content"
+    <div class="account-action-dialog"
          role="dialog"
          aria-modal="true"
-         aria-labelledby="userActionTitle">
+         aria-labelledby="accountActionTitle">
 
-        <button class="admin-modal-close"
-                type="button"
-                data-close-modal
+        <button type="button"
+                class="account-action-close"
+                id="closeAccountAction"
                 aria-label="Cerrar">
             &times;
         </button>
 
-        <div class="admin-modal-icon" id="userActionIcon">
-            <i class="fa-solid fa-shield-halved"></i>
+        <div class="account-action-icon" id="accountActionIcon">
+            <i class="fa-solid fa-user-shield"></i>
         </div>
 
-        <span class="admin-modal-eyebrow">ACCIÓN ADMINISTRATIVA</span>
+        <span class="account-action-label">
+            ADMINISTRACIÓN DE CUENTAS
+        </span>
 
-        <h2 id="userActionTitle">Confirmar acción</h2>
+        <h2 id="accountActionTitle">Confirmar acción</h2>
 
-        <p id="userActionDescription">
+        <p id="accountActionDescription">
             Estás a punto de modificar una cuenta.
         </p>
 
-        <div class="admin-modal-user">
+        <div class="account-action-user">
             <span>Usuario afectado</span>
-            <strong id="userActionEmail">usuario@email.com</strong>
-            <small id="userActionUid">UID: —</small>
+            <strong id="accountActionEmail">Correo</strong>
+            <small id="accountActionUid">UID</small>
         </div>
 
-        <div class="admin-modal-warning" id="userActionWarning">
-            Esta acción modificará los permisos de la cuenta.
+        <div class="account-action-warning" id="accountActionWarning">
+            Esta acción modificará la cuenta.
         </div>
 
-        <div class="admin-modal-buttons">
+        <div class="account-action-buttons">
             <button type="button"
-                    class="admin-modal-cancel"
-                    data-close-modal>
+                    id="cancelAccountAction"
+                    class="account-action-cancel">
                 Cancelar
             </button>
 
             <button type="button"
-                    class="admin-modal-confirm"
-                    id="confirmUserAction">
-                Confirmar acción
+                    id="confirmAccountAction"
+                    class="account-action-confirm">
+                Confirmar
             </button>
         </div>
+
     </div>
 </div>
 
