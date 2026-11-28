@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administración - PreparaTuEnsayo</title>
+    <meta name="application-name" content="PreparaTuEnsayo">
+    <meta name="description" content="Panel privado de administración de PreparaTuEnsayo.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#12316B">
+
+    <link rel="icon" type="image/png" href="/assets/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/cuenta.css">
+    <link rel="stylesheet" href="/css/admin.css">
+
+    <script type="module" src="/js/admin-panel.js"></script>
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="account-page admin-page">
+
+        <!-- ENCABEZADO -->
+        <section class="account-heading">
+            <div>
+                <span class="admin-eyebrow">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    PANEL PRIVADO
+                </span>
+
+                <h1>Administración</h1>
+
+                <p>
+                    Gestiona y supervisa el funcionamiento de
+                    PreparaTuEnsayo desde un solo lugar.
+                </p>
+            </div>
+
+            <a href="/cuenta/" class="account-primary-button">
+                <i class="fa-solid fa-arrow-left"></i>
+                Volver a mi cuenta
+            </a>
+        </section>
+
+        <!-- CARGA -->
+        <section id="adminLoading" class="admin-state">
+            <div class="loading-spinner"></div>
+            <h2>Verificando permisos</h2>
+            <p>Estamos comprobando tu autorización de propietario.</p>
+        </section>
+
+        <!-- ACCESO DENEGADO -->
+        <section id="adminDenied" class="admin-state" hidden>
+            <div class="admin-state-icon denied">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <h2>Acceso restringido</h2>
+
+            <p id="adminDeniedMessage">
+                Tu cuenta no tiene permisos para acceder a esta sección.
+            </p>
+
+            <a href="/cuenta/" class="account-primary-button">
+                Volver a mi cuenta
+            </a>
+        </section>
+
+        <!-- ERROR -->
+        <section id="adminError" class="admin-state" hidden>
+            <div class="admin-state-icon error">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+
+            <h2>No pudimos verificar tu acceso</h2>
+
+            <p id="adminErrorMessage">
+                Ocurrió un problema al consultar tus permisos.
+            </p>
+
+            <button type="button" class="account-primary-button" id="adminRetry">
+                <i class="fa-solid fa-rotate"></i>
+                Intentar nuevamente
+            </button>
+        </section>
+
+        <!-- PANEL -->
+        <div id="adminDashboard" hidden>
+
+            <!-- BIENVENIDA -->
+            <section class="admin-welcome">
+                <div class="admin-welcome-icon">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+
+                <div>
+                    <span>SESIÓN DE PROPIETARIO</span>
+                    <h2 id="adminWelcomeName">Bienvenido</h2>
+                    <p id="adminWelcomeEmail">---</p>
+                </div>
+
+                <span class="owner-badge">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    OWNER
+                </span>
+            </section>
+
+            <!-- ESTADÍSTICAS -->
+            <section class="account-card admin-section">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="section-label">VISTA GENERAL</span>
+                        <h2>Resumen de la plataforma</h2>
+                        <p>Indicadores generales de PreparaTuEnsayo.</p>
+                    </div>
+
+                    <div class="card-heading-icon">
+                        <i class="fa-solid fa-chart-column"></i>
+                    </div>
+                </div>
+
+                <div class="admin-stats-grid">
+
+                    <article class="admin-stat-card">
+                        <div class="admin-stat-icon blue">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <span>Usuarios registrados</span>
+                        <strong id="totalUsers">—</strong>
+                        <small>Cuentas en Firestore</small>
+                    </article>
+
+                    <article class="admin-stat-card">
+                        <div class="admin-stat-icon green">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <span>Estudiantes</span>
+                        <strong id="totalStudents">—</strong>
+                        <small>Rol estudiante</small>
+                    </article>
+
+                    <article class="admin-stat-card">
+                        <div class="admin-stat-icon purple">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <span>Administradores</span>
+                        <strong id="totalAdmins">—</strong>
+                        <small>Rol admin</small>
+                    </article>
+
+                    <article class="admin-stat-card">
+                        <div class="admin-stat-icon orange">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <span>Mensajes pendientes</span>
+                        <strong id="totalPendingMessages">—</strong>
+                        <small>Consultas recibidas</small>
+                    </article>
+
+                </div>
+
+                <p class="admin-data-note" id="adminStatsStatus">
+                    Las estadísticas se actualizan al cargar el panel.
+                </p>
+
+            </section>
+
+            <!-- USUARIOS -->
+            <section class="account-card admin-section">
+
+                <div class="card-heading admin-list-heading">
+                    <div>
+                        <span class="section-label">COMUNIDAD</span>
+                        <h2>Gestión de usuarios</h2>
+                        <p>
+                            Administra roles, estados y consulta el historial
+                            de pruebas de cada cuenta.
+                        </p>
+                    </div>
+
+                    <button type="button" class="admin-refresh-button" id="refreshUsers">
+                        <i class="fa-solid fa-rotate"></i>
+                        Actualizar
+                    </button>
+                </div>
+
+                <div class="admin-user-filters">
+
+                    <div class="admin-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input
+                            type="search"
+                            id="userSearch"
+                            placeholder="Buscar por correo o UID..."
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <select id="userRoleFilter" aria-label="Filtrar por rol">
+                        <option value="todos">Todos los roles</option>
+                        <option value="estudiante">Estudiantes</option>
+                        <option value="admin">Administradores</option>
+                        <option value="owner">Propietario</option>
+                    </select>
+
+                    <select id="userStatusFilter" aria-label="Filtrar por estado">
+                        <option value="todos">Todos los estados</option>
+                        <option value="activa">Activas</option>
+                        <option value="suspendida">Suspendidas</option>
+                    </select>
+
+                </div>
+
+                <div class="admin-table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Usuario</th>
+                                <th>Rol</th>
+                                <th>Estado</th>
+                                <th>Plan</th>
+                                <th>Registro</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="usersTableBody">
+                            <tr>
+                                <td colspan="6" class="table-placeholder">
+                                    Cargando usuarios...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="admin-data-note" id="usersStatus"></p>
+
+                <div class="admin-info-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>
+                        Los permisos del propietario están protegidos.
+                        No se puede modificar su rol ni suspender su cuenta desde este panel.
+                    </span>
+                </div>
+
+            </section>
+
+            <!-- MENSAJES -->
+            <section class="account-card admin-section">
+
+                <div class="card-heading admin-list-heading">
+                    <div>
+                        <span class="section-label">ATENCIÓN AL USUARIO</span>
+                        <h2>Mensajes de contacto</h2>
+                        <p>
+                            Organiza las consultas recibidas y destaca
+                            los mensajes que necesitan atención.
+                        </p>
+                    </div>
+
+                    <div class="admin-message-heading-actions">
+
+                        <button
+                            type="button"
+                            class="admin-important-button"
+                            id="importantMessagesButton"
+                        >
+                            <i class="fa-solid fa-star"></i>
+                            Importantes
+                            <span id="importantMessagesCount">0</span>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="admin-refresh-button"
+                            id="refreshMessages"
+                        >
+                            <i class="fa-solid fa-rotate"></i>
+                            Actualizar
+                        </button>
+
+                    </div>
+                </div>
+
+                <div id="messagesList" class="admin-messages-list">
+                    <p class="table-placeholder">Cargando mensajes...</p>
+                </div>
+
+                <p class="admin-data-note" id="messagesStatus"></p>
+
+            </section>
+
+            <!-- HISTORIAL -->
+            <section class="account-card admin-section">
+
+                <div class="card-heading admin-list-heading">
+                    <div>
+                        <span class="section-label">CONTROL INTERNO</span>
+                        <h2>Actividad administrativa</h2>
+                        <p>
+                            Historial de cambios de roles y estados
+                            realizados desde este panel.
+                        </p>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="admin-refresh-button"
+                        id="refreshActivity"
+                    >
+                        <i class="fa-solid fa-rotate"></i>
+                        Actualizar
+                    </button>
+                </div>
+
+                <div id="activityList" class="admin-activity-list">
+                    <p class="table-placeholder">Cargando actividad...</p>
+                </div>
+
+                <p class="admin-data-note" id="activityStatus"></p>
+
+            </section>
+
+            <!-- ACCIONES RÁPIDAS -->
+            <section class="account-card admin-section">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="section-label">HERRAMIENTAS</span>
+                        <h2>Acciones de administración</h2>
+                        <p>Accesos rápidos a las secciones de la plataforma.</p>
+                    </div>
+
+                    <div class="card-heading-icon">
+                        <i class="fa-solid fa-toolbox"></i>
+                    </div>
+                </div>
+
+                <div class="admin-actions-grid">
+
+                    <a href="/ensayos/" class="admin-action">
+                        <i class="fa-solid fa-file-circle-check"></i>
+                        <span>
+                            <strong>Ensayos</strong>
+                            <small>Consultar pruebas publicadas</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <a href="/recursos/" class="admin-action">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>
+                            <strong>Recursos</strong>
+                            <small>Revisar material educativo</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <a href="/contacto/" class="admin-action">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>
+                            <strong>Contacto</strong>
+                            <small>Ver página de contacto</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <a href="/ayuda/" class="admin-action">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span>
+                            <strong>Centro de ayuda</strong>
+                            <small>Consultar información de soporte</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- CERRAR SESIÓN -->
+            <div class="admin-footer-actions">
+                <span>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Acceso exclusivo para propietarios.
+                </span>
+
+                <button type="button" id="adminLogout" class="logout-button">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Cerrar sesión
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- MODAL: MENSAJES IMPORTANTES -->
+    <div
+        class="admin-modal"
+        id="importantMessagesModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="importantModalTitle"
+        hidden
+    >
+        <div class="admin-modal-card">
+
+            <div class="admin-modal-header">
+                <div>
+                    <span class="section-label">BANDEJA DESTACADA</span>
+                    <h2 id="importantModalTitle">Mensajes importantes</h2>
+                    <p>Consultas que has marcado para revisar.</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="admin-modal-close"
+                    id="closeImportantModal"
+                    aria-label="Cerrar"
+                >
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div
+                class="admin-modal-body admin-messages-list"
+                id="importantMessagesList"
+            ></div>
+
+        </div>
+    </div>
+
+    <!-- MODAL: DETALLES DEL USUARIO -->
+    <div
+        class="admin-modal"
+        id="userDetailsModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="userDetailsTitle"
+        hidden
+    >
+        <div class="admin-modal-card">
+
+            <div class="admin-modal-header">
+                <div>
+                    <span class="section-label">PERFIL DE USUARIO</span>
+                    <h2 id="userDetailsTitle">Detalles de la cuenta</h2>
+                    <p>Información y actividad de pruebas.</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="admin-modal-close"
+                    id="closeUserDetails"
+                    aria-label="Cerrar"
+                >
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div
+                class="admin-modal-body"
+                id="userDetailsContent"
+            ></div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER ORIGINAL -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand-section">
+                    <a href="/" class="footer-logo">
+                        <span class="footer-logo-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+                        <span>Prepara<span>TuEnsayo</span></span>
+                    </a>
+
+                    <p class="footer-description">
+                        Tu espacio de preparación académica.
+                        Aprende, practica y avanza hacia tus objetivos
+                        con PreparaTuEnsayo.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Plataforma</h3>
+                    <a href="/">Inicio</a>
+                    <a href="/ensayos/">Ensayos PAES</a>
+                    <a href="/recursos/">Recursos educativos</a>
+                    <a href="/nosotros/">Sobre nosotros</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Pruebas PAES</h3>
+                    <a href="/ensayos/m1/">Matemática M1</a>
+                    <a href="/ensayos/m2/">Matemática M2</a>
+                    <a href="/ensayos/lectora/">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias/">Ciencias</a>
+                    <a href="/ensayos/historia/">Historia y Ciencias Sociales</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Información</h3>
+                    <a href="/contacto/">Contacto</a>
+                    <a href="/ayuda/">Centro de ayuda</a>
+                    <a href="/legal/privacidad/">Política de privacidad</a>
+                    <a href="/legal/terminos/">Términos y condiciones</a>
+                </div>
+
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>PreparaTuEnsayo</strong>.
+                    Todos los derechos reservados.
+                </p>
+
+                <div class="footer-bottom-right">
+                    <span>Hecho para acompañarte en tu preparación.</span>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <div
+        class="account-toast"
+        id="adminToast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <script src="/js/app.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            if (window.lucide) {
+                window.lucide.createIcons();
+            }
+
+            const year = document.getElementById("currentYear");
+
+            if (year) {
+                year.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+
+    <!-- Modal de confirmación de acciones administrativas -->
+<div class="admin-modal" id="userActionModal" aria-hidden="true">
+    <div class="admin-modal-overlay" data-close-modal></div>
+
+    <div class="admin-modal-content"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="userActionTitle">
+
+        <button class="admin-modal-close"
+                type="button"
+                data-close-modal
+                aria-label="Cerrar">
+            &times;
+        </button>
+
+        <div class="admin-modal-icon" id="userActionIcon">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <span class="admin-modal-eyebrow">ACCIÓN ADMINISTRATIVA</span>
+
+        <h2 id="userActionTitle">Confirmar acción</h2>
+
+        <p id="userActionDescription">
+            Estás a punto de modificar una cuenta.
+        </p>
+
+        <div class="admin-modal-user">
+            <span>Usuario afectado</span>
+            <strong id="userActionEmail">usuario@email.com</strong>
+            <small id="userActionUid">UID: —</small>
+        </div>
+
+        <div class="admin-modal-warning" id="userActionWarning">
+            Esta acción modificará los permisos de la cuenta.
+        </div>
+
+        <div class="admin-modal-buttons">
+            <button type="button"
+                    class="admin-modal-cancel"
+                    data-close-modal>
+                Cancelar
+            </button>
+
+            <button type="button"
+                    class="admin-modal-confirm"
+                    id="confirmUserAction">
+                Confirmar acción
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

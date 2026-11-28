@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulario de Matemática - PreparaTuEnsayo</title>
+    <meta name="description" content="Consulta fórmulas y conceptos matemáticos organizados por eje temático para apoyar tu preparación PAES.">
+    <meta name="keywords" content="formulario matemática, fórmulas PAES, matemática M1, PreparaTuEnsayo">
+    <meta name="author" content="PreparaTuEnsayo">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://preparatuensayo.online/recursos/formulario-matematica/">
+
+    <meta property="og:title" content="Formulario de Matemática | PreparaTuEnsayo">
+    <meta property="og:description" content="Fórmulas y conceptos matemáticos organizados para apoyar tu estudio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://preparatuensayo.online/recursos/formulario-matematica/">
+
+    <link rel="icon" href="/assets/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/formulario-matematica.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)'], ['$', '$']],
+                displayMath: [['\\[', '\\]']]
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+            }
+        };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<header class="header">
+    <div class="container navbar">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+
+            <span>
+                Prepara<span>TuEnsayo</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="nav-link active">Inicio</a>
+            <a href="/recursos/" class="nav-link">Recursos</a>
+            <a href="/ensayos/" class="nav-link">Ensayos</a>
+            <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+            <!-- ACCESO DE USUARIO -->
+            <div class="account-wrapper" id="accountWrapper">
+
+                <button
+                    class="nav-cta"
+                    id="accountButton"
+                    type="button"
+                    data-auth-start
+                    aria-expanded="false"
+                    aria-haspopup="true">
+                    Comenzar
+                </button>
+
+                <div class="account-dropdown" id="accountDropdown" hidden>
+
+                    <a href="/cuenta/" class="account-option">
+                        <i data-lucide="user-round"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-option">
+                        <i data-lucide="chart-no-axes-column-increasing"></i>
+                        <span>Mi progreso</span>
+                    </a>
+
+                    <div class="account-divider"></div>
+
+                    <button class="account-option logout-option"
+                            id="logoutButton" type="button">
+                        <i data-lucide="log-out"></i>
+                        <span>Cerrar sesión</span>
+                    </button>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+    <main class="formula-page">
+        <section class="formula-hero">
+            <div class="formula-container">
+               
+                <div class="formula-hero-content">
+                    <div class="formula-hero-icon">
+                        <i data-lucide="calculator"></i>
+                    </div>
+
+                    <span class="formula-eyebrow">RECURSOS DE ESTUDIO</span>
+                    <h1>Formulario de Matemática</h1>
+                    <p>
+                        Espacio para reunir fórmulas y conceptos matemáticos
+                        importantes para el estudio.
+                    </p>
+
+                    <div class="formula-hero-tags">
+                        <span><i data-lucide="book-open"></i> Material de consulta</span>
+                        <span><i data-lucide="layers"></i> Por eje temático</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="formula-content-section">
+            <div class="formula-container">
+
+                <div class="formula-intro">
+                    <div>
+                        <span class="formula-section-label">CONSULTA RÁPIDA</span>
+                        <h2>Encuentra lo que necesitas</h2>
+                        <p>
+                            Explora las fórmulas, revisa sus explicaciones y
+                            consulta ejemplos para comprender cómo aplicarlas.
+                        </p>
+                    </div>
+                    <div class="formula-total">
+                        <strong id="formulaCount">0</strong>
+                        <span>fórmulas disponibles</span>
+                    </div>
+                </div>
+
+                <div class="formula-toolbar">
+                    <label class="formula-search" for="formulaSearch">
+                        <i data-lucide="search"></i>
+                        <input
+                            type="search"
+                            id="formulaSearch"
+                            placeholder="Buscar fórmula o concepto..."
+                            autocomplete="off"
+                        >
+                        <button type="button" id="clearSearch" aria-label="Limpiar búsqueda" hidden>
+                            <i data-lucide="x"></i>
+                        </button>
+                    </label>
+                </div>
+
+                <div class="formula-filters" role="group" aria-label="Filtrar por eje temático">
+                    <button class="formula-filter active" type="button" data-filter="todos">
+                        Todos
+                    </button>
+                    <button class="formula-filter" type="button" data-filter="numeros">
+                        Números
+                    </button>
+                    <button class="formula-filter" type="button" data-filter="algebra">
+                        Álgebra y funciones
+                    </button>
+                    <button class="formula-filter" type="button" data-filter="geometria">
+                        Geometría
+                    </button>
+                    <button class="formula-filter" type="button" data-filter="estadistica">
+                        Probabilidad y estadística
+                    </button>
+                </div>
+
+                <div class="formula-results-info">
+                    <span id="resultsText">Mostrando todas las fórmulas</span>
+                </div>
+
+                <div class="formula-grid" id="formulaGrid" aria-live="polite"></div>
+
+                <div class="formula-empty" id="formulaEmpty" hidden>
+                    <div class="formula-empty-icon">
+                        <i data-lucide="search-x"></i>
+                    </div>
+                    <h3>No encontramos resultados</h3>
+                    <p>Prueba con otro término o selecciona una categoría diferente.</p>
+                    <button type="button" id="resetFilters">Limpiar filtros</button>
+                </div>
+
+                <div class="formula-note">
+                    <i data-lucide="info"></i>
+                    <p>
+                        Este formulario es un material de apoyo para el estudio.
+                        No reemplaza el temario oficial ni garantiza que incluya
+                        todas las fórmulas o contenidos evaluados en la PAES.
+                    </p>
+                </div>
+
+                <section class="formula-study-card">
+                    <div class="formula-study-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+                    <div>
+                        <span class="formula-section-label">RECOMENDACIÓN</span>
+                        <h2>No memorices sin comprender</h2>
+                        <p>
+                            Aprende qué representa cada elemento de una fórmula,
+                            identifica cuándo corresponde utilizarla y practica
+                            aplicándola en distintos problemas.
+                        </p>
+                    </div>
+                </section>
+
+                <div class="formula-back-link">
+                    <a href="/recursos/">
+                        <i data-lucide="arrow-left"></i>
+                        Volver a recursos
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <!-- MARCA -->
+                <div class="footer-brand-section">
+
+                    <a href="/" class="footer-logo">
+                        <span class="footer-logo-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+
+                        <span>
+                            Prepara<span>TuEnsayo</span>
+                        </span>
+                    </a>
+
+                    <p class="footer-description">
+                        Tu espacio de preparación académica.
+                        Aprende, practica y avanza hacia tus objetivos
+                        con PreparaTuEnsayo.
+                    </p>
+
+
+
+                </div>
+
+
+                <!-- PLATAFORMA -->
+                <div class="footer-column">
+                    <h3>Plataforma</h3>
+
+                    <a href="/">Inicio</a>
+                    <a href="/ensayos/">Ensayos PAES</a>
+                    <a href="/recursos">Recursos educativos</a>
+                    <a href="/nosotros">Sobre nosotros</a>
+                </div>
+
+
+                <!-- PRUEBAS -->
+                <div class="footer-column">
+                    <h3>Pruebas PAES</h3>
+
+                    <a href="/ensayos/m1">Matemática M1</a>
+                    <a href="/ensayos/m2">Matemática M2</a>
+                    <a href="/ensayos/lectora">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias">Ciencias</a>
+                    <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
+                </div>
+
+
+                <!-- INFORMACIÓN -->
+                <div class="footer-column">
+                    <h3>Información</h3>
+
+                    <a href="/contacto">Contacto</a>
+                    <a href="/ayuda">Centro de ayuda</a>
+                    <a href="/legal/privacidad">Política de privacidad</a>
+                    <a href="/legal/terminos">Términos y condiciones</a>
+                </div>
+
+            </div>
+
+
+            <!-- SEPARADOR -->
+            <div class="footer-divider"></div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>PreparaTuEnsayo</strong>.
+                    Todos los derechos reservados.
+                </p>
+
+                <div class="footer-bottom-right">
+                    <span>
+                        Hecho para acompañarte en tu preparación.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/js/app.js" defer></script>
+    <script src="/js/formulario-matematica.js" defer></script>
+    <script type="module" src="/js/session.js"></script>
+</body>
+</html>

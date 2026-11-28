@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planificación de estudio PAES - PreparaTuEnsayo</title>
+    <meta name="description" content="Organiza tus sesiones de estudio PAES, distribuye tu tiempo entre las pruebas y lleva un registro de tu planificación.">
+    <meta name="keywords" content="planificación PAES, horario de estudio PAES, organizar estudio, PreparaTuEnsayo">
+    <meta name="author" content="PreparaTuEnsayo">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://preparatuensayo.online/recursos/planificacion-estudio/">
+
+    <meta property="og:title" content="Planificación de estudio PAES | PreparaTuEnsayo">
+    <meta property="og:description" content="Organiza tus sesiones y distribuye tu tiempo de preparación PAES.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://preparatuensayo.online/recursos/planificacion-estudio/">
+
+    <link rel="icon" href="/assets/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/styles.css">
+     <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/planificacion-estudio.css">
+</head>
+
+<body>
+<header class="header">
+    <div class="container navbar">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+
+            <span>
+                Prepara<span>TuEnsayo</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="nav-link active">Inicio</a>
+            <a href="/recursos/" class="nav-link">Recursos</a>
+            <a href="/ensayos/" class="nav-link">Ensayos</a>
+            <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+            <!-- ACCESO DE USUARIO -->
+            <div class="account-wrapper" id="accountWrapper">
+
+                <button
+                    class="nav-cta"
+                    id="accountButton"
+                    type="button"
+                    data-auth-start
+                    aria-expanded="false"
+                    aria-haspopup="true">
+                    Comenzar
+                </button>
+
+                <div class="account-dropdown" id="accountDropdown" hidden>
+
+                    <a href="/cuenta/" class="account-option">
+                        <i data-lucide="user-round"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-option">
+                        <i data-lucide="chart-no-axes-column-increasing"></i>
+                        <span>Mi progreso</span>
+                    </a>
+
+                    <div class="account-divider"></div>
+
+                    <button class="account-option logout-option"
+                            id="logoutButton" type="button">
+                        <i data-lucide="log-out"></i>
+                        <span>Cerrar sesión</span>
+                    </button>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+
+    <main class="study-page">
+
+        <section class="study-hero">
+            <div class="study-container">
+     
+                <div class="study-hero-content">
+                    <div class="study-hero-icon">
+                        <i data-lucide="calendar-days"></i>
+                    </div>
+
+                    <span class="study-eyebrow">ORGANIZA TU PREPARACIÓN</span>
+                    <h1>Planificación de estudio PAES</h1>
+                    <p>
+                        Organiza tus sesiones de estudio y distribuye el tiempo
+                        que dedicarás a cada prueba. Construye una planificación
+                        que se adapte a tus objetivos y disponibilidad.
+                    </p>
+
+                    <div class="study-hero-tags">
+                        <span><i data-lucide="calendar-check"></i> Organización semanal</span>
+                        <span><i data-lucide="clock"></i> Control de tiempo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="study-content">
+            <div class="study-container">
+
+                <div class="study-heading">
+                    <div>
+                        <span class="study-section-label">TU ESPACIO DE ORGANIZACIÓN</span>
+                        <h2>Tu planificación</h2>
+                        <p>
+                            Agrega sesiones, distribuye tus horas y revisa
+                            cómo estás organizando tu preparación.
+                        </p>
+                    </div>
+                    <div class="study-heading-icon">
+                        <i data-lucide="notebook-pen"></i>
+                    </div>
+                </div>
+
+                <!-- RESUMEN -->
+                <section class="study-stats" aria-label="Resumen de planificación">
+                    <article class="study-stat-card">
+                        <div class="study-stat-icon blue">
+                            <i data-lucide="calendar-check"></i>
+                        </div>
+                        <div>
+                            <span>Sesiones programadas</span>
+                            <strong id="totalSessions">0</strong>
+                        </div>
+                    </article>
+
+                    <article class="study-stat-card">
+                        <div class="study-stat-icon violet">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <div>
+                            <span>Tiempo planificado</span>
+                            <strong id="totalTime">0 h</strong>
+                        </div>
+                    </article>
+
+                    <article class="study-stat-card">
+                        <div class="study-stat-icon green">
+                            <i data-lucide="book-open"></i>
+                        </div>
+                        <div>
+                            <span>Pruebas incluidas</span>
+                            <strong id="totalSubjects">0</strong>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- FORMULARIO -->
+                <section class="study-panel study-form-panel">
+                    <div class="study-panel-heading">
+                        <div>
+                            <span class="study-section-label">NUEVA SESIÓN</span>
+                            <h2>Agregar sesión de estudio</h2>
+                            <p>Define qué estudiarás y cuándo lo harás.</p>
+                        </div>
+                        <div class="study-panel-icon">
+                            <i data-lucide="plus"></i>
+                        </div>
+                    </div>
+
+                    <form id="studyForm" class="study-form">
+                        <div class="study-form-grid">
+                            <div class="study-field">
+                                <label for="sessionSubject">Prueba</label>
+                                <select id="sessionSubject" required>
+                                    <option value="">Selecciona una prueba</option>
+                                    <option value="m1">Competencia Matemática 1 (M1)</option>
+                                    <option value="m2">Competencia Matemática 2 (M2)</option>
+                                    <option value="cl">Competencia Lectora</option>
+                                    <option value="hcs">Historia y Ciencias Sociales</option>
+                                    <option value="cs">Ciencias</option>
+                                </select>
+                            </div>
+
+                            <div class="study-field">
+                                <label for="sessionDate">Fecha</label>
+                                <input type="date" id="sessionDate" required>
+                            </div>
+
+                            <div class="study-field">
+                                <label for="sessionTime">Hora de inicio</label>
+                                <input type="time" id="sessionTime" required>
+                            </div>
+
+                            <div class="study-field">
+                                <label for="sessionDuration">Duración</label>
+                                <select id="sessionDuration" required>
+                                    <option value="30">30 minutos</option>
+                                    <option value="45">45 minutos</option>
+                                    <option value="60" selected>1 hora</option>
+                                    <option value="90">1 hora y 30 minutos</option>
+                                    <option value="120">2 horas</option>
+                                    <option value="150">2 horas y 30 minutos</option>
+                                    <option value="180">3 horas</option>
+                                </select>
+                            </div>
+
+                            <div class="study-field study-field-full">
+                                <label for="sessionTopic">Contenido o actividad</label>
+                                <input
+                                    type="text"
+                                    id="sessionTopic"
+                                    maxlength="100"
+                                    placeholder="Ej. Funciones, comprensión lectora, ejercicios..."
+                                >
+                            </div>
+
+                            <div class="study-field study-field-full">
+                                <label for="sessionNotes">Notas (opcional)</label>
+                                <textarea
+                                    id="sessionNotes"
+                                    rows="2"
+                                    maxlength="300"
+                                    placeholder="Agrega algún objetivo o recordatorio para esta sesión..."
+                                ></textarea>
+                            </div>
+                        </div>
+
+                        <div class="study-form-footer">
+                            <p><i data-lucide="info"></i> Puedes modificar tu planificación cuando lo necesites.</p>
+                            <button type="submit" class="study-primary-button">
+                                <i data-lucide="plus"></i>
+                                Agregar sesión
+                            </button>
+                        </div>
+
+                        <p id="formMessage" class="study-form-message" role="status" aria-live="polite"></p>
+                    </form>
+                </section>
+
+                <!-- DISTRIBUCIÓN -->
+                <section class="study-panel study-distribution">
+                    <div class="study-panel-heading">
+                        <div>
+                            <span class="study-section-label">DISTRIBUCIÓN DEL TIEMPO</span>
+                            <h2>Tiempo por prueba</h2>
+                            <p>Consulta cómo se reparten las horas de tu planificación.</p>
+                        </div>
+                    </div>
+
+                    <div id="distributionList" class="study-distribution-list">
+                        <p class="study-muted">Agrega sesiones para visualizar tu distribución.</p>
+                    </div>
+                </section>
+
+                <!-- SESIONES -->
+                <section class="study-sessions-section">
+                    <div class="study-sessions-heading">
+                        <div>
+                            <span class="study-section-label">TU AGENDA</span>
+                            <h2>Sesiones programadas</h2>
+                            <p>Revisa las actividades que has organizado.</p>
+                        </div>
+
+                        <button type="button" id="clearSessions" class="study-clear-button">
+                            <i data-lucide="trash-2"></i>
+                            Borrar planificación
+                        </button>
+                    </div>
+
+                    <div id="sessionsList" class="study-sessions-list">
+                        <div class="study-empty">
+                            <div class="study-empty-icon">
+                                <i data-lucide="calendar-plus"></i>
+                            </div>
+                            <h3>Tu agenda está vacía</h3>
+                            <p>Agrega tu primera sesión para comenzar a organizarte.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONSEJO -->
+                <section class="study-tip">
+                    <div class="study-tip-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+                    <div>
+                        <span class="study-section-label">RECOMENDACIÓN</span>
+                        <h2>Una planificación equilibrada es más sostenible</h2>
+                        <p>
+                            Distribuye el estudio de acuerdo con tu disponibilidad,
+                            alterna las pruebas y considera pausas. Es preferible
+                            mantener una rutina realista y constante que llenar
+                            todos los espacios de tu agenda.
+                        </p>
+                    </div>
+                </section>
+
+                <div class="study-privacy-note">
+                    <i data-lucide="hard-drive"></i>
+                    <p>
+                        Tu planificación se guarda localmente en este navegador.
+                        Si utilizas otro dispositivo o borras los datos del navegador,
+                        tus sesiones no estarán disponibles allí.
+                    </p>
+                </div>
+
+                <div class="study-back-link">
+                    <a href="/recursos/">
+                        <i data-lucide="arrow-left"></i>
+                        Volver a recursos
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <!-- MARCA -->
+                <div class="footer-brand-section">
+
+                    <a href="/" class="footer-logo">
+                        <span class="footer-logo-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+
+                        <span>
+                            Prepara<span>TuEnsayo</span>
+                        </span>
+                    </a>
+
+                    <p class="footer-description">
+                        Tu espacio de preparación académica.
+                        Aprende, practica y avanza hacia tus objetivos
+                        con PreparaTuEnsayo.
+                    </p>
+
+
+
+                </div>
+
+
+                <!-- PLATAFORMA -->
+                <div class="footer-column">
+                    <h3>Plataforma</h3>
+
+                    <a href="/">Inicio</a>
+                    <a href="/ensayos/">Ensayos PAES</a>
+                    <a href="/recursos">Recursos educativos</a>
+                    <a href="/nosotros">Sobre nosotros</a>
+                </div>
+
+
+                <!-- PRUEBAS -->
+                <div class="footer-column">
+                    <h3>Pruebas PAES</h3>
+
+                    <a href="/ensayos/m1">Matemática M1</a>
+                    <a href="/ensayos/m2">Matemática M2</a>
+                    <a href="/ensayos/lectora">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias">Ciencias</a>
+                    <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
+                </div>
+
+
+                <!-- INFORMACIÓN -->
+                <div class="footer-column">
+                    <h3>Información</h3>
+
+                    <a href="/contacto">Contacto</a>
+                    <a href="/ayuda">Centro de ayuda</a>
+                    <a href="/legal/privacidad">Política de privacidad</a>
+                    <a href="/legal/terminos">Términos y condiciones</a>
+                </div>
+
+            </div>
+
+
+            <!-- SEPARADOR -->
+            <div class="footer-divider"></div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>PreparaTuEnsayo</strong>.
+                    Todos los derechos reservados.
+                </p>
+
+                <div class="footer-bottom-right">
+                    <span>
+                        Hecho para acompañarte en tu preparación.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/js/app.js" defer></script>
+    <script src="/js/planificacion-estudio.js" defer></script>
+    <script type="module" src="/js/session.js"></script>
+</body>
+</html>

@@ -2,55 +2,32 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Identidad -->
-<title>PreparaTuEnsayo - Mi Cuenta</title>
-<meta name="application-name" content="PreparaTuEnsayo">
-<meta name="author" content="PreparaTuEnsayo">
-<meta name="description" content="Prepárate para la PAES con ensayos, ejercicios y herramientas de estudio. Mejora tu rendimiento con PreparaTuEnsayo.">
-<meta name="keywords" content="PAES, preparación PAES, ensayos PAES, PAES M1, PAES M2, Competencia Lectora, Ciencias, Historia">
+    <title>Mi cuenta - PreparaTuEnsayo</title>
+    <meta name="application-name" content="PreparaTuEnsayo">
+    <meta name="author" content="PreparaTuEnsayo">
+    <meta name="description" content="Administra tu perfil y consulta la información de tu cuenta en PreparaTuEnsayo.">
+    <meta name="robots" content="noindex, nofollow">
 
-<!-- Indexación -->
-<meta name="robots" content="index, follow">
-<meta name="googlebot" content="index, follow">
+    <meta name="theme-color" content="#12316B">
+    <meta name="color-scheme" content="light">
 
-<!-- Color institucional -->
-<meta name="theme-color" content="#12316B">
-<meta name="msapplication-TileColor" content="#12316B">
-<meta name="color-scheme" content="light">
-
-<!-- Favicon -->
-<link rel="icon" type="image/png" href="/assets/logo.png">
-
-<!-- Open Graph: WhatsApp, Discord, Facebook -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="PreparaTuEnsayo">
-<meta property="og:title" content="PreparaTuEnsayo | Preparación PAES">
-<meta property="og:description" content="Practica, aprende y prepárate para la PAES con PreparaTuEnsayo.">
-<meta property="og:image" content="https://preparatuensayo.online/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="es_CL">
-
-<!-- Twitter / X -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PreparaTuEnsayo - Preparación PAES">
-<meta name="twitter:description" content="Prepárate para la PAES con ensayos y herramientas de estudio.">
-<meta name="twitter:image" content="https://preparatuensayo.online/assets/logo.png">
-
-<!-- Canonical: reemplazar por la URL de cada página -->
-<link rel="canonical" href="https://preparatuensayo.online/">
+    <link rel="icon" type="image/png" href="/assets/logo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
     <link rel="stylesheet" href="/css/styles.css">
-    <link rel="stylesheet" href="/css/cuenta.css">
-     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/cuenta.css">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 
     <script type="module" src="/js/session.js"></script>
     <script type="module" src="/js/cuenta.js"></script>
@@ -62,84 +39,161 @@
 
     <main class="account-page">
 
+        <!-- ENCABEZADO -->
         <section class="account-heading">
+
             <div>
-                <span class="account-eyebrow">PANEL PERSONAL</span>
+                
+
                 <h1>Mi cuenta</h1>
-                <p>Administra tu información y configura tu experiencia en PreparaTuEnsayo.</p>
+
+                <p>
+                    Administra tu información y consulta los datos
+                    de tu cuenta en PreparaTuEnsayo.
+                </p>
             </div>
 
             <a href="/ensayos/" class="account-primary-button">
                 <i class="fa-solid fa-book-open"></i>
-                Ir a los ensayos
+                Explorar ensayos
+                <i class="fa-solid fa-arrow-up-right-from-square button-arrow"></i>
             </a>
+
         </section>
 
+        <!-- CONTENIDO -->
         <section class="account-layout">
 
+            <!-- SIDEBAR -->
             <aside class="account-sidebar">
 
-                <div class="profile-summary">
-                    <div class="profile-avatar" id="profileAvatar">U</div>
+                <div class="sidebar-profile">
+
+                    <div class="profile-avatar" id="profileAvatar">
+                        U
+                    </div>
 
                     <div class="profile-summary-info">
                         <h2 id="sidebarName">Cargando...</h2>
-                        <span id="sidebarEmail">---</span>
+                        <p id="sidebarEmail">---</p>
                     </div>
 
-                    <span class="account-status" id="accountStatus">
-                        Verificando
+                    <span class="account-status">
+                        <span class="status-dot"></span>
+                        <span id="accountStatus">Verificando</span>
                     </span>
+
                 </div>
 
+                <!-- PLAN -->
+                <div class="sidebar-plan">
+
+                    <div class="plan-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="plan-info">
+                        <span>PLAN ACTUAL</span>
+                        <strong id="sidebarPlan">Plan gratuito</strong>
+                    </div>
+
+                    <span class="plan-badge" id="planBadge">GRATIS</span>
+
+                </div>
+
+                <!-- NAVEGACIÓN -->
                 <nav class="account-navigation">
-                    <a href="#perfil" class="account-nav-link active">
+
+                    <span class="navigation-label">MI ESPACIO</span>
+
+                    <a href="" class="account-nav-link active">
                         <i class="fa-regular fa-user"></i>
-                        Información personal
+                        <span>Información personal</span>
+                        <i class="fa-solid fa-chevron-right nav-arrow"></i>
                     </a>
 
                     <a href="/cuenta/progreso/" class="account-nav-link">
                         <i class="fa-solid fa-chart-line"></i>
-                        Mi progreso
+                        <span>Mi progreso</span>
+                        <i class="fa-solid fa-chevron-right nav-arrow"></i>
                     </a>
 
                     <a href="/ensayos/" class="account-nav-link">
-                        <i class="fa-solid fa-file-lines"></i>
-                        Mis ensayos
+                        <i class="fa-regular fa-file-lines"></i>
+                        <span>Mis ensayos</span>
+                        <i class="fa-solid fa-chevron-right nav-arrow"></i>
                     </a>
+
+
+<a
+    href="/cuenta/admin/"
+    class="account-nav-link admin-nav-link"
+    id="adminNavLink"
+    hidden
+>
+    <i class="fa-solid fa-shield-halved"></i>
+    <span>Administrar</span>
+    <i class="fa-solid fa-chevron-right nav-arrow"></i>
+</a>
+
+
+                    <span class="navigation-label navigation-label-bottom">
+                        PLATAFORMA
+                    </span>
+
+                    <a href="/recursos/" class="account-nav-link">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Recursos educativos</span>
+                        <i class="fa-solid fa-chevron-right nav-arrow"></i>
+                    </a>
+
                 </nav>
 
+                <!-- AYUDA Y CERRAR SESIÓN -->
                 <div class="sidebar-bottom">
-                    <div class="sidebar-help">
-                        <i class="fa-regular fa-circle-question"></i>
-                        <div>
+
+                    <a href="/ayuda/" class="sidebar-help">
+                        <span class="help-icon">
+                            <i class="fa-regular fa-circle-question"></i>
+                        </span>
+
+                        <span>
                             <strong>¿Necesitas ayuda?</strong>
-                            <p>Estamos aquí para ayudarte.</p>
-                        </div>
-                    </div>
+                            <small>Visita nuestro centro de ayuda</small>
+                        </span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
 
                     <button type="button" class="logout-button" id="logoutButton">
                         <i class="fa-solid fa-arrow-right-from-bracket"></i>
                         Cerrar sesión
                     </button>
+
                 </div>
 
             </aside>
 
+            <!-- CONTENIDO PRINCIPAL -->
             <div class="account-content">
 
-                <section class="account-card" id="perfil">
+                <!-- PERFIL -->
+                <section class="account-card profile-card" id="perfil">
 
                     <div class="card-heading">
+
                         <div>
-                            <span class="section-label">TU PERFIL</span>
+                            <span class="section-label">INFORMACIÓN DE TU CUENTA</span>
                             <h2>Información personal</h2>
-                            <p>Consulta y actualiza la información de tu cuenta.</p>
+                            <p>
+                                Consulta y actualiza los datos de tu perfil.
+                            </p>
                         </div>
 
                         <div class="card-heading-icon">
                             <i class="fa-regular fa-id-card"></i>
                         </div>
+
                     </div>
 
                     <form id="profileForm">
@@ -147,141 +201,233 @@
                         <div class="profile-form-grid">
 
                             <div class="form-group">
-                                <label for="displayName">Nombre completo</label>
-                                <input
-                                    type="text"
-                                    id="displayName"
-                                    name="displayName"
-                                    placeholder="Tu nombre"
-                                    maxlength="60"
-                                    required
-                                >
+                                <label for="displayName">
+                                    Nombre completo
+                                </label>
+
+                                <div class="input-container">
+                                    <i class="fa-regular fa-user"></i>
+
+                                    <input
+                                        type="text"
+                                        id="displayName"
+                                        name="displayName"
+                                        placeholder="Tu nombre completo"
+                                        maxlength="60"
+                                        autocomplete="name"
+                                        required
+                                    >
+                                </div>
                             </div>
 
                             <div class="form-group">
-                                <label for="email">Correo electrónico</label>
-                                <input
-                                    type="email"
-                                    id="email"
-                                    name="email"
-                                    disabled
-                                >
-                                <small>El correo no se puede modificar desde esta sección.</small>
+                                <label for="email">
+                                    Correo electrónico
+                                </label>
+
+                                <div class="input-container disabled-input">
+                                    <i class="fa-regular fa-envelope"></i>
+
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        disabled
+                                    />
+
+                                    <i class="fa-solid fa-lock input-lock"></i>
+                                </div>
+
+                                <small>
+                                    El correo no se puede modificar desde aquí.
+                                </small>
                             </div>
 
                             <div class="form-group">
-                                <label for="accountCreated">Fecha de registro</label>
-                                <input
-                                    type="text"
-                                    id="accountCreated"
-                                    disabled
-                                    placeholder="No disponible"
-                                >
+                                <label for="accountCreated">
+                                    Fecha de registro
+                                </label>
+
+                                <div class="input-container disabled-input">
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    <input
+                                        type="text"
+                                        id="accountCreated"
+                                        disabled
+                                        placeholder="No disponible"
+                                    />
+                                </div>
                             </div>
 
                             <div class="form-group">
-                                <label for="accountType">Tipo de cuenta</label>
-                                <input
-                                    type="text"
-                                    id="accountType"
-                                    disabled
-                                    value="Cuenta registrada"
-                                >
+                                <label for="accountType">
+                                    Tipo de cuenta
+                                </label>
+
+                                <div class="input-container disabled-input">
+                                    <i class="fa-solid fa-user-shield"></i>
+
+                                    <input
+                                        type="text"
+                                        id="accountType"
+                                        disabled
+                                        value="Estudiante"
+                                    />
+                                </div>
                             </div>
 
                         </div>
 
-                        <div class="form-footer">
-                            <span id="profileMessage" class="form-message"></span>
+                        <div class="profile-form-footer">
 
-                            <button type="submit" class="save-button" id="saveProfile">
+                            <div class="profile-message-wrapper">
+                                <span id="profileMessage" class="form-message"></span>
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="save-button"
+                                id="saveProfile"
+                            >
                                 <i class="fa-solid fa-check"></i>
                                 Guardar cambios
                             </button>
+
                         </div>
 
                     </form>
 
                 </section>
 
+                <!-- SEGURIDAD -->
                 <section class="account-card security-card">
 
                     <div class="card-heading">
+
                         <div>
-                            <span class="section-label">SEGURIDAD</span>
+                            <span class="section-label">PROTECCIÓN</span>
                             <h2>Seguridad de tu cuenta</h2>
-                            <p>Información sobre el acceso a tu cuenta.</p>
+                            <p>
+                                Información sobre la protección y el acceso a tu cuenta.
+                            </p>
                         </div>
 
                         <div class="card-heading-icon">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
+
                     </div>
 
-                    <div class="security-item">
-                        <div class="security-icon">
-                            <i class="fa-solid fa-envelope"></i>
+                    <div class="security-list">
+
+                        <div class="security-item">
+
+                            <div class="security-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+
+                            <div class="security-info">
+                                <strong>Correo electrónico</strong>
+                                <p>Tu correo está asociado a tu cuenta.</p>
+                            </div>
+
+                            <span class="security-tag">
+                                <i class="fa-solid fa-check"></i>
+                                Asociado
+                            </span>
+
                         </div>
 
-                        <div class="security-info">
-                            <strong>Correo electrónico</strong>
-                            <p>Tu correo está asociado a tu cuenta.</p>
+                        <div class="security-item">
+
+                            <div class="security-icon">
+                                <i class="fa-solid fa-lock"></i>
+                            </div>
+
+                            <div class="security-info">
+                                <strong>Autenticación</strong>
+                                <p>Tu acceso está administrado por Firebase Authentication.</p>
+                            </div>
+
+                            <span class="security-tag">
+                                <i class="fa-solid fa-check"></i>
+                                Activa
+                            </span>
+
                         </div>
 
-                        <span class="security-tag">Asociado</span>
-                    </div>
 
-                    <div class="security-item">
-                        <div class="security-icon">
-                            <i class="fa-solid fa-lock"></i>
-                        </div>
+<div class="security-item password-security-item">
 
-                        <div class="security-info">
-                            <strong>Autenticación</strong>
-                            <p>Tu acceso está administrado por Firebase Authentication.</p>
-                        </div>
+    <div class="security-icon">
+        <i class="fa-solid fa-key"></i>
+    </div>
 
-                        <span class="security-tag">Activa</span>
+    <div class="security-info">
+        <strong>Contraseña</strong>
+        <p>Actualiza tu contraseña para mantener protegida tu cuenta.</p>
+    </div>
+
+    <button
+        type="button"
+        class="change-password-button"
+        id="openPasswordModal"
+    >
+        <i class="fa-solid fa-pen"></i>
+        Cambiar contraseña
+    </button>
+
+</div>
+
+
                     </div>
 
                 </section>
 
-                <section class="account-card account-shortcuts">
+                <!-- ACCESOS RÁPIDOS -->
+                <section class="account-card shortcuts-card">
 
                     <div class="card-heading">
+
                         <div>
-                            <span class="section-label">ACCESOS RÁPIDOS</span>
+                            <span class="section-label">SIGUE AVANZANDO</span>
                             <h2>Continúa preparando tu PAES</h2>
-                            <p>Accede directamente a las herramientas de estudio.</p>
+                            <p>
+                                Accede rápidamente a tus herramientas de estudio.
+                            </p>
                         </div>
+
                     </div>
 
                     <div class="shortcut-grid">
 
                         <a href="/cuenta/progreso/" class="shortcut-item">
-                            <div class="shortcut-icon blue">
+
+                            <div class="shortcut-icon shortcut-blue">
                                 <i class="fa-solid fa-chart-column"></i>
                             </div>
 
-                            <div>
+                            <div class="shortcut-info">
                                 <strong>Mi progreso</strong>
-                                <p>Revisa tus resultados y estadísticas.</p>
+                                <p>Consulta tus resultados y estadísticas.</p>
+                                <span>Ver mi progreso <i class="fa-solid fa-arrow-right"></i></span>
                             </div>
 
-                            <i class="fa-solid fa-chevron-right shortcut-arrow"></i>
                         </a>
 
                         <a href="/ensayos/" class="shortcut-item">
-                            <div class="shortcut-icon light">
-                                <i class="fa-solid fa-book-open"></i>
+
+                            <div class="shortcut-icon shortcut-light">
+                                <i class="fa-solid fa-file-pen"></i>
                             </div>
 
-                            <div>
+                            <div class="shortcut-info">
                                 <strong>Realizar un ensayo</strong>
                                 <p>Practica con nuestras pruebas PAES.</p>
+                                <span>Explorar ensayos <i class="fa-solid fa-arrow-right"></i></span>
                             </div>
 
-                            <i class="fa-solid fa-chevron-right shortcut-arrow"></i>
                         </a>
 
                     </div>
@@ -294,12 +440,12 @@
 
     </main>
 
-     <footer class="footer">
+    <!-- FOOTER ORIGINAL: CONSERVADO -->
+    <footer class="footer">
         <div class="container">
 
             <div class="footer-main">
 
-                <!-- MARCA -->
                 <div class="footer-brand-section">
 
                     <a href="/" class="footer-logo">
@@ -318,52 +464,40 @@
                         con PreparaTuEnsayo.
                     </p>
 
-
-
                 </div>
 
-
-                <!-- PLATAFORMA -->
                 <div class="footer-column">
                     <h3>Plataforma</h3>
 
                     <a href="/">Inicio</a>
                     <a href="/ensayos/">Ensayos PAES</a>
-                    <a href="/recursos">Recursos educativos</a>
-                    <a href="/nosotros">Sobre nosotros</a>
+                    <a href="/recursos/">Recursos educativos</a>
+                    <a href="/nosotros/">Sobre nosotros</a>
                 </div>
 
-
-                <!-- PRUEBAS -->
                 <div class="footer-column">
                     <h3>Pruebas PAES</h3>
 
-                    <a href="/ensayos/m1">Matemática M1</a>
-                    <a href="/ensayos/m2">Matemática M2</a>
-                    <a href="/ensayos/lectora">Competencia Lectora</a>
-                    <a href="/ensayos/ciencias">Ciencias</a>
-                    <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
+                    <a href="/ensayos/m1/">Matemática M1</a>
+                    <a href="/ensayos/m2/">Matemática M2</a>
+                    <a href="/ensayos/lectora/">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias/">Ciencias</a>
+                    <a href="/ensayos/historia/">Historia y Ciencias Sociales</a>
                 </div>
 
-
-                <!-- INFORMACIÓN -->
                 <div class="footer-column">
                     <h3>Información</h3>
 
-                    <a href="/contacto">Contacto</a>
-                    <a href="/ayuda">Centro de ayuda</a>
-                    <a href="/legal/privacidad">Política de privacidad</a>
-                    <a href="/legal/terminos">Términos y condiciones</a>
+                    <a href="/contacto/">Contacto</a>
+                    <a href="/ayuda/">Centro de ayuda</a>
+                    <a href="/legal/privacidad/">Política de privacidad</a>
+                    <a href="/legal/terminos/">Términos y condiciones</a>
                 </div>
 
             </div>
 
-
-            <!-- SEPARADOR -->
             <div class="footer-divider"></div>
 
-
-            <!-- FOOTER BOTTOM -->
             <div class="footer-bottom">
 
                 <p>
@@ -382,9 +516,151 @@
 
         </div>
     </footer>
-    <div class="account-toast" id="accountToast" role="status"></div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+
+<!-- MODAL: CAMBIAR CONTRASEÑA -->
+<div
+    class="password-modal"
+    id="passwordModal"
+    aria-hidden="true"
+>
+    <div class="password-modal-overlay" data-close-password-modal></div>
+
+    <section
+        class="password-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="passwordModalTitle"
+    >
+        <button
+            type="button"
+            class="password-modal-close"
+            id="closePasswordModal"
+            aria-label="Cerrar ventana"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="password-modal-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <span class="section-label">SEGURIDAD DE TU CUENTA</span>
+
+        <h2 id="passwordModalTitle">Cambiar contraseña</h2>
+
+        <p class="password-modal-description">
+            Introduce tu contraseña actual y establece una nueva
+            para proteger tu cuenta.
+        </p>
+
+        <form id="passwordForm" novalidate>
+
+            <div class="password-form-group">
+                <label for="currentPassword">Contraseña actual</label>
+
+                <div class="password-input-container">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="currentPassword"
+                        autocomplete="current-password"
+                        placeholder="Tu contraseña actual"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="toggle-password"
+                        data-password-target="currentPassword"
+                        aria-label="Mostrar contraseña"
+                    >
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="password-form-group">
+                <label for="newPassword">Nueva contraseña</label>
+
+                <div class="password-input-container">
+                    <i class="fa-solid fa-key"></i>
+
+                    <input
+                        type="password"
+                        id="newPassword"
+                        autocomplete="new-password"
+                        placeholder="Mínimo 8 caracteres"
+                        minlength="8"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="toggle-password"
+                        data-password-target="newPassword"
+                        aria-label="Mostrar contraseña"
+                    >
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="password-form-group">
+                <label for="confirmPassword">Confirmar nueva contraseña</label>
+
+                <div class="password-input-container">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        autocomplete="new-password"
+                        placeholder="Repite tu nueva contraseña"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="toggle-password"
+                        data-password-target="confirmPassword"
+                        aria-label="Mostrar contraseña"
+                    >
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="password-form-message"
+                id="passwordMessage"
+                role="status"
+                aria-live="polite"
+            ></div>
+
+            <a class="forgot-password-link" href="/auth/recovery/">
+                <i class="fa-regular fa-circle-question"></i>
+                ¿Se te olvidó tu contraseña?
+            </a>
+
+            <button
+                type="submit"
+                class="password-submit-button"
+                id="savePasswordButton"
+            >
+                <i class="fa-solid fa-shield-halved"></i>
+                Actualizar contraseña
+            </button>
+
+        </form>
+
+    </section>
+</div>
+
+<script type="module" src="/js/admin.js"></script>
+
+    <div class="account-toast" id="accountToast" role="status" aria-live="polite"></div>
 
 </body>
 </html>

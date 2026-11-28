@@ -1,0 +1,879 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planes - PreparaTuEnsayo</title>
+    <meta name="application-name" content="PreparaTuEnsayo">
+    <meta name="author" content="PreparaTuEnsayo">
+    <meta name="description" content="Conoce los planes de PreparaTuEnsayo. Prepárate para la PAES con herramientas gratuitas y funciones Premium para potenciar tu aprendizaje.">
+    <meta name="keywords" content="planes PAES, Premium PAES, preparación PAES, ensayos PAES, PreparaTuEnsayo">
+
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <meta name="theme-color" content="#12316B">
+    <meta name="color-scheme" content="light">
+
+    <link rel="icon" type="image/png" href="/assets/logo.png">
+    <link rel="canonical" href="https://preparatuensayo.online/planes/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PreparaTuEnsayo">
+    <meta property="og:title" content="Planes | PreparaTuEnsayo">
+    <meta property="og:description" content="Encuentra el plan que acompaña tu preparación para la PAES.">
+    <meta property="og:image" content="https://preparatuensayo.online/assets/og-image.png">
+    <meta property="og:locale" content="es_CL">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Planes | PreparaTuEnsayo">
+    <meta name="twitter:description" content="Prepárate para la PAES con PreparaTuEnsayo.">
+    <meta name="twitter:image" content="https://preparatuensayo.online/assets/og-image.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/session.css">
+    <link rel="stylesheet" href="/css/planes.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">
+                <i data-lucide="graduation-cap"></i>
+            </span>
+
+            <span>
+                Prepara<span>TuEnsayo</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="nav-link active">Inicio</a>
+            <a href="/recursos/" class="nav-link">Recursos</a>
+            <a href="/ensayos/" class="nav-link">Ensayos</a>
+            <a href="/nosotros/" class="nav-link">Nosotros</a>
+
+            <!-- ACCESO DE USUARIO -->
+            <div class="account-wrapper" id="accountWrapper">
+
+                <button
+                    class="nav-cta"
+                    id="accountButton"
+                    type="button"
+                    data-auth-start
+                    aria-expanded="false"
+                    aria-haspopup="true">
+                    Comenzar
+                </button>
+
+                <div class="account-dropdown" id="accountDropdown" hidden>
+
+                    <a href="/cuenta/" class="account-option">
+                        <i data-lucide="user-round"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+
+                    <a href="/cuenta/progreso/" class="account-option">
+                        <i data-lucide="chart-no-axes-column-increasing"></i>
+                        <span>Mi progreso</span>
+                    </a>
+
+                    <div class="account-divider"></div>
+
+                    <button class="account-option logout-option"
+                            id="logoutButton" type="button">
+                        <i data-lucide="log-out"></i>
+                        <span>Cerrar sesión</span>
+                    </button>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+    <main class="plans-page">
+
+        <!-- HERO -->
+        <section class="plans-hero">
+            <div class="container">
+
+                <div class="plans-hero-content">
+
+                    <span class="plans-eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        PLANES PREPARATUENSAYO
+                    </span>
+
+                    <h1>
+                        Tu preparación,
+                        <span>a tu manera.</span>
+                    </h1>
+
+                    <p>
+                        Elige las herramientas que mejor acompañen tu camino
+                        hacia la PAES. Comienza gratis y potencia tu
+                        preparación con funciones diseñadas para ayudarte
+                        a avanzar.
+                    </p>
+
+                    <a href="#planes" class="plans-hero-button">
+                        Conocer los planes
+                        <i data-lucide="arrow-down"></i>
+                    </a>
+
+                    <div class="plans-hero-trust">
+                        <span>
+                            <i data-lucide="check-circle-2"></i>
+                            Comienza gratis
+                        </span>
+
+                        <span>
+                            <i data-lucide="graduation-cap"></i>
+                            Enfocado en la PAES
+                        </span>
+
+                        <span>
+                            <i data-lucide="trending-up"></i>
+                            Avanza a tu ritmo
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="plans-hero-decoration">
+                    <div class="decoration-circle circle-one"></div>
+                    <div class="decoration-circle circle-two"></div>
+
+                    <div class="plans-hero-card">
+                        <div class="hero-card-top">
+                            <span class="hero-card-icon">
+                                <i data-lucide="target"></i>
+                            </span>
+                            <span>OBJETIVO PAES</span>
+                        </div>
+
+                        <div class="hero-card-title">
+                            Cada práctica
+                            <strong>te acerca a tu meta.</strong>
+                        </div>
+
+                        <div class="hero-card-items">
+                            <div>
+                                <span class="hero-item-icon">
+                                    <i data-lucide="book-open-check"></i>
+                                </span>
+                                <span>Practica</span>
+                                <i data-lucide="check"></i>
+                            </div>
+
+                            <div>
+                                <span class="hero-item-icon">
+                                    <i data-lucide="chart-no-axes-combined"></i>
+                                </span>
+                                <span>Analiza</span>
+                                <i data-lucide="check"></i>
+                            </div>
+
+                            <div>
+                                <span class="hero-item-icon">
+                                    <i data-lucide="trophy"></i>
+                                </span>
+                                <span>Mejora</span>
+                                <i data-lucide="check"></i>
+                            </div>
+                        </div>
+
+                        <div class="hero-card-footer">
+                            <i data-lucide="sparkles"></i>
+                            Tu esfuerzo construye resultados.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PLANES -->
+        <section class="plans-section" id="planes">
+            <div class="container">
+
+                <div class="plans-section-heading">
+                    <span class="section-label">NUESTROS PLANES</span>
+
+                    <h2>
+                        Elige cómo quieres
+                        <span>prepararte.</span>
+                    </h2>
+
+                    <p>
+                        Todas las personas pueden comenzar a prepararse.
+                        Elige el nivel de herramientas que necesitas.
+                    </p>
+                </div>
+
+                <div class="plans-grid">
+
+                    <!-- PLAN GRATUITO -->
+                    <article class="plan-card">
+
+                        <div class="plan-card-header">
+                            <div class="plan-icon free-icon">
+                                <i data-lucide="book-open"></i>
+                            </div>
+
+                            <span class="plan-label">PARA COMENZAR</span>
+
+                            <h3>Gratis</h3>
+
+                            <p>
+                                Todo lo necesario para comenzar
+                                tu preparación PAES.
+                            </p>
+
+                            <div class="plan-price">
+                                <strong>$0</strong>
+                                <span>/ para siempre</span>
+                            </div>
+
+                            <a href="/ensayos/" class="plan-button free-button">
+                                Comenzar gratis
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="plan-divider"></div>
+
+                        <div class="plan-features">
+                            <h4>Incluye:</h4>
+
+                            <ul>
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Acceso a los ensayos disponibles
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Práctica de las pruebas PAES disponibles
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Resultados al finalizar los ensayos
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Revisión de respuestas correctas e incorrectas
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Fórmulas y resoluciones disponibles
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Acceso a recursos educativos gratuitos
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Cuenta personal y acceso desde distintos dispositivos
+                                </li>
+
+                                <li>
+                                    <i data-lucide="check"></i>
+                                    Funciones generales de la plataforma
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="plan-card-footer">
+                            <i data-lucide="shield-check"></i>
+                            Sin costo para comenzar.
+                        </div>
+
+                    </article>
+
+
+                    <!-- PLAN PREMIUM -->
+                    <article class="plan-card premium-card">
+
+                        <div class="premium-ribbon">
+                            <i data-lucide="sparkles"></i>
+                            EXPERIENCIA AVANZADA
+                        </div>
+
+                        <div class="plan-card-header">
+                            <div class="plan-icon premium-icon">
+                                <i data-lucide="crown"></i>
+                            </div>
+
+                            <span class="plan-label premium-label">
+                                PARA LLEVAR TU PREPARACIÓN MÁS LEJOS
+                            </span>
+
+                            <h3>Premium</h3>
+
+                            <p>
+                                Más análisis, práctica personalizada
+                                y herramientas para mejorar continuamente.
+                            </p>
+
+                            <div class="plan-price premium-price">
+                                <strong>Próximamente</strong>
+                            </div>
+
+                            <button
+                                class="plan-button premium-button"
+                                type="button"
+                                disabled>
+                                Próximamente
+                                <i data-lucide="lock"></i>
+                            </button>
+                        </div>
+
+                        <div class="plan-divider"></div>
+
+                        <div class="plan-features">
+                            <h4>Todo lo del plan Gratis, además de:</h4>
+
+                            <ul>
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Seguimiento semanal de tu rendimiento
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Análisis detallado de tus resultados
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Prácticas individuales por habilidad
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Identificación de fortalezas y aspectos por reforzar
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Recomendaciones de estudio personalizadas
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Objetivos y metas semanales
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Historial avanzado de evolución
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Acceso anticipado a nuevas funciones
+                                </li>
+
+                                <li class="premium-feature">
+                                    <i data-lucide="check"></i>
+                                    Herramientas exclusivas de preparación
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="plan-card-footer premium-footer">
+                            <i data-lucide="zap"></i>
+                            Diseñado para una preparación más personalizada.
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="plans-note">
+                    El plan Premium se encuentra en preparación.
+                    Sus características y condiciones podrían ajustarse
+                    antes de su lanzamiento.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- COMPARACIÓN -->
+        <section class="comparison-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">COMPARA LOS PLANES</span>
+
+                    <h2>
+                        ¿Qué incluye cada plan?
+                    </h2>
+
+                    <p>
+                        Revisa las diferencias y descubre qué herramientas
+                        estarán disponibles en cada alternativa.
+                    </p>
+                </div>
+
+                <div class="comparison-wrapper">
+                    <table class="comparison-table">
+
+                        <thead>
+                            <tr>
+                                <th>Características</th>
+                                <th>Gratis</th>
+                                <th class="comparison-premium">Premium</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Ensayos PAES disponibles</td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Resultados y corrección</td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Resoluciones de ejercicios</td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Seguimiento semanal</td>
+                                <td><span class="comparison-dash">—</span></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Prácticas por habilidad</td>
+                                <td><span class="comparison-dash">—</span></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Análisis avanzado del rendimiento</td>
+                                <td><span class="comparison-dash">—</span></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Recomendaciones personalizadas</td>
+                                <td><span class="comparison-dash">—</span></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+
+                            <tr>
+                                <td>Acceso anticipado a novedades</td>
+                                <td><span class="comparison-dash">—</span></td>
+                                <td><i class="comparison-check" data-lucide="check"></i></td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+                <p class="comparison-disclaimer">
+                    Las funciones Premium descritas corresponden a
+                    características planificadas y estarán disponibles
+                    cuando se lance el servicio.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- BENEFICIOS PREMIUM -->
+        <section class="premium-benefits">
+            <div class="container">
+
+                <div class="premium-benefits-grid">
+
+                    <div class="premium-benefits-content">
+                        <span class="section-label">MUCHO MÁS QUE PRACTICAR</span>
+
+                        <h2>
+                            Conoce tus avances.
+                            <span>Enfoca tus esfuerzos.</span>
+                        </h2>
+
+                        <p>
+                            Premium estará pensado para ayudarte a comprender
+                            tu rendimiento y aprovechar mejor tu tiempo de
+                            estudio, con información que te permita tomar
+                            mejores decisiones durante tu preparación.
+                        </p>
+
+                        <div class="benefit-list">
+
+                            <div>
+                                <span><i data-lucide="calendar-check"></i></span>
+                                <div>
+                                    <strong>Una visión semanal</strong>
+                                    <p>Revisa cómo evoluciona tu preparación semana a semana.</p>
+                                </div>
+                            </div>
+
+                            <div>
+                                <span><i data-lucide="crosshair"></i></span>
+                                <div>
+                                    <strong>Práctica enfocada</strong>
+                                    <p>Refuerza habilidades específicas según tus necesidades.</p>
+                                </div>
+                            </div>
+
+                            <div>
+                                <span><i data-lucide="chart-no-axes-combined"></i></span>
+                                <div>
+                                    <strong>Progreso comprensible</strong>
+                                    <p>Identifica tus avances y los contenidos que puedes seguir trabajando.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="premium-preview">
+                        <div class="preview-window">
+
+                            <div class="preview-header">
+                                <div>
+                                    <span class="preview-dot"></span>
+                                    <span>VISTA PREVIA</span>
+                                </div>
+
+                                <span class="preview-badge">PREMIUM</span>
+                            </div>
+
+                            <div class="preview-body">
+                                <span class="preview-greeting">TU PREPARACIÓN</span>
+                                <h3>Resumen de progreso</h3>
+                                <p>Una visión general de tu actividad.</p>
+
+                                <div class="preview-stat-grid">
+                                    <div class="preview-stat">
+                                        <span>Actividad</span>
+                                        <strong><i data-lucide="calendar-days"></i></strong>
+                                        <small>Seguimiento semanal</small>
+                                    </div>
+
+                                    <div class="preview-stat">
+                                        <span>Habilidades</span>
+                                        <strong><i data-lucide="target"></i></strong>
+                                        <small>Práctica enfocada</small>
+                                    </div>
+                                </div>
+
+                                <div class="preview-progress">
+                                    <div class="preview-progress-heading">
+                                        <strong>Tu evolución</strong>
+                                        <span>Ejemplo ilustrativo</span>
+                                    </div>
+
+                                    <div class="preview-bars">
+                                        <span style="height: 35%"></span>
+                                        <span style="height: 52%"></span>
+                                        <span style="height: 44%"></span>
+                                        <span style="height: 68%"></span>
+                                        <span style="height: 60%"></span>
+                                        <span style="height: 82%"></span>
+                                        <span style="height: 75%"></span>
+                                    </div>
+
+                                    <div class="preview-days">
+                                        <span>SEM 1</span>
+                                        <span>SEM 2</span>
+                                        <span>SEM 3</span>
+                                        <span>SEM 4</span>
+                                    </div>
+                                </div>
+
+                                <div class="preview-message">
+                                    <i data-lucide="lightbulb"></i>
+                                    <span>Conoce tus fortalezas y descubre qué puedes reforzar.</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="plans-faq">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">PREGUNTAS FRECUENTES</span>
+                    <h2>Resolvemos tus dudas.</h2>
+                    <p>Información importante sobre nuestros planes.</p>
+                </div>
+
+                <div class="faq-list">
+
+                    <article class="plan-faq-item">
+                        <button class="plan-faq-question" type="button" aria-expanded="false">
+                            <span>¿El plan gratuito dejará de tener funciones?</span>
+                            <i data-lucide="plus"></i>
+                        </button>
+
+                        <div class="plan-faq-answer" hidden>
+                            <p>
+                                No. La idea es mantener el acceso a las
+                                herramientas que actualmente ofrece la
+                                plataforma en el plan gratuito. Premium
+                                agregará funciones complementarias.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="plan-faq-item">
+                        <button class="plan-faq-question" type="button" aria-expanded="false">
+                            <span>¿Cuándo estará disponible Premium?</span>
+                            <i data-lucide="plus"></i>
+                        </button>
+
+                        <div class="plan-faq-answer" hidden>
+                            <p>
+                                Estamos preparando sus herramientas y
+                                características. Su fecha de lanzamiento
+                                y condiciones se anunciarán cuando estén
+                                definidas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="plan-faq-item">
+                        <button class="plan-faq-question" type="button" aria-expanded="false">
+                            <span>¿Necesito pagar para realizar ensayos?</span>
+                            <i data-lucide="plus"></i>
+                        </button>
+
+                        <div class="plan-faq-answer" hidden>
+                            <p>
+                                No. Puedes comenzar a practicar utilizando
+                                el plan gratuito y las herramientas que
+                                actualmente están disponibles.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="plan-faq-item">
+                        <button class="plan-faq-question" type="button" aria-expanded="false">
+                            <span>¿Qué beneficios tendrá Premium?</span>
+                            <i data-lucide="plus"></i>
+                        </button>
+
+                        <div class="plan-faq-answer" hidden>
+                            <p>
+                                Se proyectan herramientas como seguimiento
+                                semanal, prácticas por habilidad, análisis
+                                avanzado, recomendaciones personalizadas
+                                y acceso anticipado a nuevas funciones.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="plan-faq-item">
+                        <button class="plan-faq-question" type="button" aria-expanded="false">
+                            <span>¿Puedo comenzar gratis y pasar a Premium después?</span>
+                            <i data-lucide="plus"></i>
+                        </button>
+
+                        <div class="plan-faq-answer" hidden>
+                            <p>
+                                Sí. La idea es que puedas comenzar con el
+                                plan gratuito y, cuando Premium esté
+                                disponible, decidir si deseas acceder
+                                a sus herramientas adicionales.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="faq-contact">
+                    <div>
+                        <strong>¿Tienes otra pregunta?</strong>
+                        <span>Estamos aquí para ayudarte.</span>
+                    </div>
+
+                    <a href="/contacto/">
+                        Contactar
+                        <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CTA FINAL -->
+        <section class="plans-cta">
+            <div class="container">
+
+                <div class="plans-cta-card">
+                    <div class="plans-cta-decoration"></div>
+
+                    <div class="plans-cta-content">
+                        <span>COMIENZA HOY</span>
+
+                        <h2>
+                            Tu preparación no tiene que esperar.
+                        </h2>
+
+                        <p>
+                            Accede a PreparaTuEnsayo y comienza a practicar
+                            para avanzar hacia tus objetivos.
+                        </p>
+
+                        <a href="/ensayos/" class="plans-cta-button">
+                            Explorar ensayos
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="plans-cta-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+      <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <!-- MARCA -->
+                <div class="footer-brand-section">
+
+                    <a href="/" class="footer-logo">
+                        <span class="footer-logo-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </span>
+
+                        <span>
+                            Prepara<span>TuEnsayo</span>
+                        </span>
+                    </a>
+
+                    <p class="footer-description">
+                        Tu espacio de preparación académica.
+                        Aprende, practica y avanza hacia tus objetivos
+                        con PreparaTuEnsayo.
+                    </p>
+
+
+
+                </div>
+
+
+                <!-- PLATAFORMA -->
+                <div class="footer-column">
+                    <h3>Plataforma</h3>
+
+                    <a href="/">Inicio</a>
+                    <a href="/ensayos/">Ensayos PAES</a>
+                    <a href="/recursos">Recursos educativos</a>
+                    <a href="/nosotros">Sobre nosotros</a>
+                </div>
+
+
+                <!-- PRUEBAS -->
+                <div class="footer-column">
+                    <h3>Pruebas PAES</h3>
+
+                    <a href="/ensayos/m1">Matemática M1</a>
+                    <a href="/ensayos/m2">Matemática M2</a>
+                    <a href="/ensayos/lectora">Competencia Lectora</a>
+                    <a href="/ensayos/ciencias">Ciencias</a>
+                    <a href="/ensayos/historia">Historia y Ciencias Sociales</a>
+                </div>
+
+
+                <!-- INFORMACIÓN -->
+                <div class="footer-column">
+                    <h3>Información</h3>
+
+                    <a href="/contacto">Contacto</a>
+                    <a href="/ayuda">Centro de ayuda</a>
+                    <a href="/legal/privacidad">Política de privacidad</a>
+                    <a href="/legal/terminos">Términos y condiciones</a>
+                </div>
+
+            </div>
+
+
+            <!-- SEPARADOR -->
+            <div class="footer-divider"></div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>PreparaTuEnsayo</strong>.
+                    Todos los derechos reservados.
+                </p>
+
+                <div class="footer-bottom-right">
+                    <span>
+                        Hecho para acompañarte en tu preparación.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/js/app.js" defer></script>
+    <script type="module" src="/js/session.js"></script>
+
+    <script src="/js/planes.js" defer></script>
+
+</body>
+</html>

@@ -1,5 +1,4 @@
-
-import { auth, db, authPersistence } from "./firebase.js";
+import { auth, db, authReady } from "./firebase.js";
 
 import {
     createUserWithEmailAndPassword,
@@ -24,7 +23,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     const registerButton = document.getElementById("register-button");
     const message = document.getElementById("form-message");
 
-    if (window.lucide) lucide.createIcons();
+    if (window.lucide) {
+    window.lucide.createIcons();
+} else {
+    console.error("Lucide no se pudo cargar.");
+}
 
     document.querySelectorAll("[data-toggle]").forEach(button => {
         button.addEventListener("click", () => {
@@ -132,7 +135,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         registerButton.querySelector("span").textContent = "Creando cuenta...";
 
         try {
-            await authPersistence;
+            await authReady;
 
             const name = nameInput.value.trim();
             const email = emailInput.value.trim();
@@ -153,16 +156,16 @@ document.addEventListener("DOMContentLoaded", async () => {
             });
 
             // Crear perfil en Firestore
-            await setDoc(doc(db, "usuarios", user.uid), {
-                uid: user.uid,
-                nombre: name,
-                email: user.email,
-                rol: "estudiante",
-                fechaRegistro: serverTimestamp(),
-                progreso: {
-                    ensayosCompletados: 0
-                }
-            });
+            
+// Crear perfil en la colección users de Firestore
+await setDoc(doc(db, "users", user.uid), {
+    uid: user.uid,
+    email: user.email,
+    rol: "estudiante",
+    plan: "gratis",
+    fechaRegistro: serverTimestamp()
+});
+
 
             localStorage.removeItem("pte_guest_mode");
 

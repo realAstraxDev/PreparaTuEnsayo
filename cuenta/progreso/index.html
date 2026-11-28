@@ -50,12 +50,14 @@
         rel="stylesheet"
     >
 
-    <link rel="stylesheet" href="/css/styles.css">
-    <link rel="stylesheet" href="/css/cuenta.css">
-    <link rel="stylesheet" href="/css/session.css">
-    <link rel="stylesheet" href="/css/progreso.css">
+    
 
-    <script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/cuenta.css">
+<link rel="stylesheet" href="/css/session.css">
+<link rel="stylesheet" href="/css/progreso.css">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 </head>
 
 <body>
@@ -67,7 +69,6 @@
         <!-- ENCABEZADO -->
         <section class="account-heading">
             <div>
-                <span class="account-eyebrow">PANEL PERSONAL</span>
                 <h1>Mi progreso</h1>
                 <p>
                     Consulta tus resultados, analiza tu rendimiento
@@ -126,63 +127,102 @@
         <section class="account-layout">
 
             <!-- BARRA LATERAL -->
-            <aside class="account-sidebar">
 
-                <div class="profile-summary">
-                    <div class="profile-avatar" id="profileAvatar">U</div>
+<aside class="account-sidebar">
 
-                    <div class="profile-summary-info">
-                        <h2 id="sidebarName">Cargando...</h2>
-                        <span id="sidebarEmail">---</span>
-                    </div>
+    <div class="sidebar-profile">
 
-                    <span class="account-status" id="accountStatus">
-                        Verificando
-                    </span>
-                </div>
+        <div class="profile-avatar" id="profileAvatar">U</div>
 
-                <nav class="account-navigation">
+        <div class="profile-summary-info">
+            <h2 id="sidebarName">Cargando...</h2>
+            <p id="sidebarEmail">---</p>
+        </div>
 
-                    <a href="/cuenta/" class="account-nav-link">
-                        <i data-lucide="user-round"></i>
-                        Información personal
-                    </a>
+        <span class="account-status">
+            <span class="status-dot"></span>
+            <span id="accountStatus">Verificando</span>
+        </span>
 
-                    <a href="/cuenta/progreso/" class="account-nav-link active">
-                        <i data-lucide="chart-no-axes-combined"></i>
-                        Mi progreso
-                    </a>
+    </div>
 
-                    <a href="/ensayos/" class="account-nav-link">
-                        <i data-lucide="file-text"></i>
-                        Mis ensayos
-                    </a>
+    <!-- PLAN -->
+    <div class="sidebar-plan">
 
-                </nav>
+        <div class="plan-icon">
+            <i data-lucide="graduation-cap"></i>
+        </div>
 
-                <div class="sidebar-bottom">
+        <div class="plan-info">
+            <span>PLAN ACTUAL</span>
+            <strong id="sidebarPlan">Plan gratuito</strong>
+        </div>
 
-                    <div class="sidebar-help">
-                        <i data-lucide="circle-help"></i>
+        <span class="plan-badge" id="planBadge">GRATIS</span>
 
-                        <div>
-                            <strong>¿Necesitas ayuda?</strong>
-                            <p>Estamos aquí para ayudarte.</p>
-                        </div>
-                    </div>
+    </div>
 
-                    <button
-                        type="button"
-                        class="logout-button"
-                        id="logoutButton"
-                    >
-                        <i data-lucide="log-out"></i>
-                        Cerrar sesión
-                    </button>
+    <!-- NAVEGACIÓN -->
+    <nav class="account-navigation">
 
-                </div>
+        <span class="navigation-label">MI ESPACIO</span>
 
-            </aside>
+        <a href="/cuenta/" class="account-nav-link">
+            <i data-lucide="user-round"></i>
+            <span>Información personal</span>
+            <i data-lucide="chevron-right" class="nav-arrow"></i>
+        </a>
+
+        <a href="/cuenta/progreso/" class="account-nav-link active">
+            <i data-lucide="chart-line"></i>
+            <span>Mi progreso</span>
+            <i data-lucide="chevron-right" class="nav-arrow"></i>
+        </a>
+
+        <a href="/ensayos/" class="account-nav-link">
+            <i data-lucide="file-text"></i>
+            <span>Mis ensayos</span>
+            <i data-lucide="chevron-right" class="nav-arrow"></i>
+        </a>
+
+        <span class="navigation-label navigation-label-bottom">
+            PLATAFORMA
+        </span>
+
+        <a href="/recursos/" class="account-nav-link">
+            <i data-lucide="book-open"></i>
+            <span>Recursos educativos</span>
+            <i data-lucide="chevron-right" class="nav-arrow"></i>
+        </a>
+
+    </nav>
+
+    <!-- AYUDA Y CERRAR SESIÓN -->
+    <div class="sidebar-bottom">
+
+        <a href="/ayuda/" class="sidebar-help">
+
+            <span class="help-icon">
+                <i data-lucide="circle-help"></i>
+            </span>
+
+            <span>
+                <strong>¿Necesitas ayuda?</strong>
+                <small>Visita nuestro centro de ayuda</small>
+            </span>
+
+            <i data-lucide="arrow-up-right"></i>
+
+        </a>
+
+        <button type="button" class="logout-button" id="logoutButton">
+            <i data-lucide="log-out"></i>
+            Cerrar sesión
+        </button>
+
+    </div>
+
+</aside>
 
             <!-- CONTENIDO PRINCIPAL -->
             <div class="account-content" id="progressContent" hidden>
@@ -504,6 +544,7 @@
     <script src="/js/app.js"></script>
     <script type="module" src="/js/session.js"></script>
     <script type="module" src="/js/progreso.js"></script>
+     <script type="module" src="/js/cuenta.js"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {

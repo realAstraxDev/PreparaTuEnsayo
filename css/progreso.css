@@ -690,3 +690,81 @@
         margin-top: 0;
     }
 }
+
+
+/* =========================================
+   INTEGRACIÓN CON EL NUEVO DISEÑO DE CUENTA
+========================================= */
+
+.progress-account-page {
+    width: min(1180px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 45px 0 80px;
+}
+
+.progress-account-page .account-layout {
+    grid-template-columns: 265px minmax(0, 1fr);
+    gap: 25px;
+}
+
+.progress-account-page .account-sidebar {
+    position: sticky;
+    top: 25px;
+    min-width: 0;
+}
+
+.progress-account-page .sidebar-profile {
+    min-width: 0;
+}
+
+.progress-account-page .profile-summary-info {
+    min-width: 0;
+}
+
+.progress-account-page .profile-summary-info h2,
+.progress-account-page .profile-summary-info span {
+    overflow-wrap: anywhere;
+}
+
+.progress-account-page .account-content {
+    min-width: 0;
+}
+
+.progress-account-page .account-card {
+    border-radius: 16px;
+}
+
+.progress-account-page .progress-welcome {
+    border-color: #DBEAFE;
+    background: linear-gradient(120deg, #FFFFFF 0%, #F0F6FF 100%);
+}
+
+.progress-account-page .stat-card {
+    border-radius: 14px;
+}
+
+.progress-account-page .history-card {
+    border-radius: 13px;
+}
+
+@media (max-width: 900px) {
+    .progress-account-page .account-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 17px;
+    }
+}
+
+@media (max-width: 700px) {
+    .progress-account-page {
+        width: calc(100% - 28px);
+        padding-top: 30px;
+    }
+
+    .progress-account-page .account-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .progress-account-page .account-sidebar {
+        position: static;
+    }
+}
