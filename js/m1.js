@@ -15,7 +15,7 @@ import {
 
 const CONFIG = {
     examCode: "m1",
-    totalQuestions: 65,
+    totalQuestions: 55,
     durationSeconds: 2 * 60 * 60 + 20 * 60,
 
     dataUrl: "/data/m1.json",
